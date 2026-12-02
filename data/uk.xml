@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Designations xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <DateGenerated>26/11/2026</DateGenerated>
+  <DateGenerated>01/12/2026</DateGenerated>
   <Designation>
     <LastUpdated>04/08/2026</LastUpdated>
     <DateDesignated>29/06/2012</DateDesignated>
@@ -405073,7 +405073,7 @@ The Secretary of State has reasonable grounds to suspect that IMO 9344411 (“GA
     </ShipDetails>
   </Designation>
   <Designation>
-    <LastUpdated>02/10/2026</LastUpdated>
+    <LastUpdated>01/12/2026</LastUpdated>
     <DateDesignated>02/10/2026</DateDesignated>
     <UniqueID>RUS3752</UniqueID>
     <Names>
@@ -405113,11 +405113,8 @@ The Secretary of State has reasonable grounds to suspect that IMO 7808401 (“BE
           <IMONumber>IMO7808401</IMONumber>
         </IMONumbers>
         <CurrentOwnerOperators>
-          <CurrentOwnerOperator>Alasonya Denizcilik Tic Ltd</CurrentOwnerOperator>
+          <CurrentOwnerOperator>Masha Shipping Co Ltd</CurrentOwnerOperator>
         </CurrentOwnerOperators>
-        <CurrentBelievedFlagOfShips>
-          <CurrentBelievedFlagOfShip>Turkey</CurrentBelievedFlagOfShip>
-        </CurrentBelievedFlagOfShips>
         <TonnageOfShipDetails>
           <TonnageOfShip>2300</TonnageOfShip>
         </TonnageOfShipDetails>
