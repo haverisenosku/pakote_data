@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-06T15:09:13Z",
+  "updated": "2026-12-07T18:19:49Z",
   "files": {
-    "eu": {"file": "eu.xml", "bytes": 26057792},
+    "eu": {"file": "eu.xml", "bytes": 26595819},
     "un": {"file": "un.xml", "bytes": 2182296},
     "ofac": {"file": "ofac.xml", "bytes": 1078429},
-    "uk": {"file": "uk.xml", "bytes": 22294404},
-    "all": {"file": "all.json", "bytes": 4640390}
+    "uk": {"file": "uk.xml", "bytes": 22294411},
+    "all": {"file": "all.json", "bytes": 4822738}
   }
 }

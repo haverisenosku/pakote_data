@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Designations xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <DateGenerated>02/12/2026</DateGenerated>
+  <DateGenerated>07/12/2026</DateGenerated>
   <Designation>
     <LastUpdated>04/08/2026</LastUpdated>
     <DateDesignated>29/06/2012</DateDesignated>
@@ -116069,18 +116069,18 @@ The Secretary of State considers that there are reasonable grounds to suspect th
     </EntityDetails>
   </Designation>
   <Designation>
-    <LastUpdated>20/11/2026</LastUpdated>
+    <LastUpdated>07/12/2026</LastUpdated>
     <DateDesignated>17/11/2026</DateDesignated>
     <UniqueID>GHR0205</UniqueID>
     <Names>
       <Name>
-        <Name6>AMI GVIRTZMAN ARCHITECTS 2021 LTD</Name6>
+        <Name6>AMI GVIRTZMAN ARCHITECTS 2021 LTD </Name6>
         <NameType>Primary Name</NameType>
       </Name>
     </Names>
     <NonLatinNames>
       <NonLatinName>
-        <NameNonLatinScript>עמי גבירצמן - אדריכלים בע~מ</NameNonLatinScript>
+        <NameNonLatinScript> עמי גבירצמן אדריכלים 2021 בע"מ </NameNonLatinScript>
         <NonLatinScriptType>Hebrew</NonLatinScriptType>
         <NonLatinScriptLanguage>Hebrew</NonLatinScriptLanguage>
       </NonLatinName>
@@ -116130,7 +116130,7 @@ The Secretary of State considers that there are reasonable grounds to suspect th
     <EntityDetails>
       <Entity>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>513991273 (Israel) </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>516340924 (Israel)</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -409372,7 +409372,7 @@ Russia OGRN - 1026600726701</BusinessRegistrationNumber>
     </EntityDetails>
   </Designation>
   <Designation>
-    <LastUpdated>01/12/2026</LastUpdated>
+    <LastUpdated>02/12/2026</LastUpdated>
     <DateDesignated>02/12/2026</DateDesignated>
     <UniqueID>RUS3817</UniqueID>
     <Names>
@@ -409487,7 +409487,7 @@ involved person" under the Russia (Sanctions) (EU Exit) Regulations 2019 because
     </EntityDetails>
   </Designation>
   <Designation>
-    <LastUpdated>01/12/2026</LastUpdated>
+    <LastUpdated>02/12/2026</LastUpdated>
     <DateDesignated>02/12/2026</DateDesignated>
     <UniqueID>RUS3818</UniqueID>
     <Names>
