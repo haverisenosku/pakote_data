@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Designations xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <DateGenerated>07/12/2026</DateGenerated>
+  <DateGenerated>09/12/2026</DateGenerated>
   <Designation>
     <LastUpdated>04/08/2026</LastUpdated>
     <DateDesignated>29/06/2012</DateDesignated>
@@ -405021,7 +405021,7 @@ The Secretary of State considers that there are reasonable grounds to suspect th
     </IndividualDetails>
   </Designation>
   <Designation>
-    <LastUpdated>02/10/2026</LastUpdated>
+    <LastUpdated>09/12/2026</LastUpdated>
     <DateDesignated>02/10/2026</DateDesignated>
     <UniqueID>RUS3751</UniqueID>
     <Names>
@@ -405061,7 +405061,7 @@ The Secretary of State has reasonable grounds to suspect that IMO 9344411 (“GA
           <IMONumber>IMO9344411</IMONumber>
         </IMONumbers>
         <CurrentOwnerOperators>
-          <CurrentOwnerOperator>Sharaf Shipping Agency LLC</CurrentOwnerOperator>
+          <CurrentOwnerOperator>Sharaf Shipping Agency (Pvt) Ltd</CurrentOwnerOperator>
         </CurrentOwnerOperators>
         <CurrentBelievedFlagOfShips>
           <CurrentBelievedFlagOfShip>Sri Lanka</CurrentBelievedFlagOfShip>
