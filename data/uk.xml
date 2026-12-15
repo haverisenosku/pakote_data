@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Designations xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <DateGenerated>11/12/2026</DateGenerated>
+  <DateGenerated>14/12/2026</DateGenerated>
   <Designation>
     <LastUpdated>04/08/2026</LastUpdated>
     <DateDesignated>29/06/2012</DateDesignated>
@@ -27304,8 +27304,8 @@ the INTERPOL-UN Security Council Special Notice. INTERPOL-UN Security Council Sp
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>01/03/1961</DOB>
           <DOB>16/06/1960</DOB>
+          <DOB>01/03/1961</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Egypt</Nationality>
@@ -33080,20 +33080,20 @@ November 2021 INTERPOL-UN Security Council Special Notice web link: https://www.
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>01/02/1964</DOB>
           <DOB>01/01/1964</DOB>
+          <DOB>01/02/1964</DOB>
         </DOBs>
         <PassportDetails>
+          <Passport>
+            <PassportNumber>6487</PassportNumber>
+            <PassportAdditionalInformation>Egypt number, issued on 30 Jan. 1986 issued under name Muhammad Jamal Abdu</PassportAdditionalInformation>
+          </Passport>
           <Passport>
             <PassportNumber>388181</PassportNumber>
             <PassportAdditionalInformation>Yemen number issued under name Muhammad Jamal Abd-Al Rahim Al-Kashif</PassportAdditionalInformation>
           </Passport>
           <Passport>
             <PassportAdditionalInformation>Egypt issued in 1993, under name Muhammad Jamal Abd-Al Rahim Ahmad Al-Kashif</PassportAdditionalInformation>
-          </Passport>
-          <Passport>
-            <PassportNumber>6487</PassportNumber>
-            <PassportAdditionalInformation>Egypt number, issued on 30 Jan. 1986 issued under name Muhammad Jamal Abdu</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -74854,6 +74854,102 @@ The Secretary of State considers that there are reasonable grounds to suspect th
         </Genders>
       </Individual>
     </IndividualDetails>
+  </Designation>
+  <Designation>
+    <LastUpdated>14/12/2026</LastUpdated>
+    <DateDesignated>14/12/2026</DateDesignated>
+    <UniqueID>CYB0130</UniqueID>
+    <Names>
+      <Name>
+        <Name6>Centre for Radio-Electronic Intelligence by Means of Communication (TsRRSS)</Name6>
+        <NameType>Primary Name</NameType>
+      </Name>
+      <Name>
+        <Name6>FSB CENTRE 16</Name6>
+        <NameType>Primary Name</NameType>
+      </Name>
+      <Name>
+        <Name6>16th Centre of the FSB</Name6>
+        <NameType>Primary Name Variation</NameType>
+      </Name>
+      <Name>
+        <Name6>Berserk Bear</Name6>
+        <NameType>Alias</NameType>
+      </Name>
+      <Name>
+        <Name6>Dragonfly</Name6>
+        <NameType>Alias</NameType>
+      </Name>
+      <Name>
+        <Name6>Energetic Bear</Name6>
+        <NameType>Alias</NameType>
+      </Name>
+      <Name>
+        <Name6>Ghost Blizzard</Name6>
+        <NameType>Alias</NameType>
+      </Name>
+      <Name>
+        <Name6>Snake</Name6>
+        <NameType>Alias</NameType>
+      </Name>
+      <Name>
+        <Name6>Static Tundra</Name6>
+        <NameType>Alias</NameType>
+      </Name>
+      <Name>
+        <Name6>Turla</Name6>
+        <NameType>Alias</NameType>
+      </Name>
+      <Name>
+        <Name6>Unit 71330</Name6>
+        <NameType>Alias</NameType>
+      </Name>
+      <Name>
+        <Name6>Venomous Bear</Name6>
+        <NameType>Alias</NameType>
+      </Name>
+    </Names>
+    <NonLatinNames>
+      <NonLatinName>
+        <NameNonLatinScript>Центр радиоэлектронной разведки на средствах связи (ЦPPCC)</NameNonLatinScript>
+        <NonLatinScriptType>Cyrillic</NonLatinScriptType>
+        <NonLatinScriptLanguage>Russian</NonLatinScriptLanguage>
+      </NonLatinName>
+    </NonLatinNames>
+    <RegimeName>The Cyber (Sanctions) (EU Exit) Regulations 2020</RegimeName>
+    <IndividualEntityShip>Entity</IndividualEntityShip>
+    <DesignationSource>UK</DesignationSource>
+    <SanctionsImposed>Asset freeze|Director Disqualification Sanction</SanctionsImposed>
+    <SanctionsImposedIndicators>
+      <AssetFreeze>true</AssetFreeze>
+      <ArmsEmbargo>false</ArmsEmbargo>
+      <TargetedArmsEmbargo>false</TargetedArmsEmbargo>
+      <CharteringOfShips>false</CharteringOfShips>
+      <ClosureOfRepresentativeOffices>false</ClosureOfRepresentativeOffices>
+      <CrewServicingOfShipsAndAircraft>false</CrewServicingOfShipsAndAircraft>
+      <Deflag>false</Deflag>
+      <PreventionOfBusinessArrangements>false</PreventionOfBusinessArrangements>
+      <ProhibitionOfPortEntry>false</ProhibitionOfPortEntry>
+      <TravelBan>false</TravelBan>
+      <PreventionOfCharteringOfShips>false</PreventionOfCharteringOfShips>
+      <PreventionOfCharteringOfShipsAndAircraft>false</PreventionOfCharteringOfShipsAndAircraft>
+      <TechnicalAssistanceRelatedToAircraft>false</TechnicalAssistanceRelatedToAircraft>
+      <TrustServicesSanctions>false</TrustServicesSanctions>
+      <DirectorDisqualificationSanction>true</DirectorDisqualificationSanction>
+    </SanctionsImposedIndicators>
+    <UKStatementofReasons>
+The Secretary of State considers that there are reasonable grounds to suspect that the Centre for Radio Electronic Intelligence by Means of Communication (FSB Centre 16) is or has been involved in relevant cyber activity, by being responsible for, engaging in, providing support for, or promoting the commission, planning or preparation of relevant cyber activity.
+Such activity that the Centre for Radio Electronic Intelligence by Means of Communication (FSB Centre 16) is or has been involved in, undermined, or was intended to undermine, the integrity, prosperity or security of the United Kingdom or a country other than the United Kingdom.
+</UKStatementofReasons>
+    <Addresses>
+      <Address>
+        <AddressLine1>Building 1</AddressLine1>
+        <AddressLine2>Complex 13</AddressLine2>
+        <AddressLine3>Pechatnikov Lane</AddressLine3>
+        <AddressLine6>Moscow</AddressLine6>
+        <AddressCountry>Russia</AddressCountry>
+      </Address>
+    </Addresses>
   </Designation>
   <Designation>
     <LastUpdated>09/04/2025</LastUpdated>
