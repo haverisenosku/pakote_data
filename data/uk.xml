@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Designations xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <DateGenerated>14/12/2026</DateGenerated>
+  <DateGenerated>15/12/2026</DateGenerated>
   <Designation>
     <LastUpdated>04/08/2026</LastUpdated>
     <DateDesignated>29/06/2012</DateDesignated>
@@ -413909,6 +413909,279 @@ General James Nando (NANDO) is an involved person under The South Sudan (Sanctio
         </Nationalities>
         <Positions>
           <Position>Major General - Commander</Position>
+        </Positions>
+        <Genders>
+          <Gender>Male</Gender>
+        </Genders>
+      </Individual>
+    </IndividualDetails>
+  </Designation>
+  <Designation>
+    <LastUpdated>15/12/2026</LastUpdated>
+    <DateDesignated>15/12/2026</DateDesignated>
+    <UniqueID>SSU0014</UniqueID>
+    <Names>
+      <Name>
+        <Name1>Johnson</Name1>
+        <Name6>OLONY</Name6>
+        <NameType>Primary Name</NameType>
+      </Name>
+      <Name>
+        <Name1>Johnson</Name1>
+        <Name6>OLONEY</Name6>
+        <NameType>Primary Name Variation</NameType>
+      </Name>
+      <Name>
+        <Name1>Johnson</Name1>
+        <Name2>Thabo</Name2>
+        <Name6>OLONY</Name6>
+        <NameType>Primary Name Variation</NameType>
+      </Name>
+      <Name>
+        <Name1>Johnson</Name1>
+        <Name6>ULONY</Name6>
+        <NameType>Primary Name Variation</NameType>
+      </Name>
+    </Names>
+    <Titles>
+      <Title>General</Title>
+    </Titles>
+    <RegimeName>The South Sudan (Sanctions) (EU Exit) Regulations 2019</RegimeName>
+    <IndividualEntityShip>Individual</IndividualEntityShip>
+    <DesignationSource>UK</DesignationSource>
+    <SanctionsImposed>Asset freeze|Travel Ban|Director Disqualification Sanction</SanctionsImposed>
+    <SanctionsImposedIndicators>
+      <AssetFreeze>true</AssetFreeze>
+      <ArmsEmbargo>false</ArmsEmbargo>
+      <TargetedArmsEmbargo>false</TargetedArmsEmbargo>
+      <CharteringOfShips>false</CharteringOfShips>
+      <ClosureOfRepresentativeOffices>false</ClosureOfRepresentativeOffices>
+      <CrewServicingOfShipsAndAircraft>false</CrewServicingOfShipsAndAircraft>
+      <Deflag>false</Deflag>
+      <PreventionOfBusinessArrangements>false</PreventionOfBusinessArrangements>
+      <ProhibitionOfPortEntry>false</ProhibitionOfPortEntry>
+      <TravelBan>true</TravelBan>
+      <PreventionOfCharteringOfShips>false</PreventionOfCharteringOfShips>
+      <PreventionOfCharteringOfShipsAndAircraft>false</PreventionOfCharteringOfShipsAndAircraft>
+      <TechnicalAssistanceRelatedToAircraft>false</TechnicalAssistanceRelatedToAircraft>
+      <TrustServicesSanctions>false</TrustServicesSanctions>
+      <DirectorDisqualificationSanction>true</DirectorDisqualificationSanction>
+    </SanctionsImposedIndicators>
+    <UKStatementofReasons>
+The Secretary of State considers that there are reasonable grounds to suspect that Johnson OLONY is an involved person under the South Sudan (Sanctions) (EU Exit) Regulations 2019 because he has, in his position as Deputy Chief of South Sudan People’s Defence Forces (“SSPDF”), been responsible for activity which constitutes the commission of violations of international humanitarian law in South Sudan and which constitutes breaches of the R-ARCSS in that he has incited violence which contributed to the commission of atrocities by the SSPDF, and that under his leadership of the SSPDF, it has caused forced displacement of civilians, has increased hostilities with opposition forces and has been responsible for aerial bombardments on civilians.
+</UKStatementofReasons>
+    <IndividualDetails>
+      <Individual>
+        <Nationalities>
+          <Nationality>South Sudan</Nationality>
+        </Nationalities>
+        <Positions>
+          <Position>Deputy Army Chief for Disarmament and Mobilisation </Position>
+          <Position>SSPDF Deputy Chief of Defence Forces</Position>
+          <Position>SSPDF Assistant Chief of Defence Forces for Mobilisation and Disarmament</Position>
+        </Positions>
+        <Genders>
+          <Gender>Male</Gender>
+        </Genders>
+      </Individual>
+    </IndividualDetails>
+  </Designation>
+  <Designation>
+    <LastUpdated>15/12/2026</LastUpdated>
+    <DateDesignated>15/12/2026</DateDesignated>
+    <UniqueID>SSU0015</UniqueID>
+    <Names>
+      <Name>
+        <Name1>Paul</Name1>
+        <Name2>Nang</Name2>
+        <Name6>MAJOK</Name6>
+        <NameType>Primary Name</NameType>
+      </Name>
+      <Name>
+        <Name1>General</Name1>
+        <Name2>Paul</Name2>
+        <Name3>Nang</Name3>
+        <Name6>MAJOK</Name6>
+        <NameType>Primary Name Variation</NameType>
+      </Name>
+      <Name>
+        <Name1>Paul</Name1>
+        <Name2>Nang</Name2>
+        <Name6>MAJOK</Name6>
+        <NameType>Primary Name Variation</NameType>
+      </Name>
+      <Name>
+        <Name1>Paul</Name1>
+        <Name6>NANG</Name6>
+        <NameType>Primary Name Variation</NameType>
+      </Name>
+    </Names>
+    <Titles>
+      <Title>Doctor</Title>
+      <Title>General</Title>
+    </Titles>
+    <RegimeName>The South Sudan (Sanctions) (EU Exit) Regulations 2019</RegimeName>
+    <IndividualEntityShip>Individual</IndividualEntityShip>
+    <DesignationSource>UK</DesignationSource>
+    <SanctionsImposed>Asset freeze|Travel Ban|Director Disqualification Sanction</SanctionsImposed>
+    <SanctionsImposedIndicators>
+      <AssetFreeze>true</AssetFreeze>
+      <ArmsEmbargo>false</ArmsEmbargo>
+      <TargetedArmsEmbargo>false</TargetedArmsEmbargo>
+      <CharteringOfShips>false</CharteringOfShips>
+      <ClosureOfRepresentativeOffices>false</ClosureOfRepresentativeOffices>
+      <CrewServicingOfShipsAndAircraft>false</CrewServicingOfShipsAndAircraft>
+      <Deflag>false</Deflag>
+      <PreventionOfBusinessArrangements>false</PreventionOfBusinessArrangements>
+      <ProhibitionOfPortEntry>false</ProhibitionOfPortEntry>
+      <TravelBan>true</TravelBan>
+      <PreventionOfCharteringOfShips>false</PreventionOfCharteringOfShips>
+      <PreventionOfCharteringOfShipsAndAircraft>false</PreventionOfCharteringOfShipsAndAircraft>
+      <TechnicalAssistanceRelatedToAircraft>false</TechnicalAssistanceRelatedToAircraft>
+      <TrustServicesSanctions>false</TrustServicesSanctions>
+      <DirectorDisqualificationSanction>true</DirectorDisqualificationSanction>
+    </SanctionsImposedIndicators>
+    <UKStatementofReasons>
+The Secretary of State considers that there are reasonable grounds to suspect that Paul Nang MAJOK is an involved person under the South Sudan (Sanctions) (EU Exit) Regulations 2019 because he has, in his former position as Chief of South Sudan People’s Defence Forces (“SSPDF”), been responsible for the commission of violations of international humanitarian law in South Sudan and breaches of the Revitalized Agreement on the Resolution of the Conflict in the Republic of South Sudan (R-ARCSS). Under Majok’s leadership, the SSPDF caused forced displacement of civilians, increased hostilities with opposition forces and has been responsible for aerial bombardments of civilians.
+</UKStatementofReasons>
+    <IndividualDetails>
+      <Individual>
+        <Nationalities>
+          <Nationality>South Sudan</Nationality>
+        </Nationalities>
+        <Positions>
+          <Position>Former Chief of South Sudan People's Defence Forces</Position>
+          <Position>Under-Secretary General to the Minister of Defence</Position>
+          <Position>General of SSPDF</Position>
+        </Positions>
+        <Genders>
+          <Gender>Male</Gender>
+        </Genders>
+      </Individual>
+    </IndividualDetails>
+  </Designation>
+  <Designation>
+    <LastUpdated>15/12/2026</LastUpdated>
+    <DateDesignated>15/12/2026</DateDesignated>
+    <UniqueID>SSU0016</UniqueID>
+    <Names>
+      <Name>
+        <Name1>Oyet</Name1>
+        <Name2>Nathaniel</Name2>
+        <Name6>PIERINO</Name6>
+        <NameType>Primary Name</NameType>
+      </Name>
+      <Name>
+        <Name1>Nathaniel</Name1>
+        <Name6>OYET</Name6>
+        <NameType>Primary Name Variation</NameType>
+      </Name>
+      <Name>
+        <Name1>Nathaniel</Name1>
+        <Name2>Oyet</Name2>
+        <Name6>PERI</Name6>
+        <NameType>Primary Name Variation</NameType>
+      </Name>
+    </Names>
+    <RegimeName>The South Sudan (Sanctions) (EU Exit) Regulations 2019</RegimeName>
+    <IndividualEntityShip>Individual</IndividualEntityShip>
+    <DesignationSource>UK</DesignationSource>
+    <SanctionsImposed>Asset freeze|Travel Ban|Director Disqualification Sanction</SanctionsImposed>
+    <SanctionsImposedIndicators>
+      <AssetFreeze>true</AssetFreeze>
+      <ArmsEmbargo>false</ArmsEmbargo>
+      <TargetedArmsEmbargo>false</TargetedArmsEmbargo>
+      <CharteringOfShips>false</CharteringOfShips>
+      <ClosureOfRepresentativeOffices>false</ClosureOfRepresentativeOffices>
+      <CrewServicingOfShipsAndAircraft>false</CrewServicingOfShipsAndAircraft>
+      <Deflag>false</Deflag>
+      <PreventionOfBusinessArrangements>false</PreventionOfBusinessArrangements>
+      <ProhibitionOfPortEntry>false</ProhibitionOfPortEntry>
+      <TravelBan>true</TravelBan>
+      <PreventionOfCharteringOfShips>false</PreventionOfCharteringOfShips>
+      <PreventionOfCharteringOfShipsAndAircraft>false</PreventionOfCharteringOfShipsAndAircraft>
+      <TechnicalAssistanceRelatedToAircraft>false</TechnicalAssistanceRelatedToAircraft>
+      <TrustServicesSanctions>false</TrustServicesSanctions>
+      <DirectorDisqualificationSanction>true</DirectorDisqualificationSanction>
+    </SanctionsImposedIndicators>
+    <UKStatementofReasons>
+The Secretary of State considers that there are reasonable grounds to suspect that Oyet Nathaniel 
+PIERINO
+ is an involved person under the South Sudan (Sanctions) (EU Exit) Regulations 2019 because he has, in his position as acting Chairman of the Sudan People’s Liberation Movement-in-Opposition (SPLM/A-IO,) been responsible for activity which constitutes a breach of the R-ARCSS and action which undermines efforts to resolve the political crisis and armed conflicts in South Sudan. Specifically, as acting Chairman of the SPLM/A-IO, he has encouraged military action and presided over the SPLM/A-IO during escalating military clashes between the SPLM/A-IO and the SSPDF.
+</UKStatementofReasons>
+    <IndividualDetails>
+      <Individual>
+        <Nationalities>
+          <Nationality>South Sudan</Nationality>
+        </Nationalities>
+        <Positions>
+          <Position>Member of the National Legislative Assembly of South Sudan – 2016-2021</Position>
+          <Position>Acting Chairman of the SPLM-IO</Position>
+          <Position>Deputy Chairperson of the SPLM-IO</Position>
+        </Positions>
+        <Genders>
+          <Gender>Male</Gender>
+        </Genders>
+      </Individual>
+    </IndividualDetails>
+  </Designation>
+  <Designation>
+    <LastUpdated>15/12/2026</LastUpdated>
+    <DateDesignated>15/12/2026</DateDesignated>
+    <UniqueID>SSU0017</UniqueID>
+    <Names>
+      <Name>
+        <Name1>Thomas</Name1>
+        <Name6>CIRILLO</Name6>
+        <NameType>Primary Name</NameType>
+      </Name>
+      <Name>
+        <Name1>Thomas</Name1>
+        <Name6>CIRILLO</Name6>
+        <NameType>Primary Name Variation</NameType>
+      </Name>
+      <Name>
+        <Name1>Thomas</Name1>
+        <Name2>Cirillo</Name2>
+        <Name6>SWAKA</Name6>
+        <NameType>Primary Name Variation</NameType>
+      </Name>
+    </Names>
+    <Titles>
+      <Title>General</Title>
+      <Title>Lieutenant General</Title>
+    </Titles>
+    <RegimeName>The South Sudan (Sanctions) (EU Exit) Regulations 2019</RegimeName>
+    <IndividualEntityShip>Individual</IndividualEntityShip>
+    <DesignationSource>UK</DesignationSource>
+    <SanctionsImposed>Asset freeze|Travel Ban|Director Disqualification Sanction</SanctionsImposed>
+    <SanctionsImposedIndicators>
+      <AssetFreeze>true</AssetFreeze>
+      <ArmsEmbargo>false</ArmsEmbargo>
+      <TargetedArmsEmbargo>false</TargetedArmsEmbargo>
+      <CharteringOfShips>false</CharteringOfShips>
+      <ClosureOfRepresentativeOffices>false</ClosureOfRepresentativeOffices>
+      <CrewServicingOfShipsAndAircraft>false</CrewServicingOfShipsAndAircraft>
+      <Deflag>false</Deflag>
+      <PreventionOfBusinessArrangements>false</PreventionOfBusinessArrangements>
+      <ProhibitionOfPortEntry>false</ProhibitionOfPortEntry>
+      <TravelBan>true</TravelBan>
+      <PreventionOfCharteringOfShips>false</PreventionOfCharteringOfShips>
+      <PreventionOfCharteringOfShipsAndAircraft>false</PreventionOfCharteringOfShipsAndAircraft>
+      <TechnicalAssistanceRelatedToAircraft>false</TechnicalAssistanceRelatedToAircraft>
+      <TrustServicesSanctions>false</TrustServicesSanctions>
+      <DirectorDisqualificationSanction>true</DirectorDisqualificationSanction>
+    </SanctionsImposedIndicators>
+    <UKStatementofReasons>
+The Secretary of State considers that there are reasonable grounds to suspect that Thomas CIRILLO is an involved person under the South Sudan (Sanctions) (EU Exit) Regulations 2019 because, as leader of one of South Sudan's opposition armed groups the National Salvation Front (“NAS”), he has been responsible for activity which threatens the peace, stability and security of South Sudan and undermines efforts to resolve the political crisis and armed conflicts in South Sudan in that, under CIRILLO’s direction, NAS has carried out escalatory violence against government forces in South Sudan.
+</UKStatementofReasons>
+    <IndividualDetails>
+      <Individual>
+        <Nationalities>
+          <Nationality>South Sudan</Nationality>
+        </Nationalities>
+        <Positions>
+          <Position>Opposition Leader of the South Sudan's National Salvation Front (NAS)</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
