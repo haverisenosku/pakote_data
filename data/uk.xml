@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Designations xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <DateGenerated>16/12/2026</DateGenerated>
+  <DateGenerated>17/12/2026</DateGenerated>
   <Designation>
     <LastUpdated>04/08/2026</LastUpdated>
     <DateDesignated>29/06/2012</DateDesignated>
@@ -367963,55 +367963,6 @@ IMO 9261401 (QUARTZ) is, has been or is likely to be involved in activity whose 
   <Designation>
     <LastUpdated>15/10/2025</LastUpdated>
     <DateDesignated>15/10/2025</DateDesignated>
-    <UniqueID>RUS3121</UniqueID>
-    <Names>
-      <Name>
-        <Name6>MANDALA</Name6>
-        <NameType>Primary Name</NameType>
-      </Name>
-    </Names>
-    <RegimeName>The Russia (Sanctions) (EU Exit) Regulations 2019</RegimeName>
-    <IndividualEntityShip>Ship</IndividualEntityShip>
-    <DesignationSource>UK</DesignationSource>
-    <SanctionsImposed>Shipping sanctions: (see "Other information")</SanctionsImposed>
-    <SanctionsImposedIndicators>
-      <AssetFreeze>false</AssetFreeze>
-      <ArmsEmbargo>false</ArmsEmbargo>
-      <TargetedArmsEmbargo>false</TargetedArmsEmbargo>
-      <CharteringOfShips>false</CharteringOfShips>
-      <ClosureOfRepresentativeOffices>false</ClosureOfRepresentativeOffices>
-      <CrewServicingOfShipsAndAircraft>false</CrewServicingOfShipsAndAircraft>
-      <Deflag>false</Deflag>
-      <PreventionOfBusinessArrangements>false</PreventionOfBusinessArrangements>
-      <ProhibitionOfPortEntry>false</ProhibitionOfPortEntry>
-      <TravelBan>false</TravelBan>
-      <PreventionOfCharteringOfShips>false</PreventionOfCharteringOfShips>
-      <PreventionOfCharteringOfShipsAndAircraft>false</PreventionOfCharteringOfShipsAndAircraft>
-      <TechnicalAssistanceRelatedToAircraft>false</TechnicalAssistanceRelatedToAircraft>
-      <TrustServicesSanctions>false</TrustServicesSanctions>
-      <DirectorDisqualificationSanction>false</DirectorDisqualificationSanction>
-    </SanctionsImposedIndicators>
-    <OtherInformation>Shipping sanctions: a specified ship is prohibited from being provided with access to or having its master or pilot cause it to enter a port in the UK, may have its registration on the UK Ship Register terminated, and a master or pilot of a specified ship may be given a port barring direction, a detention direction, and a port entry direction or a movement direction. </OtherInformation>
-    <UKStatementofReasons>
-IMO 9299135 (MANDALA) is, has been or is likely to be involved in activity whose object or effect is to destabilise Ukraine or undermine or threaten the territorial integrity, sovereignty or independence of Ukraine or to obtain a benefit from or support the Government of Russia. Namely, IMO 9299135 is involved in carrying oil or oil products that originated in Russia from Russia to a third country. 
-</UKStatementofReasons>
-    <ShipDetails>
-      <Ship>
-        <IMONumbers>
-          <IMONumber>IMO9299135</IMONumber>
-        </IMONumbers>
-        <CurrentOwnerOperators>
-          <CurrentOwnerOperator>Karika Marine Inc</CurrentOwnerOperator>
-        </CurrentOwnerOperators>
-        <CurrentBelievedFlagOfShips>
-          <CurrentBelievedFlagOfShip>Liberia</CurrentBelievedFlagOfShip>
-        </CurrentBelievedFlagOfShips>
-      </Ship>
-    </ShipDetails>
-  </Designation>
-  <Designation>
-    <LastUpdated>15/10/2025</LastUpdated>
-    <DateDesignated>15/10/2025</DateDesignated>
     <UniqueID>RUS3123</UniqueID>
     <Names>
       <Name>
@@ -410426,6 +410377,64 @@ involved person" under the Russia (Sanctions) (EU Exit) Regulations 2019 because
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
+  </Designation>
+  <Designation>
+    <LastUpdated>17/12/2026</LastUpdated>
+    <DateDesignated>17/12/2026</DateDesignated>
+    <UniqueID>RUS3829</UniqueID>
+    <Names>
+      <Name>
+        <Name6>IMO 9299135 </Name6>
+        <NameType>Primary Name</NameType>
+      </Name>
+      <Name>
+        <Name6>MANDALA</Name6>
+        <NameType>Alias</NameType>
+      </Name>
+    </Names>
+    <RegimeName>The Russia (Sanctions) (EU Exit) Regulations 2019</RegimeName>
+    <IndividualEntityShip>Ship</IndividualEntityShip>
+    <DesignationSource>UK</DesignationSource>
+    <SanctionsImposed>Shipping &amp; Trade Sanctions: see "Other Information"</SanctionsImposed>
+    <SanctionsImposedIndicators>
+      <AssetFreeze>false</AssetFreeze>
+      <ArmsEmbargo>false</ArmsEmbargo>
+      <TargetedArmsEmbargo>false</TargetedArmsEmbargo>
+      <CharteringOfShips>false</CharteringOfShips>
+      <ClosureOfRepresentativeOffices>false</ClosureOfRepresentativeOffices>
+      <CrewServicingOfShipsAndAircraft>false</CrewServicingOfShipsAndAircraft>
+      <Deflag>false</Deflag>
+      <PreventionOfBusinessArrangements>false</PreventionOfBusinessArrangements>
+      <ProhibitionOfPortEntry>false</ProhibitionOfPortEntry>
+      <TravelBan>false</TravelBan>
+      <PreventionOfCharteringOfShips>false</PreventionOfCharteringOfShips>
+      <PreventionOfCharteringOfShipsAndAircraft>false</PreventionOfCharteringOfShipsAndAircraft>
+      <TechnicalAssistanceRelatedToAircraft>false</TechnicalAssistanceRelatedToAircraft>
+      <TrustServicesSanctions>false</TrustServicesSanctions>
+      <DirectorDisqualificationSanction>false</DirectorDisqualificationSanction>
+    </SanctionsImposedIndicators>
+    <OtherInformation>Shipping sanctions: A specified ship must not be chartered or operated, is prohibited from being provided with access to or having its master or pilot cause it to enter a port in the UK, may have its registration on the UK Ship Register terminated, and a master or pilot of a specified ship may be given a port barring direction, a detention direction, and a port entry direction or a movement direction. 
+
+Trade sanctions: Where trade sanctions apply to a specified ship, it is an offence to directly or indirectly provide technical assistance, crew services, operating services, chartering services, brokering services, financial services or funds in relation to a specified ship. It is an offence to directly or indirectly provide services relating to the acquisition, sale, transfer or supply of a specified ship. It is also an offence to directly or indirectly procure services relating to a specified ship, including, in particular, services involving the use of that specified ship.</OtherInformation>
+    <UKStatementofReasons>
+The Secretary of State has reasonable grounds to suspect that IMO 9299135 is, has been or is likely to be involved in activity whose object or effect is to destabilise Ukraine or undermine or threaten the territorial integrity, sovereignty or independence of Ukraine or to obtain a benefit from or support the Government of Russia by carrying oil or oil products that originated in Russia from Russia to a third country.
+</UKStatementofReasons>
+    <ShipDetails>
+      <Ship>
+        <IMONumbers>
+          <IMONumber>IMO9299135</IMONumber>
+        </IMONumbers>
+        <CurrentOwnerOperators>
+          <CurrentOwnerOperator>Karika Marine Inc</CurrentOwnerOperator>
+        </CurrentOwnerOperators>
+        <CurrentBelievedFlagOfShips>
+          <CurrentBelievedFlagOfShip>Cameroon</CurrentBelievedFlagOfShip>
+        </CurrentBelievedFlagOfShips>
+        <TypeOfShipDetails>
+          <TypeOfShip>Oil Tanker</TypeOfShip>
+        </TypeOfShipDetails>
+      </Ship>
+    </ShipDetails>
   </Designation>
   <Designation>
     <LastUpdated>14/01/2022</LastUpdated>
