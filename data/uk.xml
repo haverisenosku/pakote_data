@@ -2314,22 +2314,22 @@
     <IndividualDetails>
       <Individual>
         <DOBs>
+          <DOB>24/10/1971</DOB>
           <DOB>dd/mm/1963</DOB>
           <DOB>dd/mm/1964</DOB>
           <DOB>dd/mm/1965</DOB>
           <DOB>dd/mm/1966</DOB>
           <DOB>dd/mm/1967</DOB>
           <DOB>dd/mm/1968</DOB>
-          <DOB>24/10/1971</DOB>
         </DOBs>
         <PassportDetails>
           <Passport>
             <PassportNumber>D0009726</PassportNumber>
-            <PassportAdditionalInformation>Afghanistan diplomatic passport D0009726, issued on 13 Oct. 2021, issued  in Kabul, Afghanistan, expires 13 Oct. 2026 (Name in Latin script: Mohammad Fadel Aakhund; name in original script: محمد آخوند فاضل)</PassportAdditionalInformation>
+            <PassportAdditionalInformation>Afghanistan diplomatic passport number D0009726, issued on 13 Oct. 2021, issued in Kabul, Afghanistan</PassportAdditionalInformation>
           </Passport>
           <Passport>
             <PassportNumber>D0009726</PassportNumber>
-            <PassportAdditionalInformation>Afghanistan diplomatic passport number D0009726, issued on 13 Oct. 2021, issued in Kabul, Afghanistan</PassportAdditionalInformation>
+            <PassportAdditionalInformation>Afghanistan diplomatic passport D0009726, issued on 13 Oct. 2021, issued  in Kabul, Afghanistan, expires 13 Oct. 2026 (Name in Latin script: Mohammad Fadel Aakhund; name in original script: محمد آخوند فاضل)</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -2415,13 +2415,13 @@
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>29/09/1963</DOB>
           <DOB>dd/mm/1968</DOB>
+          <DOB>29/09/1963</DOB>
         </DOBs>
         <PassportDetails>
           <Passport>
             <PassportNumber>D0009751</PassportNumber>
-            <PassportAdditionalInformation>Afghanistan diplomatic passport number P04999950, issued on 4 Feb. 2025 (expires 4 Feb. 2035)</PassportAdditionalInformation>
+            <PassportAdditionalInformation>Afghanistan diplomatic passport D0009751, issued on 16 Oct. 2021, issued in Kabul, Afghanistan  (expires 16 Oct. 2026)</PassportAdditionalInformation>
           </Passport>
           <Passport>
             <PassportNumber>P02444826</PassportNumber>
@@ -2429,7 +2429,7 @@
           </Passport>
           <Passport>
             <PassportNumber>D0009751</PassportNumber>
-            <PassportAdditionalInformation>Afghanistan diplomatic passport D0009751, issued on 16 Oct. 2021, issued in Kabul, Afghanistan  (expires 16 Oct. 2026)</PassportAdditionalInformation>
+            <PassportAdditionalInformation>Afghanistan diplomatic passport number P04999950, issued on 4 Feb. 2025 (expires 4 Feb. 2035)</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -2596,11 +2596,11 @@
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine6>Kabul</AddressLine6>
+        <AddressLine1>Kabul</AddressLine1>
         <AddressCountry>Afghanistan</AddressCountry>
       </Address>
       <Address>
-        <AddressLine1>Kabul</AddressLine1>
+        <AddressLine6>Kabul</AddressLine6>
         <AddressCountry>Afghanistan</AddressCountry>
       </Address>
     </Addresses>
@@ -5552,38 +5552,38 @@
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>1975</DOB>
-          <DOB>dd/mm/1971</DOB>
           <DOB>20/09/1968</DOB>
+          <DOB>dd/mm/1971</DOB>
+          <DOB>1975</DOB>
         </DOBs>
         <PassportDetails>
           <Passport>
-            <PassportNumber>D0009755</PassportNumber>
-            <PassportAdditionalInformation>Afghanistan diplomatic passport, issued on 23 Oct. 2021, expires on 23 Oct. 2026 (Name in  Latin script: Abdulhaq Waseeq)</PassportAdditionalInformation>
+            <PassportNumber>P00429350</PassportNumber>
+            <PassportAdditionalInformation>Afghanistan passport number </PassportAdditionalInformation>
           </Passport>
           <Passport>
             <PassportNumber>D0010689</PassportNumber>
             <PassportAdditionalInformation>Issued on 29 Mar. 2026, expires 29 Mar. 2031 (Name in Latin script: Abdulhaq Waseeq, name in original script: عبد الحق وثيق)</PassportAdditionalInformation>
           </Passport>
           <Passport>
-            <PassportNumber>P00429350</PassportNumber>
-            <PassportAdditionalInformation>Afghanistan passport number </PassportAdditionalInformation>
+            <PassportNumber>D0009755</PassportNumber>
+            <PassportAdditionalInformation>Afghanistan diplomatic passport, issued on 23 Oct. 2021, expires on 23 Oct. 2026 (Name in  Latin script: Abdulhaq Waseeq)</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
           <Nationality>Afghanistan</Nationality>
         </Nationalities>
         <Positions>
-          <Position>Deputy Minister of Security (Intelligence) under the Taliban regime (1996-2001)</Position>
           <Position>Deputy Minister of Security (Intelligence) under the Taliban regime</Position>
+          <Position>Deputy Minister of Security (Intelligence) under the Taliban regime (1996-2001)</Position>
         </Positions>
         <BirthDetails>
           <Location>
-            <TownOfBirth>Gharib village, Khogyani District, Ghazni Province</TownOfBirth>
+            <TownOfBirth>Ghazni</TownOfBirth>
             <CountryOfBirth>Afghanistan</CountryOfBirth>
           </Location>
           <Location>
-            <TownOfBirth>Ghazni</TownOfBirth>
+            <TownOfBirth>Gharib village, Khogyani District, Ghazni Province</TownOfBirth>
             <CountryOfBirth>Afghanistan</CountryOfBirth>
           </Location>
         </BirthDetails>
@@ -7953,9 +7953,9 @@
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>22/03/1973</DOB>
           <DOB>dd/mm/1972</DOB>
           <DOB>dd/mm/1973</DOB>
+          <DOB>22/03/1973</DOB>
         </DOBs>
         <PassportDetails>
           <Passport>
@@ -7974,15 +7974,15 @@
         </Genders>
         <BirthDetails>
           <Location>
-            <TownOfBirth>Uruzgan</TownOfBirth>
-            <CountryOfBirth>Afghanistan</CountryOfBirth>
-          </Location>
-          <Location>
             <TownOfBirth>Sarpolad village, Washer District, Helmand Province</TownOfBirth>
             <CountryOfBirth>Afghanistan</CountryOfBirth>
           </Location>
           <Location>
             <TownOfBirth>Arghandab District, Kandahar Province</TownOfBirth>
+            <CountryOfBirth>Afghanistan</CountryOfBirth>
+          </Location>
+          <Location>
+            <TownOfBirth>Uruzgan</TownOfBirth>
             <CountryOfBirth>Afghanistan</CountryOfBirth>
           </Location>
         </BirthDetails>
@@ -9581,21 +9581,21 @@
     <IndividualDetails>
       <Individual>
         <DOBs>
+          <DOB>dd/mm/1978</DOB>
           <DOB>30/12/1981</DOB>
           <DOB>dd/mm/1977</DOB>
-          <DOB>dd/mm/1978</DOB>
         </DOBs>
         <PassportDetails>
           <Passport>
             <PassportNumber>P05076602</PassportNumber>
           </Passport>
           <Passport>
-            <PassportNumber>P00032260</PassportNumber>
-            <PassportAdditionalInformation>Afghanistan, issued on 30 Jun. 2022 in Kabul, Afghanistan, expires 30 Jun. 2032 (Name in Latin script: Abdul Satar Abdullah)</PassportAdditionalInformation>
-          </Passport>
-          <Passport>
             <PassportNumber>D0010367</PassportNumber>
             <PassportAdditionalInformation>Afghanistan number D0010367, issued on 18 May 2024, issued in Kabul, Afghanistan, expires 18 May 2029 (Name in Latin script: Sirajuddin Haqqani)</PassportAdditionalInformation>
+          </Passport>
+          <Passport>
+            <PassportNumber>P00032260</PassportNumber>
+            <PassportAdditionalInformation>Afghanistan, issued on 30 Jun. 2022 in Kabul, Afghanistan, expires 30 Jun. 2032 (Name in Latin script: Abdul Satar Abdullah)</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -9609,20 +9609,20 @@
         </Genders>
         <BirthDetails>
           <Location>
-            <TownOfBirth>Srana village, Garda Saray district, Paktia province</TownOfBirth>
+            <TownOfBirth>Khost province</TownOfBirth>
             <CountryOfBirth>Afghanistan</CountryOfBirth>
           </Location>
           <Location>
-            <TownOfBirth>Khost province</TownOfBirth>
+            <TownOfBirth>Neka district, Paktika province</TownOfBirth>
+            <CountryOfBirth>Afghanistan</CountryOfBirth>
+          </Location>
+          <Location>
+            <TownOfBirth>Srana village, Garda Saray district, Paktia province</TownOfBirth>
             <CountryOfBirth>Afghanistan</CountryOfBirth>
           </Location>
           <Location>
             <TownOfBirth>Danda, Miramshah, North Waziristan</TownOfBirth>
             <CountryOfBirth>Pakistan</CountryOfBirth>
-          </Location>
-          <Location>
-            <TownOfBirth>Neka district, Paktika province</TownOfBirth>
-            <CountryOfBirth>Afghanistan</CountryOfBirth>
           </Location>
         </BirthDetails>
       </Individual>
@@ -9900,8 +9900,8 @@
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>dd/mm/1972</DOB>
           <DOB>27/07/1976</DOB>
+          <DOB>dd/mm/1972</DOB>
         </DOBs>
         <PassportDetails>
           <Passport>
@@ -9909,12 +9909,12 @@
             <PassportAdditionalInformation>Issued on 28 Sep. 2022, issued in Kabul, Afghanistan (expires 28 Sep. 2027)</PassportAdditionalInformation>
           </Passport>
           <Passport>
-            <PassportNumber>D0010408</PassportNumber>
-            <PassportAdditionalInformation>Afghanistan diplomatic passport, issued on 26 Aug. 2024 in Kabul, Afghanistan (Name  in Latin script: Hedayatullah Badri; name in original script: ي بدر الله ھدایت ;expires 26 Aug. 2029)</PassportAdditionalInformation>
-          </Passport>
-          <Passport>
             <PassportNumber>P03318995</PassportNumber>
             <PassportAdditionalInformation>Afghanistan passport, issued on 29 Jul. 2020 (Name in Latin script: Hedayatullah  Hedayat, expires 29 Jul. 2025)</PassportAdditionalInformation>
+          </Passport>
+          <Passport>
+            <PassportNumber>D0010408</PassportNumber>
+            <PassportAdditionalInformation>Afghanistan diplomatic passport, issued on 26 Aug. 2024 in Kabul, Afghanistan (Name  in Latin script: Hedayatullah Badri; name in original script: ي بدر الله ھدایت ;expires 26 Aug. 2029)</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -10197,14 +10197,14 @@
     <IndividualDetails>
       <Individual>
         <DOBs>
+          <DOB>dd/mm/1960</DOB>
+          <DOB>dd/mm/1961</DOB>
+          <DOB>dd/mm/1962</DOB>
           <DOB>dd/mm/1963</DOB>
           <DOB>dd/mm/1964</DOB>
           <DOB>01/01/1966</DOB>
           <DOB>dd/mm/1958</DOB>
           <DOB>dd/mm/1959</DOB>
-          <DOB>dd/mm/1960</DOB>
-          <DOB>dd/mm/1961</DOB>
-          <DOB>dd/mm/1962</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Afghanistan</Nationality>
@@ -10320,37 +10320,33 @@
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>Kalay Rangin</AddressLine1>
-        <AddressLine2>Spin Boldak District</AddressLine2>
-        <AddressLine6>Kandahar Province</AddressLine6>
-        <AddressCountry>Afghanistan</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>Boghra Road</AddressLine1>
         <AddressLine2>Miralzei Village</AddressLine2>
         <AddressLine3>Chaman</AddressLine3>
         <AddressLine6>Baluchistan Province</AddressLine6>
         <AddressCountry>Pakistan</AddressCountry>
       </Address>
+      <Address>
+        <AddressLine1>Kalay Rangin</AddressLine1>
+        <AddressLine2>Spin Boldak District</AddressLine2>
+        <AddressLine6>Kandahar Province</AddressLine6>
+        <AddressCountry>Afghanistan</AddressCountry>
+      </Address>
     </Addresses>
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>dd/mm/1968</DOB>
           <DOB>dd/mm/1969</DOB>
           <DOB>dd/mm/1970</DOB>
           <DOB>dd/mm/1962</DOB>
           <DOB>dd/mm/1966</DOB>
           <DOB>dd/mm/1961</DOB>
+          <DOB>dd/mm/1968</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Afghanistan</Nationality>
         </Nationalities>
         <BirthDetails>
-          <Location>
-            <TownOfBirth>Chaman, Baluchistan Province</TownOfBirth>
-            <CountryOfBirth>Pakistan</CountryOfBirth>
-          </Location>
           <Location>
             <TownOfBirth>Lowy Kariz, Spin Boldak District, Kandahar Province</TownOfBirth>
             <CountryOfBirth>Afghanistan</CountryOfBirth>
@@ -10358,6 +10354,10 @@
           <Location>
             <TownOfBirth>Kadanay, Spin Boldak District, Kandahar Province</TownOfBirth>
             <CountryOfBirth>Afghanistan</CountryOfBirth>
+          </Location>
+          <Location>
+            <TownOfBirth>Chaman, Baluchistan Province</TownOfBirth>
+            <CountryOfBirth>Pakistan</CountryOfBirth>
           </Location>
         </BirthDetails>
       </Individual>
@@ -10448,17 +10448,17 @@
 </UKStatementofReasons>
     <Addresses>
       <Address>
+        <AddressLine1>Kalay Rangin</AddressLine1>
+        <AddressLine2>Spin Boldak District</AddressLine2>
+        <AddressLine6>Kandahar province</AddressLine6>
+        <AddressCountry>Afghanistan</AddressCountry>
+      </Address>
+      <Address>
         <AddressLine1>Boghra Road</AddressLine1>
         <AddressLine2>Miralzei Village</AddressLine2>
         <AddressLine3>Chaman</AddressLine3>
         <AddressLine6>Baluchistan Province</AddressLine6>
         <AddressCountry>Pakistan</AddressCountry>
-      </Address>
-      <Address>
-        <AddressLine1>Kalay Rangin</AddressLine1>
-        <AddressLine2>Spin Boldak District</AddressLine2>
-        <AddressLine6>Kandahar province</AddressLine6>
-        <AddressCountry>Afghanistan</AddressCountry>
       </Address>
     </Addresses>
     <IndividualDetails>
@@ -11373,9 +11373,9 @@
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>dd/mm/1971</DOB>
           <DOB>dd/mm/1969</DOB>
           <DOB>dd/mm/1970</DOB>
+          <DOB>dd/mm/1971</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Afghanistan</Nationality>
@@ -17430,10 +17430,10 @@
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressCountry>United Arab Emirates</AddressCountry>
+        <AddressCountry>Kuwait</AddressCountry>
       </Address>
       <Address>
-        <AddressCountry>Kuwait</AddressCountry>
+        <AddressCountry>United Arab Emirates</AddressCountry>
       </Address>
       <Address>
         <AddressCountry>Afghanistan</AddressCountry>
@@ -20997,12 +20997,6 @@ in the INTERPOL-UN Security Council Special Notice. Review pursuant to Security 
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>Südliche Ringstrasse 133</AddressLine1>
-        <AddressLine6>Langen</AddressLine6>
-        <AddressPostalCode>63225</AddressPostalCode>
-        <AddressCountry>Germany</AddressCountry>
-      </Address>
-      <Address>
         <AddressCountry>Germany</AddressCountry>
       </Address>
       <Address>
@@ -21019,6 +21013,12 @@ in the INTERPOL-UN Security Council Special Notice. Review pursuant to Security 
         <AddressLine6>Istanbul</AddressLine6>
         <AddressPostalCode>34860</AddressPostalCode>
         <AddressCountry>Turkey</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine1>Südliche Ringstrasse 133</AddressLine1>
+        <AddressLine6>Langen</AddressLine6>
+        <AddressPostalCode>63225</AddressPostalCode>
+        <AddressCountry>Germany</AddressCountry>
       </Address>
     </Addresses>
     <IndividualDetails>
@@ -25338,12 +25338,12 @@ name: Abdul Rahman. Photo and fingerprints available for inclusion in the INTERP
         </Nationalities>
         <NationalIdentifierDetails>
           <NationalIdentifier>
-            <NationalIdentifierNumber>0205561020089</NationalIdentifierNumber>
-            <NationalIdentifierAdditionalInformation>France. Issued on 30 May 2002 (issued under name Emilie Edwige Konig)</NationalIdentifierAdditionalInformation>
-          </NationalIdentifier>
-          <NationalIdentifier>
             <NationalIdentifierNumber>050456101445</NationalIdentifierNumber>
             <NationalIdentifierAdditionalInformation>France. Issued on 19/05/2005 in Lorient, France (issued by the sous-prefecture of police)</NationalIdentifierAdditionalInformation>
+          </NationalIdentifier>
+          <NationalIdentifier>
+            <NationalIdentifierNumber>0205561020089</NationalIdentifierNumber>
+            <NationalIdentifierAdditionalInformation>France. Issued on 30 May 2002 (issued under name Emilie Edwige Konig)</NationalIdentifierAdditionalInformation>
           </NationalIdentifier>
         </NationalIdentifierDetails>
         <Genders>
@@ -28252,8 +28252,8 @@ the INTERPOL-UN Security Council Special Notice. INTERPOL-UN Security Council Sp
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>18/04/1982</DOB>
           <DOB>19/04/1982</DOB>
+          <DOB>18/04/1982</DOB>
         </DOBs>
         <PassportDetails>
           <Passport>
@@ -28843,8 +28843,8 @@ Special Notice web link: https://www.interpol.int/en/How-we-work/Notices/View-UN
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>18/03/1966</DOB>
           <DOB>10/03/1967</DOB>
+          <DOB>18/03/1966</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Philippines</Nationality>
@@ -33085,15 +33085,15 @@ November 2021 INTERPOL-UN Security Council Special Notice web link: https://www.
         </DOBs>
         <PassportDetails>
           <Passport>
-            <PassportAdditionalInformation>Egypt issued in 1993, under name Muhammad Jamal Abd-Al Rahim Ahmad Al-Kashif</PassportAdditionalInformation>
-          </Passport>
-          <Passport>
             <PassportNumber>6487</PassportNumber>
             <PassportAdditionalInformation>Egypt number, issued on 30 Jan. 1986 issued under name Muhammad Jamal Abdu</PassportAdditionalInformation>
           </Passport>
           <Passport>
             <PassportNumber>388181</PassportNumber>
             <PassportAdditionalInformation>Yemen number issued under name Muhammad Jamal Abd-Al Rahim Al-Kashif</PassportAdditionalInformation>
+          </Passport>
+          <Passport>
+            <PassportAdditionalInformation>Egypt issued in 1993, under name Muhammad Jamal Abd-Al Rahim Ahmad Al-Kashif</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -33206,16 +33206,16 @@ November 2021 INTERPOL-UN Security Council Special Notice web link: https://www.
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>Jalan Nakula of Witana Harja Complex Block C</AddressLine1>
-        <AddressLine2>Pamulang</AddressLine2>
-        <AddressLine6>Banten</AddressLine6>
-        <AddressCountry>Indonesia</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>Jalan M. Saidi</AddressLine1>
         <AddressLine2>RT010 RW 001 Pesanggrahan</AddressLine2>
         <AddressLine3>South Petukangan</AddressLine3>
         <AddressLine6>South Jakarta</AddressLine6>
+        <AddressCountry>Indonesia</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine1>Jalan Nakula of Witana Harja Complex Block C</AddressLine1>
+        <AddressLine2>Pamulang</AddressLine2>
+        <AddressLine6>Banten</AddressLine6>
         <AddressCountry>Indonesia</AddressCountry>
       </Address>
     </Addresses>
@@ -33223,10 +33223,10 @@ November 2021 INTERPOL-UN Security Council Special Notice web link: https://www.
       <Individual>
         <DOBs>
           <DOB>08/08/1980</DOB>
-          <DOB>03/12/1979</DOB>
           <DOB>03/03/1979</DOB>
           <DOB>08/08/1980</DOB>
           <DOB>28/05/1984</DOB>
+          <DOB>03/12/1979</DOB>
         </DOBs>
         <PassportDetails>
           <Passport>
@@ -38072,8 +38072,8 @@ Council Special Notice web link:https://www.interpol.int/en/How-we-work/Notices/
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>11/04/1960</DOB>
           <DOB>11/04/1963</DOB>
+          <DOB>11/04/1960</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Egypt</Nationality>
@@ -40093,8 +40093,8 @@ Iraq (possible alternative location as at Aug. 2015) </OtherInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
-          <Nationality>Morocco</Nationality>
           <Nationality>Germany</Nationality>
+          <Nationality>Morocco</Nationality>
         </Nationalities>
         <NationalIdentifierDetails>
           <NationalIdentifier>
@@ -41047,17 +41047,17 @@ Iraq (possible alternative location as at Aug. 2015) </OtherInformation>
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>Desa Gebang</AddressLine1>
-        <AddressLine2>Kecamatan Masaran</AddressLine2>
-        <AddressLine3>Kabupaten Sragen</AddressLine3>
-        <AddressLine4>Jawa Tenagh</AddressLine4>
-        <AddressCountry>Indonesia</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>Desa Taman Fajar</AddressLine1>
         <AddressLine2>Kecamatan Probolinggo</AddressLine2>
         <AddressLine3>Kabupaten Lampung Timur</AddressLine3>
         <AddressLine4>Lampung</AddressLine4>
+        <AddressCountry>Indonesia</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine1>Desa Gebang</AddressLine1>
+        <AddressLine2>Kecamatan Masaran</AddressLine2>
+        <AddressLine3>Kabupaten Sragen</AddressLine3>
+        <AddressLine4>Jawa Tenagh</AddressLine4>
         <AddressCountry>Indonesia</AddressCountry>
       </Address>
     </Addresses>
@@ -42809,7 +42809,7 @@ a) United States of America (in detention, Federal Detention Centre - Miami, Reg
     </IndividualDetails>
   </Designation>
   <Designation>
-    <LastUpdated>11/12/2026</LastUpdated>
+    <LastUpdated>17/12/2026</LastUpdated>
     <DateDesignated>29/12/2021</DateDesignated>
     <UniqueID>AQD0375</UniqueID>
     <OFSIGroupID>14170</OFSIGroupID>
@@ -42821,9 +42821,9 @@ a) United States of America (in detention, Federal Detention Centre - Miami, Reg
         <NameType>Primary Name</NameType>
       </Name>
       <Name>
-        <Name1>Obeida</Name1>
-        <Name2>El Kefi</Name2>
-        <Name6>ABU</Name6>
+        <Name1>Abu</Name1>
+        <Name2>Obeida</Name2>
+        <Name6>EL KEFI</Name6>
         <NameType>Primary Name Variation</NameType>
       </Name>
       <Name>
@@ -63645,8 +63645,8 @@ We have reasonable grounds to suspect that Rampage Productions (“Rampage”) i
       <Website>www.Rampageproductions.co.uk </Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>RAMPAGETRADE@aol.com</EmailAddress>
       <EmailAddress>sales@rampageproductions.co.uk</EmailAddress>
+      <EmailAddress>RAMPAGETRADE@aol.com</EmailAddress>
       <EmailAddress>rampage-productions@hotmail.com</EmailAddress>
     </EmailAddresses>
   </Designation>
@@ -97131,8 +97131,8 @@ Paragraph 7(h): CHARLES SEMATAMA, by his involvement with the Twirwaneho and the
         </PassportDetails>
         <Nationalities>
           <Nationality>Congo (Democratic Republic)</Nationality>
-          <Nationality>Rwanda</Nationality>
           <Nationality>Congo (Democratic Republic)</Nationality>
+          <Nationality>Rwanda</Nationality>
         </Nationalities>
         <NationalIdentifierDetails>
           <NationalIdentifier>
@@ -97307,11 +97307,11 @@ Paragraph 7(h): CHARLES SEMATAMA, by his involvement with the Twirwaneho and the
         </Genders>
         <BirthDetails>
           <Location>
-            <TownOfBirth>Rutsiro District, Western Province</TownOfBirth>
+            <TownOfBirth>Gatoki Cell, Murunda Sector, Rutsiro Commune, Kibuye Prefecture</TownOfBirth>
             <CountryOfBirth>Rwanda</CountryOfBirth>
           </Location>
           <Location>
-            <TownOfBirth>Gatoki Cell, Murunda Sector, Rutsiro Commune, Kibuye Prefecture</TownOfBirth>
+            <TownOfBirth>Rutsiro District, Western Province</TownOfBirth>
             <CountryOfBirth>Rwanda</CountryOfBirth>
           </Location>
         </BirthDetails>
@@ -101167,26 +101167,26 @@ The Secretary of State considers that there are reasonable grounds to suspect th
         </DOBs>
         <PassportDetails>
           <Passport>
-            <PassportNumber>CK23926</PassportNumber>
-          </Passport>
-          <Passport>
             <PassportNumber>564196270</PassportNumber>
             <PassportAdditionalInformation>Issued 23/12/2019 </PassportAdditionalInformation>
           </Passport>
+          <Passport>
+            <PassportNumber>CK23926</PassportNumber>
+          </Passport>
         </PassportDetails>
         <Nationalities>
-          <Nationality>Kenya</Nationality>
           <Nationality>United Kingdom</Nationality>
+          <Nationality>Kenya</Nationality>
         </Nationalities>
         <Genders>
           <Gender>Male</Gender>
         </Genders>
         <BirthDetails>
           <Location>
+            <TownOfBirth>Mombasa</TownOfBirth>
             <CountryOfBirth>Kenya</CountryOfBirth>
           </Location>
           <Location>
-            <TownOfBirth>Mombasa</TownOfBirth>
             <CountryOfBirth>Kenya</CountryOfBirth>
           </Location>
         </BirthDetails>
@@ -114943,12 +114943,12 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           </Passport>
         </PassportDetails>
         <Nationalities>
-          <Nationality>Cambodia</Nationality>
           <Nationality>China</Nationality>
+          <Nationality>Cambodia</Nationality>
         </Nationalities>
         <Positions>
-          <Position>Director of Tian Xu International Technology Plc  </Position>
           <Position>Director of U-Life KH Super App Company Limited </Position>
+          <Position>Director of Tian Xu International Technology Plc  </Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -115183,9 +115183,9 @@ compulsory labour.
           <Nationality>Vanuatu</Nationality>
           <Nationality>China</Nationality>
           <Nationality>Cambodia</Nationality>
+          <Nationality>St Kitts and Nevis</Nationality>
           <Nationality>Cyprus</Nationality>
           <Nationality>St Lucia</Nationality>
-          <Nationality>St Kitts and Nevis</Nationality>
         </Nationalities>
         <Genders>
           <Gender>Male</Gender>
@@ -136930,17 +136930,17 @@ National Iranian Oil Company is an involved person under the Iran (Sanctions) (N
         <AddressCountry>Iran</AddressCountry>
       </Address>
       <Address>
-        <AddressLine1>National Iranian Oil Company Building 214</AddressLine1>
-        <AddressLine2>Khorramshahr Avenue</AddressLine2>
-        <AddressLine6>Tehran</AddressLine6>
-        <AddressPostalCode>1533743911</AddressPostalCode>
-        <AddressCountry>Iran</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>NIOC Central Building</AddressLine1>
         <AddressLine2>Junction Of Taleghani Avenue And Hafez Avenue</AddressLine2>
         <AddressLine6>Tehran</AddressLine6>
         <AddressPostalCode>15875-1863</AddressPostalCode>
+        <AddressCountry>Iran</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine1>National Iranian Oil Company Building 214</AddressLine1>
+        <AddressLine2>Khorramshahr Avenue</AddressLine2>
+        <AddressLine6>Tehran</AddressLine6>
+        <AddressPostalCode>1533743911</AddressPostalCode>
         <AddressCountry>Iran</AddressCountry>
       </Address>
     </Addresses>
@@ -138295,8 +138295,8 @@ Machine Sazi Arak is an involved person within the meaning of the Iran (Sanction
       <PhoneNumber>+98-86- 32172908</PhoneNumber>
       <PhoneNumber>+98-86-32172916-32172920</PhoneNumber>
       <PhoneNumber>+98-86-32172920-32172916</PhoneNumber>
-      <PhoneNumber>+98-86-33130031-9</PhoneNumber>
       <PhoneNumber>+98-86-32172960-32172955</PhoneNumber>
+      <PhoneNumber>+98-86-33130031-9</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>www.msa.ir</Website>
@@ -138638,9 +138638,9 @@ n, or for use in, Iran; or the development of a nuclear weapon delivery system i
     <EntityDetails>
       <Entity>
         <BusinessRegistrationNumbers>
+          <BusinessRegistrationNumber>SWIFT/BIC - PBIRIRTH </BusinessRegistrationNumber>
           <BusinessRegistrationNumber>Iran National ID Number – 10101702747 </BusinessRegistrationNumber>
           <BusinessRegistrationNumber>Iran Registration No. - 126785 </BusinessRegistrationNumber>
-          <BusinessRegistrationNumber>SWIFT/BIC - PBIRIRTH </BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -139577,8 +139577,8 @@ Melli Agrochemical Company PJS is an involved person under the Iran (Sanctions) 
       <Website>www.melliagrochemical.ir </Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>info@macco.ir </EmailAddress>
       <EmailAddress>sales@macco.ir</EmailAddress>
+      <EmailAddress>info@macco.ir </EmailAddress>
     </EmailAddresses>
   </Designation>
   <Designation>
@@ -157828,16 +157828,16 @@ ANSARI has facilitated and provided support to hostile activity by the Governmen
         </DOBs>
         <PassportDetails>
           <Passport>
-            <PassportNumber>B65348454</PassportNumber>
-            <PassportAdditionalInformation>Iran</PassportAdditionalInformation>
-          </Passport>
-          <Passport>
             <PassportNumber>P41219058</PassportNumber>
             <PassportAdditionalInformation>Iran</PassportAdditionalInformation>
           </Passport>
           <Passport>
             <PassportNumber>L00017629 </PassportNumber>
             <PassportAdditionalInformation>Cyprus</PassportAdditionalInformation>
+          </Passport>
+          <Passport>
+            <PassportNumber>B65348454</PassportNumber>
+            <PassportAdditionalInformation>Iran</PassportAdditionalInformation>
           </Passport>
           <Passport>
             <PassportNumber>RE003666</PassportNumber>
@@ -158901,8 +158901,8 @@ Fazlolah
           <DOB>23/06/1952</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>United Kingdom</Nationality>
           <Nationality>Iran</Nationality>
+          <Nationality>United Kingdom</Nationality>
         </Nationalities>
         <Genders>
           <Gender>Male</Gender>
@@ -159022,8 +159022,8 @@ Mansour ZARRINGHALAM is or has been involved in conduct which facilitates hostil
           <DOB>22/03/1963</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>Iran</Nationality>
           <Nationality>St Kitts and Nevis</Nationality>
+          <Nationality>Iran</Nationality>
         </Nationalities>
         <Genders>
           <Gender>Male</Gender>
@@ -159153,9 +159153,9 @@ Pouria ZARRINGHALAM is associated with persons who have been involved in activit
           <DOB>28/08/1996</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>Iran</Nationality>
           <Nationality>St Kitts and Nevis</Nationality>
           <Nationality>United Kingdom</Nationality>
+          <Nationality>Iran</Nationality>
         </Nationalities>
         <Genders>
           <Gender>Male</Gender>
@@ -177929,7 +177929,7 @@ Permanent member and Deputy Secretary of the Security Council of the Russian Fed
     </IndividualDetails>
   </Designation>
   <Designation>
-    <LastUpdated>09/04/2025</LastUpdated>
+    <LastUpdated>17/12/2026</LastUpdated>
     <DateDesignated>31/12/2020</DateDesignated>
     <UniqueID>RUS0044</UniqueID>
     <OFSIGroupID>13181</OFSIGroupID>
@@ -177992,7 +177992,6 @@ Former member of the ‘National Council’ of the so-called ‘Donetsk's People
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>10/05/1980</DOB>
           <DOB>21/10/1983</DOB>
         </DOBs>
         <Nationalities>
@@ -178256,11 +178255,11 @@ Former Chairman of the Security and Defense Committee of the Federation Council 
         </Genders>
         <BirthDetails>
           <Location>
-            <TownOfBirth>Luhansk, Vorochilovgrad Oblast</TownOfBirth>
-          </Location>
-          <Location>
             <TownOfBirth>Vorochilovgrad</TownOfBirth>
             <CountryOfBirth>Ukrainian SSR (now Ukraine)</CountryOfBirth>
+          </Location>
+          <Location>
+            <TownOfBirth>Luhansk, Vorochilovgrad Oblast</TownOfBirth>
           </Location>
         </BirthDetails>
       </Individual>
@@ -178625,8 +178624,8 @@ Former so called 'Defence Minister' and former so-called 'Head' of the 'Luhansk 
           <Nationality>Russia</Nationality>
         </Nationalities>
         <Positions>
-          <Position>Former “Defence Minister”</Position>
           <Position>former “Head” of the so-called Luhansk People’s Republic</Position>
+          <Position>Former “Defence Minister”</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -180485,8 +180484,8 @@ Former so-called ‘deputy defence minister’ of the so-called ‘Donetsk Peopl
           <DOB>07/02/1960</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>Russia</Nationality>
           <Nationality>Ukraine</Nationality>
+          <Nationality>Russia</Nationality>
         </Nationalities>
         <Genders>
           <Gender>Male</Gender>
@@ -181352,8 +181351,8 @@ Chaliy became “People’s Mayor of Sevastopol” by popular acclamation 23 Feb
         </Nationalities>
         <Positions>
           <Position>Elected "People's Mayor of Sevastopol" on 23 February 2014.</Position>
-          <Position>Chair of the Legislative Assembly of Sevastopol</Position>
           <Position>Acting "Governor" of Sevastopol. (1 to 14 April 2014).</Position>
+          <Position>Chair of the Legislative Assembly of Sevastopol</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -182451,10 +182450,10 @@ One of the self-described leaders of the so-called ‘people' Republic of Donets
             <TownOfBirth>Sievierodonetsk</TownOfBirth>
           </Location>
           <Location>
-            <TownOfBirth>Lugansk Oblast</TownOfBirth>
+            <TownOfBirth>Severodonetsk</TownOfBirth>
           </Location>
           <Location>
-            <TownOfBirth>Severodonetsk</TownOfBirth>
+            <TownOfBirth>Lugansk Oblast</TownOfBirth>
           </Location>
         </BirthDetails>
       </Individual>
@@ -187395,16 +187394,16 @@ Illegal armed separatist group responsible for fighting against the Ukrainian go
       <PhoneNumber>+7 (967) 171-27-09</PhoneNumber>
       <PhoneNumber>-287</PhoneNumber>
       <PhoneNumber>-323</PhoneNumber>
-      <PhoneNumber>-647</PhoneNumber>
       <PhoneNumber>-774</PhoneNumber>
+      <PhoneNumber>-647</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>http://vk.com/polkdonbassa</Website>
     </Websites>
     <EmailAddresses>
       <EmailAddress>novoross24@mail.ru</EmailAddress>
-      <EmailAddress>voenkom.dnr@mail.ru</EmailAddress>
       <EmailAddress>mobilisation@novorossia.co</EmailAddress>
+      <EmailAddress>voenkom.dnr@mail.ru</EmailAddress>
     </EmailAddresses>
   </Designation>
   <Designation>
@@ -187566,8 +187565,8 @@ On 24 May 2014, the so-called “People’s Republics’ of Donetsk and Lugansk�
       <Website>https://novopressa.ru/</Website>
       <Website>https://novorussia.su/official|https://novopressa.ru/|https://novorussia-tv.ru/|https://novorussia.today/|http://novorossiia.ru/|https://www.novorosinform.org./</Website>
       <Website>https://novorussia.today/</Website>
-      <Website>https://www.novorosinform.org./</Website>
       <Website>https://novorussia-tv.ru/</Website>
+      <Website>https://www.novorosinform.org./</Website>
     </Websites>
   </Designation>
   <Designation>
@@ -192195,9 +192194,9 @@ Gennadiy TIMCHENKO is an involved person under the Russia (EU Exit) (Sanctions) 
           <DOB>09/11/1952</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>Armenia</Nationality>
           <Nationality>Russia</Nationality>
           <Nationality>Finland</Nationality>
+          <Nationality>Armenia</Nationality>
         </Nationalities>
         <Positions>
           <Position>Shareholder in Bank Russia</Position>
@@ -193757,8 +193756,8 @@ PJSC Sberbank (Public Joint-Stock Company Sberbank) is involved in obtaining a b
     <EntityDetails>
       <Entity>
         <TypeOfEntities>
-          <TypeOfEntity>Bank</TypeOfEntity>
           <TypeOfEntity>Financial Services Company</TypeOfEntity>
+          <TypeOfEntity>Bank</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
           <BusinessRegistrationNumber>1027700132195
@@ -194672,8 +194671,8 @@ Andrei Leonidovich KOSTIN is an involved person under the Russia (EU Exit) (Sanc
         <Positions>
           <Position>President of VTB Bank (PJSC)</Position>
           <Position>Chairman of VTB Bank (PJSC) Management Board</Position>
-          <Position>Chairman of the Strategy and Corporate Governance Committee</Position>
           <Position>Member of the Supervisory Council of VTB Bank (PJSC)</Position>
+          <Position>Chairman of the Strategy and Corporate Governance Committee</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -248334,12 +248333,12 @@ Vladimir Leonidovich SIVKOVICH is or has been involved in engaging in and provid
         </Nationalities>
         <NationalIdentifierDetails>
           <NationalIdentifier>
-            <NationalIdentifierNumber>2968200719</NationalIdentifierNumber>
-            <NationalIdentifierAdditionalInformation>1981040705733</NationalIdentifierAdditionalInformation>
-          </NationalIdentifier>
-          <NationalIdentifier>
             <NationalIdentifierNumber>1981040705733</NationalIdentifierNumber>
             <NationalIdentifierAdditionalInformation>Personal Identification Number</NationalIdentifierAdditionalInformation>
+          </NationalIdentifier>
+          <NationalIdentifier>
+            <NationalIdentifierNumber>2968200719</NationalIdentifierNumber>
+            <NationalIdentifierAdditionalInformation>1981040705733</NationalIdentifierAdditionalInformation>
           </NationalIdentifier>
         </NationalIdentifierDetails>
         <Genders>
@@ -265439,8 +265438,8 @@ Elena Petrovna TIMCHENKO is closely associated with Gennadiy Nikolayevich TIMCHE
           <DOB>21/12/1955</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>Russia</Nationality>
           <Nationality>Finland</Nationality>
+          <Nationality>Russia</Nationality>
         </Nationalities>
         <Genders>
           <Gender>Female</Gender>
@@ -268422,17 +268421,17 @@ Radiotechnical and Information Systems Concern is an involved person under the R
  The trust services sanctions were imposed on 21/03/2023.</UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>3B</AddressLine1>
-        <AddressLine2>Deryabina avenue</AddressLine2>
-        <AddressLine6>Izhevsk</AddressLine6>
-        <AddressPostalCode>394018</AddressPostalCode>
-        <AddressCountry>Russia</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>3</AddressLine1>
         <AddressLine2>Derjabin Pr</AddressLine2>
         <AddressLine6>Izhevsk</AddressLine6>
         <AddressPostalCode>426006</AddressPostalCode>
+        <AddressCountry>Russia</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine1>3B</AddressLine1>
+        <AddressLine2>Deryabina avenue</AddressLine2>
+        <AddressLine6>Izhevsk</AddressLine6>
+        <AddressPostalCode>394018</AddressPostalCode>
         <AddressCountry>Russia</AddressCountry>
       </Address>
     </Addresses>
@@ -270896,8 +270895,8 @@ The Secretary of State considers that there are reasonable grounds to suspect Se
     </Addresses>
     <PhoneNumbers>
       <PhoneNumber>+7(495) 9565415</PhoneNumber>
-      <PhoneNumber>+7(495) 9565414</PhoneNumber>
       <PhoneNumber>+7(499) 6500150</PhoneNumber>
+      <PhoneNumber>+7(495) 9565414</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>t-platforms.ru</Website>
@@ -271914,17 +271913,17 @@ The Special Technology Centre LLC (hereafter known as STC LLC) is a Russian enti
  The trust services sanctions were imposed on 21/03/2023.</UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>12 Lit. Pom 3 N</AddressLine1>
-        <AddressLine2>Apraksin Lane</AddressLine2>
-        <AddressLine6>St Petersburg</AddressLine6>
-        <AddressPostalCode>191023</AddressPostalCode>
-        <AddressCountry>Russia</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>lit. B, office 53</AddressLine1>
         <AddressLine2>21 Gzhatskaya street</AddressLine2>
         <AddressLine6>St Petersburg</AddressLine6>
         <AddressPostalCode>195220</AddressPostalCode>
+        <AddressCountry>Russia</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine1>12 Lit. Pom 3 N</AddressLine1>
+        <AddressLine2>Apraksin Lane</AddressLine2>
+        <AddressLine6>St Petersburg</AddressLine6>
+        <AddressPostalCode>191023</AddressPostalCode>
         <AddressCountry>Russia</AddressCountry>
       </Address>
     </Addresses>
@@ -275715,17 +275714,17 @@ JOINT STOCK COMPANY MOSCOW INDUSTRIAL BANK is a Russian commercial bank. It is o
           <TypeOfEntity>Financial Institution</TypeOfEntity>
         </TypeOfEntities>
         <Subsidiaries>
+          <Subsidiary>Agropromyshlenny Kompleks Voronezhski OOO, Anninskii Elevator OOO, Auditkonsalt OOO, Belinveststroi OOO, Dve Stolitsy OOO, Kontrakt OOO, Ladoga OOO, Nekommercheskaya Organizatsiya Fond Khimicheskoe Razoruzhenie I Konversiya  </Subsidiary>
           <Subsidiary>Azovskaya Zernovaya Kompaniya OOO 
 Ekspluatiruyushchaya Kompaniya Tsentr OOO </Subsidiary>
-          <Subsidiary>Agropromyshlenny Kompleks Voronezhski OOO, Anninskii Elevator OOO, Auditkonsalt OOO, Belinveststroi OOO, Dve Stolitsy OOO, Kontrakt OOO, Ladoga OOO, Nekommercheskaya Organizatsiya Fond Khimicheskoe Razoruzhenie I Konversiya  </Subsidiary>
         </Subsidiaries>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>Legal Entity Number 2534006SJ05GGKETEY75 (Russia) 
-Registration Number 1027739179160 (Russia) </BusinessRegistrationNumber>
           <BusinessRegistrationNumber>SWIFT/BIC MINNRUMM,
 BIK (RU) 044525600,
 Tax ID No. 7725039953 (Russia),
 Government Gazette Number 09317135 (Russia)</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>Legal Entity Number 2534006SJ05GGKETEY75 (Russia) 
+Registration Number 1027739179160 (Russia) </BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -280903,8 +280902,8 @@ Mikhail Vasilyevich Klyukin is an “involved person” under the Russia (Sancti
           </Passport>
         </PassportDetails>
         <Nationalities>
-          <Nationality>Cyprus</Nationality>
           <Nationality>Russia</Nationality>
+          <Nationality>Cyprus</Nationality>
         </Nationalities>
         <Positions>
           <Position>Member of the Supervisory Board Sovcombank</Position>
@@ -281268,8 +281267,8 @@ Olga Yurievna Golodets is an “involved person” under the Russia (Sanctions) 
           <Nationality>Russia</Nationality>
         </Nationalities>
         <Positions>
-          <Position>Deputy Chairman of Sberbank’s Executive Board</Position>
           <Position>Former Deputy Prime Minister of Russia</Position>
+          <Position>Deputy Chairman of Sberbank’s Executive Board</Position>
         </Positions>
         <Genders>
           <Gender>Female</Gender>
@@ -291831,8 +291830,8 @@ Vitaly Anatolyevich Markelov is an “involved person” under the Russia (Sanct
           <Nationality>Russia</Nationality>
         </Nationalities>
         <Positions>
-          <Position>Deputy Chairman of the Management Board of Gazprom</Position>
           <Position>Executive Director, Gazprom</Position>
+          <Position>Deputy Chairman of the Management Board of Gazprom</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -295983,8 +295982,8 @@ Demetris Ioannides is Managing Director of Cyprus-based corporate services provi
           <DOB>28/09/1943</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>United Kingdom</Nationality>
           <Nationality>Cyprus</Nationality>
+          <Nationality>United Kingdom</Nationality>
         </Nationalities>
         <Positions>
           <Position>Managing Director  Meritservus HC Limited</Position>
@@ -307794,8 +307793,8 @@ ladislav Vladimirovich SVIBLOV is an involved person under the Russia (Sanctions
           <DOB>09/01/1980</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>Lithuania</Nationality>
           <Nationality>Russia</Nationality>
+          <Nationality>Lithuania</Nationality>
         </Nationalities>
         <NationalIdentifierDetails>
           <NationalIdentifier>
@@ -310984,8 +310983,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <DOB>09/12/1985</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>Cyprus</Nationality>
           <Nationality>Russia</Nationality>
+          <Nationality>Cyprus</Nationality>
         </Nationalities>
         <Genders>
           <Gender>Female</Gender>
@@ -315057,19 +315056,19 @@ HENGSHUI YUANCHEM TRADING LIMITED is an involved person under the Russia (Sancti
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>No. 365 Xinhua Street</AddressLine1>
-        <AddressLine5>Hebei Province</AddressLine5>
-        <AddressLine6>Hengshui City</AddressLine6>
-        <AddressPostalCode>053000</AddressPostalCode>
-        <AddressCountry>China</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>No. 29 Qiantong Road</AddressLine1>
         <AddressLine2>Qiaotou Town</AddressLine2>
         <AddressLine3>Wuyi County</AddressLine3>
         <AddressLine4>Hengshui</AddressLine4>
         <AddressLine5>Hebei Province</AddressLine5>
         <AddressLine6>Hengshui City</AddressLine6>
+        <AddressCountry>China</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine1>No. 365 Xinhua Street</AddressLine1>
+        <AddressLine5>Hebei Province</AddressLine5>
+        <AddressLine6>Hengshui City</AddressLine6>
+        <AddressPostalCode>053000</AddressPostalCode>
         <AddressCountry>China</AddressCountry>
       </Address>
     </Addresses>
@@ -316206,8 +316205,8 @@ VNIIR Progress is an involved person under The Russia (Sanctions) (EU Exit) Regu
       <PhoneNumber>+7 8352 390029</PhoneNumber>
     </PhoneNumbers>
     <Websites>
-      <Website>vniir-progress.ru</Website>
       <Website>Vniir.ru</Website>
+      <Website>vniir-progress.ru</Website>
     </Websites>
     <EmailAddresses>
       <EmailAddress>progress@vniir.ru</EmailAddress>
@@ -316218,8 +316217,8 @@ VNIIR Progress is an involved person under The Russia (Sanctions) (EU Exit) Regu
           <TypeOfEntity>Closed Joint Stock Company</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN: 1112130013270</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>TIN: 2130094170</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 1112130013270</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -320201,15 +320200,15 @@ VIRMAVIA OÜ is an involved person under the Russia (Sanctions) (EU Exit) Regu
     </Addresses>
     <PhoneNumbers>
       <PhoneNumber>+372 58439040</PhoneNumber>
-      <PhoneNumber>+372 712 3519</PhoneNumber>
       <PhoneNumber>+372 602 7990</PhoneNumber>
+      <PhoneNumber>+372 712 3519</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://virmavia.com</Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>accountant@virmavia.com</EmailAddress>
       <EmailAddress>natalia.khirevich@gmail.com</EmailAddress>
+      <EmailAddress>accountant@virmavia.com</EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -320372,8 +320371,8 @@ involved person" under the Russia (Sanctions) (EU Exit) Regulations 2019 because
           <TypeOfEntity>Joint Stock Company</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN: 1027700456024</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN: 7725075060</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 1027700456024</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -320450,8 +320449,8 @@ ELESAR GRUPP is an involved person under the Russia (Sanctions) (EU Exit) Regula
           <TypeOfEntity>Limited Liability Company</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN: 1207800103301</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>TIN: 7806575286</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 1207800103301</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -321003,8 +321002,8 @@ TSK VEKTOR is an involved person under the Russia (Sanctions) (EU Exit) Regulati
           <TypeOfEntity>Limited Liability Company</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN: 1153850042246</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN: 3849055365</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 1153850042246</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -321115,8 +321114,8 @@ Limited Liability Company Open Systems Development Technology is an involved per
           <TypeOfEntity>Limited Liability Company</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>INN: 7706818288</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>OGRN: 5147746464256 </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>INN: 7706818288</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -321574,8 +321573,8 @@ KAZSTANEX LIMITED LIABILITY PARTNERSHIP is an involved person under the Russia (
     </Addresses>
     <PhoneNumbers>
       <PhoneNumber>+ 7 705 554 0424</PhoneNumber>
-      <PhoneNumber>+7 (727) 226 2466</PhoneNumber>
       <PhoneNumber>+7 (775) 554 0454</PhoneNumber>
+      <PhoneNumber>+7 (727) 226 2466</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://kazstanex.kz/ </Website>
@@ -330793,10 +330792,10 @@ NEWAY CNC EQUIPMENT (SUZHOU) CO LTD, is an involved person under the Russia (San
       </Address>
     </Addresses>
     <PhoneNumbers>
+      <PhoneNumber>+86 512 6239 2186</PhoneNumber>
       <PhoneNumber>+86 512 6239 9980</PhoneNumber>
       <PhoneNumber>+86 512-6607 1116</PhoneNumber>
       <PhoneNumber>+86 512-6607 6668</PhoneNumber>
-      <PhoneNumber>+86 512 6239 2186</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>http://www.newaycnc.com</Website>
@@ -331661,8 +331660,8 @@ Federalnoe Kazennoe Predpriiatie Gosudarstvennyi Nauchno Issledovatelskii Instit
     </Addresses>
     <PhoneNumbers>
       <PhoneNumber>+7 (843) 560-20-12 </PhoneNumber>
-      <PhoneNumber>+7 (843) 555-68-30</PhoneNumber>
       <PhoneNumber>+7 (843) 564-60-03 </PhoneNumber>
+      <PhoneNumber>+7 (843) 555-68-30</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://www.gniihp.ru/ </Website>
@@ -332379,8 +332378,8 @@ LLC GRANT-TRADE is or has been involved in destabilising Ukraine or undermining 
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
           <BusinessRegistrationNumber>INN – 7722779734</BusinessRegistrationNumber>
-          <BusinessRegistrationNumber>KPP - 772201001</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>OGRN – 1127746497328</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>KPP - 772201001</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -334500,15 +334499,15 @@ The Secretary of State considers that there are reasonable grounds to suspect th
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>80/1, Moskovskaya Street</AddressLine1>
-        <AddressLine6>Bishkek</AddressLine6>
-        <AddressPostalCode>720021</AddressPostalCode>
-        <AddressCountry>Kyrgyzstan</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>40/4, Togolok Moldo</AddressLine1>
         <AddressLine6>Bishkek</AddressLine6>
         <AddressPostalCode>720001</AddressPostalCode>
+        <AddressCountry>Kyrgyzstan</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine1>80/1, Moskovskaya Street</AddressLine1>
+        <AddressLine6>Bishkek</AddressLine6>
+        <AddressPostalCode>720021</AddressPostalCode>
         <AddressCountry>Kyrgyzstan</AddressCountry>
       </Address>
     </Addresses>
@@ -342847,9 +342846,9 @@ PIONEER TRADE LLC is or has been involved in obtaining a benefit from or support
     </Addresses>
     <PhoneNumbers>
       <PhoneNumber>+7 (3852) 506-555</PhoneNumber>
-      <PhoneNumber>+7 (3852) 55-02-20 </PhoneNumber>
       <PhoneNumber>+7 (3852) 55-02-00</PhoneNumber>
       <PhoneNumber>+7 (3852) 63-11-51</PhoneNumber>
+      <PhoneNumber>+7 (3852) 55-02-20 </PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>trade-pioneer.ru </Website>
@@ -346133,8 +346132,8 @@ JSC METAFRAX CHEMICALS is involved in obtaining a benefit from or supporting the
           <ParentCompany>Joint Stock Company Ruschem</ParentCompany>
         </ParentCompanies>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>INN: 5913001268</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>OGRN: 1025901777571</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>INN: 5913001268</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -347033,9 +347032,9 @@ Non-bank Credit Organization Joint-Stock Company “Petersburg Settlement Center
       </Address>
     </Addresses>
     <PhoneNumbers>
+      <PhoneNumber>+7 (812) 655-74-30</PhoneNumber>
       <PhoneNumber>+7 (812) 655-74-31</PhoneNumber>
       <PhoneNumber>+7 (812) 324-3806</PhoneNumber>
-      <PhoneNumber>+7 (812) 655-74-30</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>www.spsc.ru</Website>
@@ -363873,8 +363872,8 @@ HeliCo Group is an “involved person” under the Russia (Sanctions) (EU Exit) 
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+7 (861) 624-35-65</PhoneNumber>
       <PhoneNumber>8-800-500-69-60</PhoneNumber>
+      <PhoneNumber>+7 (861) 624-35-65</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website> HeliCo-russia.ru</Website>
@@ -364027,8 +364026,8 @@ ABSOLUT TRADE LLC is an "involved person" under the Russia (Sanctions) (EU Exit)
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+7 495 234 9939 </PhoneNumber>
       <PhoneNumber>+7 495 234 9939</PhoneNumber>
+      <PhoneNumber>+7 495 234 9939 </PhoneNumber>
       <PhoneNumber>+7 495 287 8456</PhoneNumber>
       <PhoneNumber>7 495 580 7183</PhoneNumber>
     </PhoneNumbers>
@@ -364205,8 +364204,8 @@ NPK PROGRESS is an "involved person" under the Russia (Sanctions) (EU Exit) Regu
       <Website>https://npkprogress.ru/ </Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>info-zakaz@npkpro.ru </EmailAddress>
       <EmailAddress>npk.progress@gmail.com </EmailAddress>
+      <EmailAddress>info-zakaz@npkpro.ru </EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -365830,15 +365829,15 @@ The Secretary of State has reasonable grounds to suspect that JSC SOLID BANK is 
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>8 (800) 775-56-06 </PhoneNumber>
       <PhoneNumber>+7 495 924 75 00 </PhoneNumber>
+      <PhoneNumber>8 (800) 775-56-06 </PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://solidbank.ru </Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>bank@solidbank.ru </EmailAddress>
       <EmailAddress>ckp@solidbank.ru </EmailAddress>
+      <EmailAddress>bank@solidbank.ru </EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -366015,13 +366014,13 @@ Transstroibank
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+7 495 788 17 68 </PhoneNumber>
       <PhoneNumber>+7 495 786 37 73 </PhoneNumber>
+      <PhoneNumber>+7 495 788 17 68 </PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>http://www.tsbnk.ru</Website>
-      <Website>http://www.transstroibank.ru  </Website>
       <Website>http://www.transstroybank.ru  </Website>
+      <Website>http://www.transstroibank.ru  </Website>
     </Websites>
     <EmailAddresses>
       <EmailAddress>tsbank@transstroybank.ru  </EmailAddress>
@@ -370621,10 +370620,10 @@ The Secretary of State has reasonable grounds to suspect that FARGONA KIMYO ZAVO
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+998 91 681 82 14</PhoneNumber>
       <PhoneNumber>+998 93 501 03 32</PhoneNumber>
-      <PhoneNumber>+998 90 231 31 49</PhoneNumber>
       <PhoneNumber>+998 90 533 64 84</PhoneNumber>
+      <PhoneNumber>+998 91 681 82 14</PhoneNumber>
+      <PhoneNumber>+998 90 231 31 49</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://fergchem.com/</Website>
@@ -370692,8 +370691,8 @@ The Secretary of State has reasonable grounds to suspect that GELION BUSINESS TR
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+998 90 924 66 65</PhoneNumber>
       <PhoneNumber>+998 94 100-80-55</PhoneNumber>
+      <PhoneNumber>+998 90 924 66 65</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://gelion.uz/ </Website>
@@ -377928,16 +377927,16 @@ involved person" under the Russia (Sanctions) (EU Exit) Regulations 2019 because
     </Addresses>
     <PhoneNumbers>
       <PhoneNumber>+7 845 230-80-51</PhoneNumber>
-      <PhoneNumber>+7 845 230-81-72</PhoneNumber>
       <PhoneNumber>+7 845 230-81-78</PhoneNumber>
+      <PhoneNumber>+7 845 230-81-72</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>www.sepo.ru</Website>
     </Websites>
     <EmailAddresses>
       <EmailAddress>zem@sepo.ru</EmailAddress>
-      <EmailAddress>sepo-energo@mail.ru </EmailAddress>
       <EmailAddress>director@sepo.ru</EmailAddress>
+      <EmailAddress>sepo-energo@mail.ru </EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -381770,8 +381769,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <TypeOfEntity>Limited Liability Company</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>INN: 7751154399</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>OGRN: 1197746016049</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>INN: 7751154399</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -382169,10 +382168,10 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>7 (495) 258 33 50</PhoneNumber>
-      <PhoneNumber>8 (800) 200 00 24</PhoneNumber>
       <PhoneNumber>8 (800) 600 46 57</PhoneNumber>
       <PhoneNumber>8 (495) 787-89-55</PhoneNumber>
+      <PhoneNumber>7 (495) 258 33 50</PhoneNumber>
+      <PhoneNumber>8 (800) 200 00 24</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://tochka.com</Website>
@@ -382407,13 +382406,13 @@ JOINT-STOCK COMPANY COMMERCIAL BANK “LANTA-BANK”
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+7 (495) 957-00-00</PhoneNumber>
       <PhoneNumber>+8 800 100-67-00</PhoneNumber>
+      <PhoneNumber>+7 (495) 957-00-00</PhoneNumber>
     </PhoneNumbers>
     <Websites>
+      <Website>https://www.lanta.ru</Website>
       <Website>https://lanta.ru</Website>
       <Website>www.lanta.ru</Website>
-      <Website>https://www.lanta.ru</Website>
     </Websites>
     <EmailAddresses>
       <EmailAddress>mail@lanta.ru</EmailAddress>
@@ -382514,9 +382513,9 @@ The Secretary of State considers that there are reasonable grounds to suspect th
     </Addresses>
     <PhoneNumbers>
       <PhoneNumber>8(800)1000 600</PhoneNumber>
-      <PhoneNumber>8(343)355 75 75</PhoneNumber>
       <PhoneNumber>8(495)771 70 95</PhoneNumber>
       <PhoneNumber>+7 343 355 75 75</PhoneNumber>
+      <PhoneNumber>8(343)355 75 75</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>http://sinara.ru</Website>
@@ -382524,9 +382523,9 @@ The Secretary of State considers that there are reasonable grounds to suspect th
     </Websites>
     <EmailAddresses>
       <EmailAddress>clients@skbbank.ru</EmailAddress>
-      <EmailAddress>digital@sinara.ru</EmailAddress>
       <EmailAddress>orders@sinara.ru</EmailAddress>
       <EmailAddress>orders@delo.ru</EmailAddress>
+      <EmailAddress>digital@sinara.ru</EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -382615,12 +382614,12 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           </NationalIdentifier>
         </NationalIdentifierDetails>
         <Positions>
+          <Position>Supervisor of DALIAN UNIMATIC TRADING CO., LTD.</Position>
           <Position>Minority shareholder of LLC UNIMATIC-MSK</Position>
           <Position>Minority shareholder of DALIAN UNITECH TRADING CO., LTD.</Position>
           <Position>Owner of LLC NATSPROMKOMPLEKT</Position>
           <Position>Co-owner of LLC NATSPROMRESURS</Position>
           <Position>President of LLC UNIMATIC</Position>
-          <Position>Supervisor of DALIAN UNIMATIC TRADING CO., LTD.</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -382707,12 +382706,12 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           </NationalIdentifier>
         </NationalIdentifierDetails>
         <Positions>
-          <Position>Owner of LLC UNIMATIC</Position>
+          <Position>Owner of LLC GRAVITAL</Position>
           <Position>Owner of DALIAN UNIMATIC TRADING CO., LTD.</Position>
           <Position>Owner of DALIAN UNITECH TRADING CO., LTD.</Position>
           <Position>Owner of LLC HUSTLE SHIFT</Position>
           <Position>Owner of LLC 2D6</Position>
-          <Position>Owner of LLC GRAVITAL</Position>
+          <Position>Owner of LLC UNIMATIC</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -384102,8 +384101,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
     <EntityDetails>
       <Entity>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN: 1026000899682</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN: 6025018018</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 1026000899682</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -384178,8 +384177,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
     <EntityDetails>
       <Entity>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN: 1121650019567</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN: 1650252110</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 1121650019567</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -384251,8 +384250,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
     <EntityDetails>
       <Entity>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN: 1150280012211</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN: 0264070057</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 1150280012211</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -384321,8 +384320,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
     <EntityDetails>
       <Entity>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN: 1187847186339</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN: 7810733560</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 1187847186339</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -384543,16 +384542,16 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+86 371 60973290</PhoneNumber>
       <PhoneNumber>+86 371 60308992</PhoneNumber>
+      <PhoneNumber>+86 371 60973290</PhoneNumber>
     </PhoneNumbers>
     <Websites>
-      <Website>https://www.timewaymachinery.com/</Website>
       <Website>timewaymachine.com</Website>
+      <Website>https://www.timewaymachinery.com/</Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>timeway@aliyun.com</EmailAddress>
       <EmailAddress>info@timewaymachine.com</EmailAddress>
+      <EmailAddress>timeway@aliyun.com</EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -385073,8 +385072,8 @@ destabilising Ukraine or undermining or threatening the territorial integrity, s
       <Website>www.minospace.cn</Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>maming@minospace.cn</EmailAddress>
       <EmailAddress>minospace@minospace.cn</EmailAddress>
+      <EmailAddress>maming@minospace.cn</EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -385616,8 +385615,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       <Website>www.absolutbank.ru </Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>info@absolutbank.ru</EmailAddress>
       <EmailAddress>anti.corr@absolutbank.ru </EmailAddress>
+      <EmailAddress>info@absolutbank.ru</EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -385860,10 +385859,10 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       <PhoneNumber>8 (495) 775-65-55 </PhoneNumber>
     </PhoneNumbers>
     <Websites>
-      <Website>http://vk.com/forabank </Website>
-      <Website>https://forabank.ru </Website>
       <Website>https://www.forabank.ru </Website>
       <Website>www.forabank.ru </Website>
+      <Website>https://forabank.ru </Website>
+      <Website>http://vk.com/forabank </Website>
     </Websites>
     <EmailAddresses>
       <EmailAddress>broker@forabank.ru </EmailAddress>
@@ -385874,10 +385873,10 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <TypeOfEntity>JOINT-STOCK COMPANY</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>BIK (RU): 044525341</BusinessRegistrationNumber>
-          <BusinessRegistrationNumber>Russia Licence No. – 1885 </BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN: 7704113772 </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>BIK (RU): 044525341</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>OGRN: 1027739553764 </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>Russia Licence No. – 1885 </BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -386455,8 +386454,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <TypeOfEntity>Limited Liability Company</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>INN – 7805349407</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>OGRN - 1167847135059</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>INN – 7805349407</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -386997,8 +386996,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <TypeOfEntity>Limited Liability Company</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN: 1193850025467</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN: 3810081395</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 1193850025467</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -387790,10 +387789,10 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+8 800 5050040</PhoneNumber>
-      <PhoneNumber>+ 7 812 6355088</PhoneNumber>
       <PhoneNumber>+7 812 3279090</PhoneNumber>
       <PhoneNumber>+7 812 6355070</PhoneNumber>
+      <PhoneNumber>+8 800 5050040</PhoneNumber>
+      <PhoneNumber>+ 7 812 6355088</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://www.eltech.spb.ru/</Website>
@@ -388321,8 +388320,8 @@ The Secretary of State considers there are reasonable grounds to suspect that TA
       <Website>https://www.tanaq.co.th/ </Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>info@tanaq.co.th </EmailAddress>
       <EmailAddress>equipment_supply@tanaq.co.th </EmailAddress>
+      <EmailAddress>info@tanaq.co.th </EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -394701,8 +394700,8 @@ NUEVA CRYPTOLOGIA, SOCIEDAD POR ACCIONES SIMPLIFICADA DE CAPITAL VARIABLE (S.A.S
       <Website>https://abcex.io/</Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>legal@abcex.io</EmailAddress>
       <EmailAddress>support@abcex.io</EmailAddress>
+      <EmailAddress>legal@abcex.io</EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -394874,10 +394873,10 @@ RAPIRA GROUP LLC is an involved person under the Russia (Sanctions) (EU Exit) Re
       </Address>
     </Addresses>
     <Websites>
-      <Website>Rapira.io</Website>
-      <Website>Rapira.org</Website>
       <Website>Rapira24.ru</Website>
       <Website>Rapiras.ru</Website>
+      <Website>Rapira.io</Website>
+      <Website>Rapira.org</Website>
       <Website>Rapira.net</Website>
     </Websites>
     <EmailAddresses>
@@ -395220,8 +395219,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       </Address>
     </Addresses>
     <Websites>
-      <Website>https://www.bitpapa.com</Website>
       <Website>https://www.bitpapa.org</Website>
+      <Website>https://www.bitpapa.com</Website>
     </Websites>
     <EmailAddresses>
       <EmailAddress>support@bitpapa.com</EmailAddress>
@@ -396121,10 +396120,10 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+7 (495) 967-8182</PhoneNumber>
-      <PhoneNumber>+7 (499) 300-9832</PhoneNumber>
       <PhoneNumber>Fax +7 (495) 967-8133</PhoneNumber>
       <PhoneNumber>8-800-2008-600</PhoneNumber>
+      <PhoneNumber>+7 (495) 967-8182</PhoneNumber>
+      <PhoneNumber>+7 (499) 300-9832</PhoneNumber>
     </PhoneNumbers>
     <EmailAddresses>
       <EmailAddress>info@evrofinance.ru</EmailAddress>
@@ -396135,10 +396134,10 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <TypeOfEntity>Bank</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
+          <BusinessRegistrationNumber>OGRN 1027700565970</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>KPP 997950001 / 770401001</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>BIC 044525204</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>TIN 7703115760</BusinessRegistrationNumber>
-          <BusinessRegistrationNumber>KPP 997950001 / 770401001</BusinessRegistrationNumber>
-          <BusinessRegistrationNumber>OGRN 1027700565970</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>Correspondent account: 30101810900000000204 in OCC No 1 of the Main Directorate of the Bank of Russia for the Central Federal District,</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
@@ -396226,9 +396225,9 @@ The Secretary of State considers that there are reasonable grounds to suspect JO
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+7 (495) 221-60-35</PhoneNumber>
       <PhoneNumber>+7 499 253-31-33</PhoneNumber>
       <PhoneNumber>+7 495 787-37-96</PhoneNumber>
+      <PhoneNumber>+7 (495) 221-60-35</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://bank.yandex.ru</Website>
@@ -396515,8 +396514,8 @@ involved person" under the Russia (Sanctions) (EU Exit) Regulations 2019 because
           <TypeOfEntity>Limited Liability Company</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN - 1147748155213</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN – 7715145536 </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN - 1147748155213</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -396596,8 +396595,8 @@ involved person" under the Russia (Sanctions) (EU Exit) Regulations 2019 because
           <TypeOfEntity>Closed Joint Stock Company </TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN: 1023100009569</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN:3129002923 </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 1023100009569</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -396766,8 +396765,8 @@ LLC NEPTUNE CO LTD is or has been involved in obtaining a benefit from or suppor
       <Website>neptun-co.com</Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>neptun-co@inbox.ru</EmailAddress>
       <EmailAddress>office@neptun-co.com</EmailAddress>
+      <EmailAddress>neptun-co@inbox.ru</EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -397455,8 +397454,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <TypeOfEntity>Joint Stock Company  </TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>Russia OGRN - 1027802763240 </BusinessRegistrationNumber>
           <BusinessRegistrationNumber>Russia INN – 7805013333 </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>Russia OGRN - 1027802763240 </BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -397602,8 +397601,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <TypeOfEntity>Limited Liability Company </TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>INN: 5010027226 </BusinessRegistrationNumber>
           <BusinessRegistrationNumber>OGRN: 1025001414283 </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>INN: 5010027226 </BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -398690,8 +398689,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           </NationalIdentifier>
         </NationalIdentifierDetails>
         <Positions>
-          <Position>Former director of LLC NEPTUNE CO LTD</Position>
           <Position>GRU officer</Position>
+          <Position>Former director of LLC NEPTUNE CO LTD</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -398897,10 +398896,10 @@ Stanislav Sergeyevich POPOV is, or has been, obtaining a benefit from or support
           </NationalIdentifier>
         </NationalIdentifierDetails>
         <Positions>
+          <Position>Director of LLC MAGNUS LINK</Position>
           <Position>GRU officer</Position>
           <Position>Director of LLC NEPTUNE CO LTD</Position>
           <Position>Owner of LLC MAGNUS LINK</Position>
-          <Position>Director of LLC MAGNUS LINK</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -401935,8 +401934,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       <Website>https://www.metcomplect.ru/   </Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>info@metcomplect.ru </EmailAddress>
       <EmailAddress>metcomplect@yandex.ru</EmailAddress>
+      <EmailAddress>info@metcomplect.ru </EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -402015,8 +402014,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       <Website>https://ncmetal.ru/en/</Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>info@ncmetal.ru </EmailAddress>
       <EmailAddress>lab@ncmetal.ru</EmailAddress>
+      <EmailAddress>info@ncmetal.ru </EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -402162,16 +402161,16 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+7 9199 039650 </PhoneNumber>
       <PhoneNumber>+7 (495) 380-00-01 </PhoneNumber>
       <PhoneNumber>+7 925 152 18 12 </PhoneNumber>
+      <PhoneNumber>+7 9199 039650 </PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>www.tehnolux.ru</Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>Feropont777@gmail.com </EmailAddress>
       <EmailAddress>Tehnoluks1@mail.ru </EmailAddress>
+      <EmailAddress>Feropont777@gmail.com </EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -402335,17 +402334,17 @@ The Secretary of State considers that there are reasonable grounds to suspect LI
       </Address>
     </Addresses>
     <PhoneNumbers>
+      <PhoneNumber>+7 (800) 555-89-21</PhoneNumber>
       <PhoneNumber>+7 (495) 215-24-08</PhoneNumber>
       <PhoneNumber>+7 (800) 555-89-82</PhoneNumber>
-      <PhoneNumber>+7 (800) 555-89-21</PhoneNumber>
     </PhoneNumbers>
     <Websites>
-      <Website>https://finance.ozon.ru</Website>
       <Website>https://t.me/ozon_bank_official</Website>
+      <Website>https://finance.ozon.ru</Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>infobank@ozon.ru</EmailAddress>
       <EmailAddress>help@finance.ozon.ru</EmailAddress>
+      <EmailAddress>infobank@ozon.ru</EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -402453,10 +402452,10 @@ The Secretary of State considers that there are reasonable grounds to suspect ST
           <TypeOfEntity>JOINT-STOCK COMPANY</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>Central Bank of Russia licence: 2790</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>TIN 7704001959
 </BusinessRegistrationNumber>
           <BusinessRegistrationNumber>OGRN 1027739109133</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>Central Bank of Russia licence: 2790</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -402635,11 +402634,11 @@ JSC REALIST BANK is or has been obtaining a benefit from or supporting the Gover
           <ParentCompany>LLC "BUREAUCRAT"</ParentCompany>
         </ParentCompanies>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>Legal Entity Identifier - 2534007T2QFUSCHQPU36</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>SWIFT/BIC - BIJORU66</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>Russia INN - 3801002781</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>Legal Entity Identifier - 2534007T2QFUSCHQPU36</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>Russia OGRN - 1023800000124
 </BusinessRegistrationNumber>
-          <BusinessRegistrationNumber>Russia INN - 3801002781</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -402728,9 +402727,9 @@ PJSC BANK STAVR is or has been obtaining a benefit from or supporting the Govern
           <TypeOfEntity>PUBLIC JOINT STOCK COMPANY </TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
+          <BusinessRegistrationNumber>OGRN - 1022600000092</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN – 2634028786
 </BusinessRegistrationNumber>
-          <BusinessRegistrationNumber>OGRN - 1022600000092</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -402818,13 +402817,13 @@ JSC TELEPORT BANK is or has been obtaining a benefit from or supporting the Gove
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
           <BusinessRegistrationNumber>OGRN: 1077711000080</BusinessRegistrationNumber>
-          <BusinessRegistrationNumber>OKVED 64.19</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>BIK 044525273</BusinessRegistrationNumber>
-          <BusinessRegistrationNumber>TIN 7750004175
-</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>KPP 770601001</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>KPP 997950001</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>OKPO 09141558</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OKVED 64.19</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>TIN 7750004175
+</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -405340,12 +405339,12 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       <PhoneNumber>+7 (495) 229-00-50</PhoneNumber>
     </PhoneNumbers>
     <Websites>
-      <Website>http://bankck.ru</Website>
-      <Website>https://open.capitalkredit.ru</Website>
       <Website>http:// bankstolichnykredit.rf</Website>
       <Website>http:// kbstolichnycredit.rf</Website>
       <Website>http://www.bankintegral.ru</Website>
       <Website>http://www.capitalkredit.ru</Website>
+      <Website>https://open.capitalkredit.ru</Website>
+      <Website>http://bankck.ru</Website>
     </Websites>
     <EntityDetails>
       <Entity>
@@ -405526,8 +405525,8 @@ and activities linked to and continued via HELEKET.
       </Address>
     </Addresses>
     <Websites>
-      <Website>https://heleket.com/</Website>
       <Website>www.Cryptomus.com</Website>
+      <Website>https://heleket.com/</Website>
     </Websites>
     <EmailAddresses>
       <EmailAddress>support@cryptomus.com</EmailAddress>
@@ -405809,8 +405808,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+7 (4742) 75-50-01</PhoneNumber>
       <PhoneNumber>+7 (495) 646 28 24 </PhoneNumber>
+      <PhoneNumber>+7 (4742) 75-50-01</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://prime-top.ru/</Website>
@@ -406221,10 +406220,10 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <TypeOfEntity>Limited Liability Company</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>INN: 7727518729 </BusinessRegistrationNumber>
           <BusinessRegistrationNumber> 
 
 OGRN: 1047796617494 </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>INN: 7727518729 </BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -409143,8 +409142,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       <Website>https://cncplus.ru/   </Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>cnc@cncplus.ru </EmailAddress>
       <EmailAddress>n_kovr@list.ru </EmailAddress>
+      <EmailAddress>cnc@cncplus.ru </EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -410910,8 +410909,8 @@ The Secretary of State has reasonable grounds to suspect that IMO 9299135 is, ha
           <Nationality>Somalia</Nationality>
         </Nationalities>
         <Positions>
-          <Position>Colonel</Position>
           <Position>Sheikh</Position>
+          <Position>Colonel</Position>
         </Positions>
         <BirthDetails>
           <Location>
@@ -411263,9 +411262,9 @@ The Secretary of State has reasonable grounds to suspect that IMO 9299135 is, ha
       <Individual>
         <DOBs>
           <DOB>dd/mm/1979</DOB>
-          <DOB>dd/mm/1982</DOB>
           <DOB>dd/mm/1980</DOB>
           <DOB>dd/mm/1981</DOB>
+          <DOB>dd/mm/1982</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Somalia</Nationality>
@@ -412335,10 +412334,10 @@ The Secretary of State has reasonable grounds to suspect that IMO 9299135 is, ha
     <IndividualDetails>
       <Individual>
         <DOBs>
+          <DOB>dd/mm/1957</DOB>
           <DOB>dd/mm/1958</DOB>
           <DOB>dd/mm/1959</DOB>
           <DOB>dd/mm/1960</DOB>
-          <DOB>dd/mm/1957</DOB>
           <DOB>dd/mm/1961</DOB>
           <DOB>dd/mm/1962</DOB>
         </DOBs>
@@ -413918,9 +413917,9 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <Nationality>South Sudan</Nationality>
         </Nationalities>
         <Positions>
-          <Position>Deputy Army Chief for Disarmament and Mobilisation </Position>
           <Position>SSPDF Deputy Chief of Defence Forces</Position>
           <Position>SSPDF Assistant Chief of Defence Forces for Mobilisation and Disarmament</Position>
+          <Position>Deputy Army Chief for Disarmament and Mobilisation </Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -413992,8 +413991,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <Nationality>South Sudan</Nationality>
         </Nationalities>
         <Positions>
-          <Position>Former Chief of South Sudan People's Defence Forces</Position>
           <Position>Under-Secretary General to the Minister of Defence</Position>
+          <Position>Former Chief of South Sudan People's Defence Forces</Position>
           <Position>General of SSPDF</Position>
         </Positions>
         <Genders>
@@ -416083,9 +416082,9 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <Nationality>Sudan</Nationality>
         </Nationalities>
         <Positions>
-          <Position>Former Senior RSF Commander</Position>
           <Position>Head of the Sudan Shield Forces</Position>
           <Position>Senior SAF Commander</Position>
+          <Position>Former Senior RSF Commander</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -417188,9 +417187,6 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       <Individual>
         <PassportDetails>
           <Passport>
-            <PassportNumber>FB793884</PassportNumber>
-          </Passport>
-          <Passport>
             <PassportNumber> FM684476</PassportNumber>
           </Passport>
           <Passport>
@@ -417199,12 +417195,15 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <Passport>
             <PassportNumber>PU683987</PassportNumber>
           </Passport>
+          <Passport>
+            <PassportNumber>FB793884</PassportNumber>
+          </Passport>
         </PassportDetails>
         <Nationalities>
+          <Nationality>Ukraine</Nationality>
+          <Nationality>Ukraine</Nationality>
+          <Nationality>Ukraine</Nationality>
           <Nationality>Sudan</Nationality>
-          <Nationality>Ukraine</Nationality>
-          <Nationality>Ukraine</Nationality>
-          <Nationality>Ukraine</Nationality>
           <Nationality>Ukraine</Nationality>
         </Nationalities>
         <Genders>
@@ -418873,9 +418872,9 @@ There are reasonable grounds to suspect that they are an involved person under t
           <DOB>dd/mm/1952</DOB>
         </DOBs>
         <Positions>
-          <Position>Minister of Defence</Position>
           <Position>Vice President of the Council of Ministers</Position>
           <Position>Deputy Prime Minister</Position>
+          <Position>Minister of Defence</Position>
         </Positions>
       </Individual>
     </IndividualDetails>
@@ -421532,8 +421531,8 @@ There are reasonable grounds to suspect that they are an involved person under t
         </Nationalities>
         <Positions>
           <Position>President of Aleppo Chamber of Industry</Position>
-          <Position>Chairman of the Federation of Chambers of Industry. Appointed in 16 December 2018</Position>
           <Position>Vice-chairman of Cham Holding</Position>
+          <Position>Chairman of the Federation of Chambers of Industry. Appointed in 16 December 2018</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -423376,8 +423375,8 @@ There are reasonable grounds to suspect that they are an involved person under t
           <DOB>15/05/1955</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>France</Nationality>
           <Nationality>Syria</Nationality>
+          <Nationality>France</Nationality>
         </Nationalities>
         <Positions>
           <Position>Former Governor of the Central Bank of Syria| Former Economy and Foreign Trade Minister</Position>
@@ -437722,12 +437721,12 @@ There are reasonable grounds to suspect that they are an involved person under t
           <DOB>dd/mm/1979</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>Lebanon</Nationality>
           <Nationality>Syria</Nationality>
+          <Nationality>Lebanon</Nationality>
         </Nationalities>
         <Positions>
-          <Position>Vice-President of Aman Holding (A.k.a. Aman Group)</Position>
           <Position>Syrian businessman</Position>
+          <Position>Vice-President of Aman Holding (A.k.a. Aman Group)</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -438289,8 +438288,8 @@ There are reasonable grounds to suspect that they are an involved person under t
       <Entity>
         <TypeOfEntities>
           <TypeOfEntity>Private Joint Stock Company</TypeOfEntity>
-          <TypeOfEntity>Joint Venture</TypeOfEntity>
           <TypeOfEntity>Construction</TypeOfEntity>
+          <TypeOfEntity>Joint Venture</TypeOfEntity>
         </TypeOfEntities>
       </Entity>
     </EntityDetails>
@@ -438466,8 +438465,8 @@ There are reasonable grounds to suspect that they are an involved person under t
     <EntityDetails>
       <Entity>
         <TypeOfEntities>
-          <TypeOfEntity>Real Estate</TypeOfEntity>
           <TypeOfEntity>Private</TypeOfEntity>
+          <TypeOfEntity>Real Estate</TypeOfEntity>
         </TypeOfEntities>
         <Subsidiaries>
           <Subsidiary>Cham Holdings (parent), Cham Holding Building, Daraa Highway, Ashrafiyat Sahnaya Rif Dimashq, Syria, P.O. Box 9525</Subsidiary>
@@ -438699,8 +438698,8 @@ There are reasonable grounds to suspect that they are an involved person under t
     <EntityDetails>
       <Entity>
         <TypeOfEntities>
-          <TypeOfEntity>Investment</TypeOfEntity>
           <TypeOfEntity>Private</TypeOfEntity>
+          <TypeOfEntity>Investment</TypeOfEntity>
         </TypeOfEntities>
         <Subsidiaries>
           <Subsidiary>Cham Holding (parent), Cham Holding Building, Daraa Highway, Ashrafiyat Sahnaya Rif Dimashq, Syria, P.O. Box 9525</Subsidiary>
@@ -439069,14 +439068,14 @@ There are reasonable grounds to suspect that they are an involved person under t
         <AddressCountry>Syria</AddressCountry>
       </Address>
       <Address>
-        <AddressLine1>PO Box 2849</AddressLine1>
-        <AddressLine2>Al Moutanabi Street</AddressLine2>
+        <AddressLine1>PO Box 5966</AddressLine1>
+        <AddressLine2>Abou Bakr Al Seddeq St.</AddressLine2>
         <AddressLine6>Damascus</AddressLine6>
         <AddressCountry>Syria</AddressCountry>
       </Address>
       <Address>
-        <AddressLine1>PO Box 5966</AddressLine1>
-        <AddressLine2>Abou Bakr Al Seddeq St.</AddressLine2>
+        <AddressLine1>PO Box 2849</AddressLine1>
+        <AddressLine2>Al Moutanabi Street</AddressLine2>
         <AddressLine6>Damascus</AddressLine6>
         <AddressCountry>Syria</AddressCountry>
       </Address>
@@ -439085,8 +439084,8 @@ There are reasonable grounds to suspect that they are an involved person under t
       <PhoneNumber>+963112212743</PhoneNumber>
       <PhoneNumber>+963115110117</PhoneNumber>
       <PhoneNumber>+963112121816</PhoneNumber>
-      <PhoneNumber>+963112121834</PhoneNumber>
       <PhoneNumber>+963112214650</PhoneNumber>
+      <PhoneNumber>+963112121834</PhoneNumber>
     </PhoneNumbers>
   </Designation>
   <Designation>
@@ -439217,15 +439216,15 @@ There are reasonable grounds to suspect that they are an involved person under t
 </UKStatementofReasons>
     <Addresses>
       <Address>
+        <AddressLine1>P.O. Box 2230</AddressLine1>
+        <AddressLine5>Al-Hameh</AddressLine5>
+        <AddressLine6>Damascus Countryside</AddressLine6>
+      </Address>
+      <Address>
         <AddressLine1>P.O. Box 2330</AddressLine1>
         <AddressLine2>Al Thawraa Street</AddressLine2>
         <AddressLine6>Damascus</AddressLine6>
         <AddressCountry>Syria</AddressCountry>
-      </Address>
-      <Address>
-        <AddressLine1>P.O. Box 2230</AddressLine1>
-        <AddressLine5>Al-Hameh</AddressLine5>
-        <AddressLine6>Damascus Countryside</AddressLine6>
       </Address>
     </Addresses>
   </Designation>
@@ -439523,8 +439522,8 @@ There are reasonable grounds to suspect that they are an involved person under t
     <EntityDetails>
       <Entity>
         <TypeOfEntities>
-          <TypeOfEntity>Partially state-owned</TypeOfEntity>
           <TypeOfEntity>Partially owned by Riyad Chaliche (member of Assad family)</TypeOfEntity>
+          <TypeOfEntity>Partially state-owned</TypeOfEntity>
         </TypeOfEntities>
       </Entity>
     </EntityDetails>
@@ -439779,10 +439778,10 @@ There are reasonable grounds to suspect that they are an involved person under t
       </Address>
     </Addresses>
     <PhoneNumbers>
+      <PhoneNumber>+963-11-5327266</PhoneNumber>
+      <PhoneNumber>+963-933-526812</PhoneNumber>
       <PhoneNumber>+963-11-5316396</PhoneNumber>
       <PhoneNumber>+963-932-878282</PhoneNumber>
-      <PhoneNumber>+963-933-526812</PhoneNumber>
-      <PhoneNumber>+963-11-5327266</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>http://sites.google.com/site/sorohco</Website>
@@ -439833,13 +439832,13 @@ There are reasonable grounds to suspect that they are an involved person under t
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine5>PO Box 11037</AddressLine5>
+        <AddressLine1>Dumar Project</AddressLine1>
+        <AddressLine2>Area 11</AddressLine2>
         <AddressLine6>Damascus</AddressLine6>
         <AddressCountry>Syria</AddressCountry>
       </Address>
       <Address>
-        <AddressLine1>Dumar Project</AddressLine1>
-        <AddressLine2>Area 11</AddressLine2>
+        <AddressLine5>PO Box 11037</AddressLine5>
         <AddressLine6>Damascus</AddressLine6>
         <AddressCountry>Syria</AddressCountry>
       </Address>
@@ -440908,8 +440907,8 @@ There are reasonable grounds to suspect that they are an involved person under t
           <Nationality>Syria</Nationality>
         </Nationalities>
         <Positions>
-          <Position>Governor of Damascus</Position>
           <Position>Chairman of Damascus Cham Holding Company</Position>
+          <Position>Governor of Damascus</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -444911,8 +444910,8 @@ There are reasonable grounds to suspect that they are an involved person under t
           <DOB>17/01/1978</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>Lebanon</Nationality>
           <Nationality>Syria</Nationality>
+          <Nationality>Lebanon</Nationality>
         </Nationalities>
         <Genders>
           <Gender>Male</Gender>
@@ -448413,8 +448412,8 @@ Amoroso has repeatedly undermined democracy in Venezuela, undermined the rule of
         </NationalIdentifierDetails>
         <Positions>
           <Position>Comptroller General</Position>
-          <Position>President of Venezuela’s Moral Council</Position>
           <Position>Former Vice President of the National Constituent Assembly</Position>
+          <Position>President of Venezuela’s Moral Council</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -450240,8 +450239,8 @@ Juan Carlos Hidalgo Pandares is a member of the Supreme Tribunal of Justice, an 
       <Individual>
         <DOBs>
           <DOB>dd/mm/1985</DOB>
-          <DOB>dd/mm/1984</DOB>
           <DOB>dd/mm/1986</DOB>
+          <DOB>dd/mm/1984</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Yemen</Nationality>
