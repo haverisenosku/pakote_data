@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Designations xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <DateGenerated>17/12/2026</DateGenerated>
+  <DateGenerated>22/12/2026</DateGenerated>
   <Designation>
     <LastUpdated>04/08/2026</LastUpdated>
     <DateDesignated>29/06/2012</DateDesignated>
@@ -439856,60 +439856,6 @@ There are reasonable grounds to suspect that they are an involved person under t
         </ParentCompanies>
       </Entity>
     </EntityDetails>
-  </Designation>
-  <Designation>
-    <LastUpdated>01/05/2025</LastUpdated>
-    <DateDesignated>31/12/2020</DateDesignated>
-    <UniqueID>SYR0336</UniqueID>
-    <OFSIGroupID>12153</OFSIGroupID>
-    <Names>
-      <Name>
-        <Name6>Syriatel</Name6>
-        <NameType>Primary name</NameType>
-      </Name>
-    </Names>
-    <RegimeName>The Syria (Sanctions) (EU Exit) Regulations 2019</RegimeName>
-    <IndividualEntityShip>Entity</IndividualEntityShip>
-    <DesignationSource>UK</DesignationSource>
-    <SanctionsImposed>Asset freeze|Director Disqualification Sanction</SanctionsImposed>
-    <SanctionsImposedIndicators>
-      <AssetFreeze>true</AssetFreeze>
-      <ArmsEmbargo>false</ArmsEmbargo>
-      <TargetedArmsEmbargo>false</TargetedArmsEmbargo>
-      <CharteringOfShips>false</CharteringOfShips>
-      <ClosureOfRepresentativeOffices>false</ClosureOfRepresentativeOffices>
-      <CrewServicingOfShipsAndAircraft>false</CrewServicingOfShipsAndAircraft>
-      <Deflag>false</Deflag>
-      <PreventionOfBusinessArrangements>false</PreventionOfBusinessArrangements>
-      <ProhibitionOfPortEntry>false</ProhibitionOfPortEntry>
-      <TravelBan>false</TravelBan>
-      <PreventionOfCharteringOfShips>false</PreventionOfCharteringOfShips>
-      <PreventionOfCharteringOfShipsAndAircraft>false</PreventionOfCharteringOfShipsAndAircraft>
-      <TechnicalAssistanceRelatedToAircraft>false</TechnicalAssistanceRelatedToAircraft>
-      <TrustServicesSanctions>false</TrustServicesSanctions>
-      <DirectorDisqualificationSanction>true</DirectorDisqualificationSanction>
-    </SanctionsImposedIndicators>
-    <OtherInformation>Telecommunications sector. Controlled by Rami Makhlouf. The Director Disqualification Sanction was imposed on 09/04/2025.</OtherInformation>
-    <UKStatementofReasons>
-There are reasonable grounds to suspect that they are an involved person under the Syria (Sanctions) (EU Exit) Regulations 2019 because they are or have been involved in activities carried out on behalf of the Assad regime, implementing or connected to the repressive police of that regime and/or involved in supporting or benefitting from the Assad regime.
-</UKStatementofReasons>
-    <Addresses>
-      <Address>
-        <AddressLine1>Thawra Street</AddressLine1>
-        <AddressLine2>Ste Building 6th Floor</AddressLine2>
-        <AddressPostalCode>BP 2900</AddressPostalCode>
-      </Address>
-    </Addresses>
-    <PhoneNumbers>
-      <PhoneNumber>+963-11-23739719</PhoneNumber>
-      <PhoneNumber>+963-11-6126270</PhoneNumber>
-    </PhoneNumbers>
-    <Websites>
-      <Website>http://syriatel.sy</Website>
-    </Websites>
-    <EmailAddresses>
-      <EmailAddress>info@syriatel.com.sy</EmailAddress>
-    </EmailAddresses>
   </Designation>
   <Designation>
     <LastUpdated>01/05/2025</LastUpdated>
