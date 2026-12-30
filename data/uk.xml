@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Designations xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
-  <DateGenerated>23/12/2026</DateGenerated>
+  <DateGenerated>30/12/2026</DateGenerated>
   <Designation>
     <LastUpdated>04/08/2026</LastUpdated>
     <DateDesignated>29/06/2012</DateDesignated>
@@ -2325,11 +2325,11 @@
         <PassportDetails>
           <Passport>
             <PassportNumber>D0009726</PassportNumber>
-            <PassportAdditionalInformation>Afghanistan diplomatic passport number D0009726, issued on 13 Oct. 2021, issued in Kabul, Afghanistan</PassportAdditionalInformation>
+            <PassportAdditionalInformation>Afghanistan diplomatic passport D0009726, issued on 13 Oct. 2021, issued  in Kabul, Afghanistan, expires 13 Oct. 2026 (Name in Latin script: Mohammad Fadel Aakhund; name in original script: محمد آخوند فاضل)</PassportAdditionalInformation>
           </Passport>
           <Passport>
             <PassportNumber>D0009726</PassportNumber>
-            <PassportAdditionalInformation>Afghanistan diplomatic passport D0009726, issued on 13 Oct. 2021, issued  in Kabul, Afghanistan, expires 13 Oct. 2026 (Name in Latin script: Mohammad Fadel Aakhund; name in original script: محمد آخوند فاضل)</PassportAdditionalInformation>
+            <PassportAdditionalInformation>Afghanistan diplomatic passport number D0009726, issued on 13 Oct. 2021, issued in Kabul, Afghanistan</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -3472,8 +3472,8 @@
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>dd/mm/1942</DOB>
           <DOB>dd/mm/1948</DOB>
+          <DOB>dd/mm/1942</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Afghanistan</Nationality>
@@ -3483,11 +3483,11 @@
         </Positions>
         <BirthDetails>
           <Location>
-            <TownOfBirth>Garda Saray area, Waza Zadran District,Paktia Province</TownOfBirth>
+            <TownOfBirth>Neka District, Paktia Province</TownOfBirth>
             <CountryOfBirth>Afghanistan</CountryOfBirth>
           </Location>
           <Location>
-            <TownOfBirth>Neka District, Paktia Province</TownOfBirth>
+            <TownOfBirth>Garda Saray area, Waza Zadran District,Paktia Province</TownOfBirth>
             <CountryOfBirth>Afghanistan</CountryOfBirth>
           </Location>
         </BirthDetails>
@@ -4372,8 +4372,8 @@
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>dd/mm/1958</DOB>
           <DOB>22/02/1957</DOB>
+          <DOB>dd/mm/1958</DOB>
         </DOBs>
         <PassportDetails>
           <Passport>
@@ -5553,8 +5553,8 @@
       <Individual>
         <DOBs>
           <DOB>20/09/1968</DOB>
-          <DOB>1975</DOB>
           <DOB>dd/mm/1971</DOB>
+          <DOB>1975</DOB>
         </DOBs>
         <PassportDetails>
           <Passport>
@@ -5562,28 +5562,28 @@
             <PassportAdditionalInformation>Afghanistan passport number </PassportAdditionalInformation>
           </Passport>
           <Passport>
-            <PassportNumber>D0009755</PassportNumber>
-            <PassportAdditionalInformation>Afghanistan diplomatic passport, issued on 23 Oct. 2021, expires on 23 Oct. 2026 (Name in  Latin script: Abdulhaq Waseeq)</PassportAdditionalInformation>
-          </Passport>
-          <Passport>
             <PassportNumber>D0010689</PassportNumber>
             <PassportAdditionalInformation>Issued on 29 Mar. 2026, expires 29 Mar. 2031 (Name in Latin script: Abdulhaq Waseeq, name in original script: عبد الحق وثيق)</PassportAdditionalInformation>
+          </Passport>
+          <Passport>
+            <PassportNumber>D0009755</PassportNumber>
+            <PassportAdditionalInformation>Afghanistan diplomatic passport, issued on 23 Oct. 2021, expires on 23 Oct. 2026 (Name in  Latin script: Abdulhaq Waseeq)</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
           <Nationality>Afghanistan</Nationality>
         </Nationalities>
         <Positions>
-          <Position>Deputy Minister of Security (Intelligence) under the Taliban regime (1996-2001)</Position>
           <Position>Deputy Minister of Security (Intelligence) under the Taliban regime</Position>
+          <Position>Deputy Minister of Security (Intelligence) under the Taliban regime (1996-2001)</Position>
         </Positions>
         <BirthDetails>
           <Location>
-            <TownOfBirth>Gharib village, Khogyani District, Ghazni Province</TownOfBirth>
+            <TownOfBirth>Ghazni</TownOfBirth>
             <CountryOfBirth>Afghanistan</CountryOfBirth>
           </Location>
           <Location>
-            <TownOfBirth>Ghazni</TownOfBirth>
+            <TownOfBirth>Gharib village, Khogyani District, Ghazni Province</TownOfBirth>
             <CountryOfBirth>Afghanistan</CountryOfBirth>
           </Location>
         </BirthDetails>
@@ -7631,9 +7631,9 @@
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>19/10/1962</DOB>
           <DOB>1958</DOB>
           <DOB>18/09/1963</DOB>
+          <DOB>19/10/1962</DOB>
         </DOBs>
         <PassportDetails>
           <Passport>
@@ -7953,9 +7953,9 @@
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>dd/mm/1973</DOB>
           <DOB>22/03/1973</DOB>
           <DOB>dd/mm/1972</DOB>
+          <DOB>dd/mm/1973</DOB>
         </DOBs>
         <PassportDetails>
           <Passport>
@@ -7974,15 +7974,15 @@
         </Genders>
         <BirthDetails>
           <Location>
-            <TownOfBirth>Arghandab District, Kandahar Province</TownOfBirth>
-            <CountryOfBirth>Afghanistan</CountryOfBirth>
-          </Location>
-          <Location>
             <TownOfBirth>Uruzgan</TownOfBirth>
             <CountryOfBirth>Afghanistan</CountryOfBirth>
           </Location>
           <Location>
             <TownOfBirth>Sarpolad village, Washer District, Helmand Province</TownOfBirth>
+            <CountryOfBirth>Afghanistan</CountryOfBirth>
+          </Location>
+          <Location>
+            <TownOfBirth>Arghandab District, Kandahar Province</TownOfBirth>
             <CountryOfBirth>Afghanistan</CountryOfBirth>
           </Location>
         </BirthDetails>
@@ -9581,21 +9581,21 @@
     <IndividualDetails>
       <Individual>
         <DOBs>
+          <DOB>dd/mm/1977</DOB>
           <DOB>dd/mm/1978</DOB>
           <DOB>30/12/1981</DOB>
-          <DOB>dd/mm/1977</DOB>
         </DOBs>
         <PassportDetails>
-          <Passport>
-            <PassportNumber>D0010367</PassportNumber>
-            <PassportAdditionalInformation>Afghanistan number D0010367, issued on 18 May 2024, issued in Kabul, Afghanistan, expires 18 May 2029 (Name in Latin script: Sirajuddin Haqqani)</PassportAdditionalInformation>
-          </Passport>
           <Passport>
             <PassportNumber>P05076602</PassportNumber>
           </Passport>
           <Passport>
             <PassportNumber>P00032260</PassportNumber>
             <PassportAdditionalInformation>Afghanistan, issued on 30 Jun. 2022 in Kabul, Afghanistan, expires 30 Jun. 2032 (Name in Latin script: Abdul Satar Abdullah)</PassportAdditionalInformation>
+          </Passport>
+          <Passport>
+            <PassportNumber>D0010367</PassportNumber>
+            <PassportAdditionalInformation>Afghanistan number D0010367, issued on 18 May 2024, issued in Kabul, Afghanistan, expires 18 May 2029 (Name in Latin script: Sirajuddin Haqqani)</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -9609,20 +9609,20 @@
         </Genders>
         <BirthDetails>
           <Location>
-            <TownOfBirth>Neka district, Paktika province</TownOfBirth>
-            <CountryOfBirth>Afghanistan</CountryOfBirth>
-          </Location>
-          <Location>
-            <TownOfBirth>Srana village, Garda Saray district, Paktia province</TownOfBirth>
-            <CountryOfBirth>Afghanistan</CountryOfBirth>
-          </Location>
-          <Location>
             <TownOfBirth>Khost province</TownOfBirth>
             <CountryOfBirth>Afghanistan</CountryOfBirth>
           </Location>
           <Location>
             <TownOfBirth>Danda, Miramshah, North Waziristan</TownOfBirth>
             <CountryOfBirth>Pakistan</CountryOfBirth>
+          </Location>
+          <Location>
+            <TownOfBirth>Neka district, Paktika province</TownOfBirth>
+            <CountryOfBirth>Afghanistan</CountryOfBirth>
+          </Location>
+          <Location>
+            <TownOfBirth>Srana village, Garda Saray district, Paktia province</TownOfBirth>
+            <CountryOfBirth>Afghanistan</CountryOfBirth>
           </Location>
         </BirthDetails>
       </Individual>
@@ -9900,8 +9900,8 @@
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>27/07/1976</DOB>
           <DOB>dd/mm/1972</DOB>
+          <DOB>27/07/1976</DOB>
         </DOBs>
         <PassportDetails>
           <Passport>
@@ -9909,12 +9909,12 @@
             <PassportAdditionalInformation>Issued on 28 Sep. 2022, issued in Kabul, Afghanistan (expires 28 Sep. 2027)</PassportAdditionalInformation>
           </Passport>
           <Passport>
-            <PassportNumber>P03318995</PassportNumber>
-            <PassportAdditionalInformation>Afghanistan passport, issued on 29 Jul. 2020 (Name in Latin script: Hedayatullah  Hedayat, expires 29 Jul. 2025)</PassportAdditionalInformation>
-          </Passport>
-          <Passport>
             <PassportNumber>D0010408</PassportNumber>
             <PassportAdditionalInformation>Afghanistan diplomatic passport, issued on 26 Aug. 2024 in Kabul, Afghanistan (Name  in Latin script: Hedayatullah Badri; name in original script: ي بدر الله ھدایت ;expires 26 Aug. 2029)</PassportAdditionalInformation>
+          </Passport>
+          <Passport>
+            <PassportNumber>P03318995</PassportNumber>
+            <PassportAdditionalInformation>Afghanistan passport, issued on 29 Jul. 2020 (Name in Latin script: Hedayatullah  Hedayat, expires 29 Jul. 2025)</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -10197,7 +10197,6 @@
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>dd/mm/1961</DOB>
           <DOB>dd/mm/1962</DOB>
           <DOB>dd/mm/1963</DOB>
           <DOB>dd/mm/1964</DOB>
@@ -10205,6 +10204,7 @@
           <DOB>dd/mm/1958</DOB>
           <DOB>dd/mm/1959</DOB>
           <DOB>dd/mm/1960</DOB>
+          <DOB>dd/mm/1961</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Afghanistan</Nationality>
@@ -10320,28 +10320,28 @@
 </UKStatementofReasons>
     <Addresses>
       <Address>
+        <AddressLine1>Kalay Rangin</AddressLine1>
+        <AddressLine2>Spin Boldak District</AddressLine2>
+        <AddressLine6>Kandahar Province</AddressLine6>
+        <AddressCountry>Afghanistan</AddressCountry>
+      </Address>
+      <Address>
         <AddressLine1>Boghra Road</AddressLine1>
         <AddressLine2>Miralzei Village</AddressLine2>
         <AddressLine3>Chaman</AddressLine3>
         <AddressLine6>Baluchistan Province</AddressLine6>
         <AddressCountry>Pakistan</AddressCountry>
       </Address>
-      <Address>
-        <AddressLine1>Kalay Rangin</AddressLine1>
-        <AddressLine2>Spin Boldak District</AddressLine2>
-        <AddressLine6>Kandahar Province</AddressLine6>
-        <AddressCountry>Afghanistan</AddressCountry>
-      </Address>
     </Addresses>
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>dd/mm/1969</DOB>
-          <DOB>dd/mm/1970</DOB>
           <DOB>dd/mm/1962</DOB>
           <DOB>dd/mm/1966</DOB>
           <DOB>dd/mm/1961</DOB>
           <DOB>dd/mm/1968</DOB>
+          <DOB>dd/mm/1969</DOB>
+          <DOB>dd/mm/1970</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Afghanistan</Nationality>
@@ -10464,9 +10464,9 @@
     <IndividualDetails>
       <Individual>
         <DOBs>
+          <DOB>dd/mm/1957</DOB>
           <DOB>dd/mm/1960</DOB>
           <DOB>01/01/1963</DOB>
-          <DOB>dd/mm/1957</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Afghanistan</Nationality>
@@ -10479,11 +10479,11 @@
         </NationalIdentifierDetails>
         <BirthDetails>
           <Location>
-            <TownOfBirth>Pishin, Baluchistan Province</TownOfBirth>
+            <TownOfBirth>Chaman border town</TownOfBirth>
             <CountryOfBirth>Pakistan</CountryOfBirth>
           </Location>
           <Location>
-            <TownOfBirth>Chaman border town</TownOfBirth>
+            <TownOfBirth>Pishin, Baluchistan Province</TownOfBirth>
             <CountryOfBirth>Pakistan</CountryOfBirth>
           </Location>
         </BirthDetails>
@@ -17430,13 +17430,13 @@
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressCountry>United Arab Emirates</AddressCountry>
-      </Address>
-      <Address>
         <AddressCountry>Afghanistan</AddressCountry>
       </Address>
       <Address>
         <AddressCountry>Kuwait</AddressCountry>
+      </Address>
+      <Address>
+        <AddressCountry>United Arab Emirates</AddressCountry>
       </Address>
     </Addresses>
   </Designation>
@@ -20997,12 +20997,12 @@ in the INTERPOL-UN Security Council Special Notice. Review pursuant to Security 
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressCountry>Germany</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>Südliche Ringstrasse 133</AddressLine1>
         <AddressLine6>Langen</AddressLine6>
         <AddressPostalCode>63225</AddressPostalCode>
+        <AddressCountry>Germany</AddressCountry>
+      </Address>
+      <Address>
         <AddressCountry>Germany</AddressCountry>
       </Address>
       <Address>
@@ -24271,8 +24271,8 @@ name: Abdul Rahman. Photo and fingerprints available for inclusion in the INTERP
           <DOB>01/08/1983</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>France</Nationality>
           <Nationality>Tunisia</Nationality>
+          <Nationality>France</Nationality>
         </Nationalities>
         <BirthDetails>
           <Location>
@@ -27304,8 +27304,8 @@ the INTERPOL-UN Security Council Special Notice. INTERPOL-UN Security Council Sp
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>01/03/1961</DOB>
           <DOB>16/06/1960</DOB>
+          <DOB>01/03/1961</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Egypt</Nationality>
@@ -27943,12 +27943,12 @@ the INTERPOL-UN Security Council Special Notice. INTERPOL-UN Security Council Sp
             <PassportAdditionalInformation>Libyan. Issued in Tripoli.</PassportAdditionalInformation>
           </Passport>
           <Passport>
-            <PassportNumber>434021161</PassportNumber>
-            <PassportAdditionalInformation>South African. Related to alias Abdel Ilah Sabri. Confiscated.</PassportAdditionalInformation>
-          </Passport>
-          <Passport>
             <PassportNumber>347834</PassportNumber>
             <PassportAdditionalInformation>Libyan. Issued under name Ibrahim Ali Tantoush. Expired on 21 February 2014.</PassportAdditionalInformation>
+          </Passport>
+          <Passport>
+            <PassportNumber>434021161</PassportNumber>
+            <PassportAdditionalInformation>South African. Related to alias Abdel Ilah Sabri. Confiscated.</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -28832,19 +28832,19 @@ Special Notice web link: https://www.interpol.int/en/How-we-work/Notices/View-UN
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine6>Lanao del Sur</AddressLine6>
+        <AddressLine6>Basilan, previous location until 2016</AddressLine6>
         <AddressCountry>Philippines</AddressCountry>
       </Address>
       <Address>
-        <AddressLine6>Basilan, previous location until 2016</AddressLine6>
+        <AddressLine6>Lanao del Sur</AddressLine6>
         <AddressCountry>Philippines</AddressCountry>
       </Address>
     </Addresses>
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>10/03/1967</DOB>
           <DOB>18/03/1966</DOB>
+          <DOB>10/03/1967</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Philippines</Nationality>
@@ -33206,35 +33206,35 @@ November 2021 INTERPOL-UN Security Council Special Notice web link: https://www.
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>Jalan Nakula of Witana Harja Complex Block C</AddressLine1>
-        <AddressLine2>Pamulang</AddressLine2>
-        <AddressLine6>Banten</AddressLine6>
-        <AddressCountry>Indonesia</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>Jalan M. Saidi</AddressLine1>
         <AddressLine2>RT010 RW 001 Pesanggrahan</AddressLine2>
         <AddressLine3>South Petukangan</AddressLine3>
         <AddressLine6>South Jakarta</AddressLine6>
         <AddressCountry>Indonesia</AddressCountry>
       </Address>
+      <Address>
+        <AddressLine1>Jalan Nakula of Witana Harja Complex Block C</AddressLine1>
+        <AddressLine2>Pamulang</AddressLine2>
+        <AddressLine6>Banten</AddressLine6>
+        <AddressCountry>Indonesia</AddressCountry>
+      </Address>
     </Addresses>
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>03/03/1979</DOB>
-          <DOB>08/08/1980</DOB>
           <DOB>08/08/1980</DOB>
           <DOB>28/05/1984</DOB>
           <DOB>03/12/1979</DOB>
+          <DOB>03/03/1979</DOB>
+          <DOB>08/08/1980</DOB>
         </DOBs>
         <PassportDetails>
           <Passport>
-            <PassportAdditionalInformation>(information derived from forged Indonesia passport No.S335026)</PassportAdditionalInformation>
-          </Passport>
-          <Passport>
             <PassportNumber>S335026</PassportNumber>
             <PassportAdditionalInformation>Indonesia number S335026 (forged Indonesian passport).</PassportAdditionalInformation>
+          </Passport>
+          <Passport>
+            <PassportAdditionalInformation>(information derived from forged Indonesia passport No.S335026)</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -38072,8 +38072,8 @@ Council Special Notice web link:https://www.interpol.int/en/How-we-work/Notices/
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>11/04/1960</DOB>
           <DOB>11/04/1963</DOB>
+          <DOB>11/04/1960</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Egypt</Nationality>
@@ -41527,8 +41527,8 @@ Iraq (possible alternative location as at Aug. 2015) </OtherInformation>
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>28/10/1956</DOB>
           <DOB>01/01/1958</DOB>
+          <DOB>28/10/1956</DOB>
           <DOB>31/12/1952</DOB>
         </DOBs>
         <Nationalities>
@@ -41608,7 +41608,7 @@ Iraq (possible alternative location as at Aug. 2015) </OtherInformation>
     </IndividualDetails>
   </Designation>
   <Designation>
-    <LastUpdated>18/12/2021</LastUpdated>
+    <LastUpdated>30/12/2026</LastUpdated>
     <DateDesignated>08/10/2020</DateDesignated>
     <UniqueID>AQD0363</UniqueID>
     <OFSIGroupID>13967</OFSIGroupID>
@@ -41665,6 +41665,11 @@ Iraq (possible alternative location as at Aug. 2015) </OtherInformation>
       <NonLatinName>
         <NameNonLatinScript>جمال حسين حسن زينيه</NameNonLatinScript>
       </NonLatinName>
+      <NonLatinName>
+        <NameNonLatinScript>أبو مالك التلي</NameNonLatinScript>
+        <NonLatinScriptType>Arabic</NonLatinScriptType>
+        <NonLatinScriptLanguage>Arabic</NonLatinScriptLanguage>
+      </NonLatinName>
     </NonLatinNames>
     <RegimeName>Isil (Da'esh) and Al-Qaeda (United Nations Sanctions) (EU Exit) Regulations 2019</RegimeName>
     <IndividualEntityShip>Individual</IndividualEntityShip>
@@ -41687,7 +41692,7 @@ Iraq (possible alternative location as at Aug. 2015) </OtherInformation>
       <TrustServicesSanctions>false</TrustServicesSanctions>
       <DirectorDisqualificationSanction>false</DirectorDisqualificationSanction>
     </SanctionsImposedIndicators>
-    <OtherInformation>Leader of AL-NUSRAH FRONT FOR THE PEOPLE OF THE LEVANT (QDe.137) in West Kalamoun, Syrian Arab Republic. Mother’s name is Amina Tohmeh. INTERPOL-UN Security Council Special Notice web link: www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals.</OtherInformation>
+    <OtherInformation>Leader of AL-NUSRAH FRONT FOR THE PEOPLE OF THE LEVANT (QDe.137) in West Kalamoun, Syrian Arab Republic. Mother’s name is Amina Tohmeh (أمينة طعمه). INTERPOL-UN Security Council Special Notice web link: www.interpol.int/en/How-we-work/Notices/View-UN-Notices-Individuals.</OtherInformation>
     <UKStatementofReasons>
 </UKStatementofReasons>
     <Addresses>
@@ -41696,7 +41701,7 @@ Iraq (possible alternative location as at Aug. 2015) </OtherInformation>
       </Address>
       <Address>
         <AddressLine5>Arsal</AddressLine5>
-        <AddressLine6>Bekaa</AddressLine6>
+        <AddressLine6>Bekaa (Former Address)</AddressLine6>
         <AddressCountry>Lebanon</AddressCountry>
       </Address>
     </Addresses>
@@ -42259,11 +42264,6 @@ Iraq (possible alternative location as at Aug. 2015) </OtherInformation>
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>near Shahid  Mazen Mosque and al-Khansa Hospital,</AddressLine1>
-        <AddressLine2>Mosul (previous address)</AddressLine2>
-        <AddressCountry>Iraq</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>House 110</AddressLine1>
         <AddressLine2>Street 704</AddressLine2>
         <AddressLine3>District 704</AddressLine3>
@@ -42274,13 +42274,18 @@ Iraq (possible alternative location as at Aug. 2015) </OtherInformation>
         <AddressLine1>Idlib</AddressLine1>
         <AddressCountry>Syria</AddressCountry>
       </Address>
+      <Address>
+        <AddressLine1>near Shahid  Mazen Mosque and al-Khansa Hospital,</AddressLine1>
+        <AddressLine2>Mosul (previous address)</AddressLine2>
+        <AddressCountry>Iraq</AddressCountry>
+      </Address>
     </Addresses>
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>06/01/1976</DOB>
           <DOB>05/10/1976</DOB>
           <DOB>01/10/1976</DOB>
+          <DOB>06/01/1976</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Iraq</Nationality>
@@ -43314,8 +43319,8 @@ Abubakar Swalleh was listed on [Date] pursuant to paragraphs 2 and 5 of resoluti
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>09/05/1993</DOB>
           <DOB>16/03/1993</DOB>
+          <DOB>09/05/1993</DOB>
         </DOBs>
         <PassportDetails>
           <Passport>
@@ -43328,12 +43333,12 @@ Abubakar Swalleh was listed on [Date] pursuant to paragraphs 2 and 5 of resoluti
         </Nationalities>
         <NationalIdentifierDetails>
           <NationalIdentifier>
-            <NationalIdentifierNumber>Z15105123</NationalIdentifierNumber>
-            <NationalIdentifierAdditionalInformation>Zambia Z15105123, issued on 5. Aug. 2020 (fraudulently acquired under the name Isaac Mupeta, born 9 May 1993 in Lusaka, Zambia, registration number 102523/29/1) </NationalIdentifierAdditionalInformation>
-          </NationalIdentifier>
-          <NationalIdentifier>
             <NationalIdentifierNumber>CM920231090NZA</NationalIdentifierNumber>
             <NationalIdentifierAdditionalInformation>(Uganda)</NationalIdentifierAdditionalInformation>
+          </NationalIdentifier>
+          <NationalIdentifier>
+            <NationalIdentifierNumber>Z15105123</NationalIdentifierNumber>
+            <NationalIdentifierAdditionalInformation>Zambia Z15105123, issued on 5. Aug. 2020 (fraudulently acquired under the name Isaac Mupeta, born 9 May 1993 in Lusaka, Zambia, registration number 102523/29/1) </NationalIdentifierAdditionalInformation>
           </NationalIdentifier>
         </NationalIdentifierDetails>
         <Genders>
@@ -43421,20 +43426,20 @@ Abubakar Swalleh was listed on [Date] pursuant to paragraphs 2 and 5 of resoluti
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>01/07/1974</DOB>
           <DOB>01/01/1973</DOB>
+          <DOB>01/07/1974</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Iraq</Nationality>
         </Nationalities>
         <NationalIdentifierDetails>
           <NationalIdentifier>
-            <NationalIdentifierNumber>9080002892</NationalIdentifierNumber>
-            <NationalIdentifierAdditionalInformation>National Identification card issued by the Syrian Arab Republic, mother’s name Dahiyah al-Mulhim, DOB: 1 Jan. 1973, POB: Albu Kamal, Syria</NationalIdentifierAdditionalInformation>
-          </NationalIdentifier>
-          <NationalIdentifier>
             <NationalIdentifierNumber>4118 </NationalIdentifierNumber>
             <NationalIdentifierAdditionalInformation>Turkish Residency Card issued on 15 Jan. 2019</NationalIdentifierAdditionalInformation>
+          </NationalIdentifier>
+          <NationalIdentifier>
+            <NationalIdentifierNumber>9080002892</NationalIdentifierNumber>
+            <NationalIdentifierAdditionalInformation>National Identification card issued by the Syrian Arab Republic, mother’s name Dahiyah al-Mulhim, DOB: 1 Jan. 1973, POB: Albu Kamal, Syria</NationalIdentifierAdditionalInformation>
           </NationalIdentifier>
         </NationalIdentifierDetails>
         <Genders>
@@ -43442,11 +43447,11 @@ Abubakar Swalleh was listed on [Date] pursuant to paragraphs 2 and 5 of resoluti
         </Genders>
         <BirthDetails>
           <Location>
-            <CountryOfBirth>Iraq</CountryOfBirth>
-          </Location>
-          <Location>
             <TownOfBirth>Albu Kamal</TownOfBirth>
             <CountryOfBirth>Syria</CountryOfBirth>
+          </Location>
+          <Location>
+            <CountryOfBirth>Iraq</CountryOfBirth>
           </Location>
         </BirthDetails>
       </Individual>
@@ -45348,8 +45353,8 @@ Shuliakouski  was the former First Deputy Head of the Department of Internal Aff
         </Nationalities>
         <Positions>
           <Position>Head of the Department of the Internal Affairs Directorate of the Brest Regional Executive Committee</Position>
-          <Position>Former Colonel of Police, Head of the Criminal Police </Position>
           <Position>Former First Deputy Head of the Department of Internal Affairs of Gomel Oblast Executive Committee </Position>
+          <Position>Former Colonel of Police, Head of the Criminal Police </Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -46309,8 +46314,8 @@ Alieg Charnyshou is a Deputy Chairman of the State Security Committee (KGB) of B
     <IndividualDetails>
       <Individual>
         <Positions>
-          <Position>Deputy Chairman of the State Security Committee (KGB) of Belarus</Position>
           <Position>Deputy Chairman of Belarus's Presidium of the National Academy of Sciences</Position>
+          <Position>Deputy Chairman of the State Security Committee (KGB) of Belarus</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -52816,8 +52821,8 @@ OJSC BELARUSKALI is one of the world’s largest producers of the key fertilizer
     </Addresses>
     <PhoneNumbers>
       <PhoneNumber>+375 (17) 426-37-65</PhoneNumber>
-      <PhoneNumber>+375 (17) 429-86-08</PhoneNumber>
       <PhoneNumber>375 (17) 429-84-01</PhoneNumber>
+      <PhoneNumber>+375 (17) 429-86-08</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>www.kali.by </Website>
@@ -58500,8 +58505,8 @@ Emerged in northern Uganda in the 1980s. Has engaged in the abduction, killing a
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>dd/mm/1992</DOB>
           <DOB>dd/mm/1995</DOB>
+          <DOB>dd/mm/1992</DOB>
           <DOB>dd/mm/1993</DOB>
           <DOB>dd/mm/1994</DOB>
         </DOBs>
@@ -58600,8 +58605,8 @@ Emerged in northern Uganda in the 1980s. Has engaged in the abduction, killing a
       <Individual>
         <DOBs>
           <DOB>dd/mm/1992</DOB>
-          <DOB>dd/mm/1991</DOB>
           <DOB>dd/mm/1993</DOB>
+          <DOB>dd/mm/1991</DOB>
         </DOBs>
         <Positions>
           <Position>Deputy, Lord's Resistance Army</Position>
@@ -59164,8 +59169,8 @@ In both a personal capacity and as a leader of FPRC and CPC fighters, Mahamat SA
       <PhoneNumber>+236 75010592</PhoneNumber>
       <PhoneNumber>+236 75238686</PhoneNumber>
       <PhoneNumber>+236 75581711</PhoneNumber>
-      <PhoneNumber>+236 75804568</PhoneNumber>
       <PhoneNumber>+88 21651150663</PhoneNumber>
+      <PhoneNumber>+236 75804568</PhoneNumber>
     </PhoneNumbers>
     <IndividualDetails>
       <Individual>
@@ -63164,16 +63169,16 @@ We have reasonable grounds to suspect that Nazem AHMAD (“AHMAD”) is an invol
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>Mteferraa From Es Semrlnd</AddressLine1>
-        <AddressLine6>Beirut</AddressLine6>
-        <AddressCountry>Lebanon</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>Baconia S.A.R.L</AddressLine1>
         <AddressLine2>Mahfouz Store Street</AddressLine2>
         <AddressLine3>Pearl Building</AddressLine3>
         <AddressLine4>GF</AddressLine4>
         <AddressLine6>Baabda</AddressLine6>
+        <AddressCountry>Lebanon</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine1>Mteferraa From Es Semrlnd</AddressLine1>
+        <AddressLine6>Beirut</AddressLine6>
         <AddressCountry>Lebanon</AddressCountry>
       </Address>
     </Addresses>
@@ -63184,17 +63189,17 @@ We have reasonable grounds to suspect that Nazem AHMAD (“AHMAD”) is an invol
         </DOBs>
         <PassportDetails>
           <Passport>
-            <PassportNumber>B0873597</PassportNumber>
-            <PassportAdditionalInformation>Issuing Country: Uganda. Date of Expiry: 13 June 2021. Issued under the name Kariumu MUHAMADI. Likely issued by the Ugandan Government in Kampala on 13 June 2011.</PassportAdditionalInformation>
-          </Passport>
-          <Passport>
             <PassportNumber>EN800609</PassportNumber>
             <PassportAdditionalInformation>Issuing Country: Belgium. Date of Expiry: 19/09/2023.</PassportAdditionalInformation>
           </Passport>
+          <Passport>
+            <PassportNumber>B0873597</PassportNumber>
+            <PassportAdditionalInformation>Issuing Country: Uganda. Date of Expiry: 13 June 2021. Issued under the name Kariumu MUHAMADI. Likely issued by the Ugandan Government in Kampala on 13 June 2011.</PassportAdditionalInformation>
+          </Passport>
         </PassportDetails>
         <Nationalities>
-          <Nationality>Belgium</Nationality>
           <Nationality>Lebanon</Nationality>
+          <Nationality>Belgium</Nationality>
         </Nationalities>
         <Genders>
           <Gender>Male</Gender>
@@ -63575,6 +63580,10 @@ There are reasonable grounds to suspect that Brian SHERIDAN (“SHERIDAN”) is 
     </Websites>
     <EmailAddresses>
       <EmailAddress>contact@bloodandhonourworldwide.co.uk</EmailAddress>
+      <EmailAddress>wycombe828@yahoo.com</EmailAddress>
+      <EmailAddress>general@bloodandhonourworldwide.co.uk</EmailAddress>
+      <EmailAddress>Westmids28@yahoo.co.uk</EmailAddress>
+      <EmailAddress>www.bloodandhonour.co.uk</EmailAddress>
       <EmailAddress>bandhc@bloodandhonourcentral.co.uk</EmailAddress>
       <EmailAddress>Bandhmanchester@yahoo.co.uk</EmailAddress>
       <EmailAddress>Bhnw28@hotmail.com</EmailAddress>
@@ -63584,13 +63593,9 @@ There are reasonable grounds to suspect that Brian SHERIDAN (“SHERIDAN”) is 
       <EmailAddress>Hdivision88@yahoo.co.uk</EmailAddress>
       <EmailAddress>highlanderdivision28@hotmail.co.uk</EmailAddress>
       <EmailAddress>southlands28@hotmail.com</EmailAddress>
-      <EmailAddress>general@bloodandhonourworldwide.co.uk</EmailAddress>
-      <EmailAddress>www.bloodandhonour.co.uk</EmailAddress>
-      <EmailAddress>wycombe828@yahoo.com</EmailAddress>
       <EmailAddress>Ulsterbh@hotmail.co.uk</EmailAddress>
       <EmailAddress>Westcountrybloodandhonour@yahoo.co.uk</EmailAddress>
       <EmailAddress>Westlandbh@hotmail.com</EmailAddress>
-      <EmailAddress>Westmids28@yahoo.co.uk</EmailAddress>
     </EmailAddresses>
   </Designation>
   <Designation>
@@ -66547,9 +66552,9 @@ Muhammad DEIF is an involved person within the meaning of the Counter-Terrorism 
     <IndividualDetails>
       <Individual>
         <DOBs>
+          <DOB>dd/mm/1965</DOB>
           <DOB>dd/mm/1963</DOB>
           <DOB>dd/mm/1964</DOB>
-          <DOB>dd/mm/1965</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Palestinian</Nationality>
@@ -73306,8 +73311,8 @@ Such activity that PANKOVA is or has been involved in, directly or indirectly ca
           </NationalIdentifier>
         </NationalIdentifierDetails>
         <Positions>
-          <Position>Employee of Media Land LLC</Position>
           <Position>Founder of ML.Cloud LLC</Position>
+          <Position>Employee of Media Land LLC</Position>
         </Positions>
         <Genders>
           <Gender>Female</Gender>
@@ -75608,10 +75613,10 @@ General Precious Metal has previously been identified by the European Union as a
 Djang Tcheul Hy has been involved together with her husband Kim Yong Nam, her son Kim Su Gwang and her daughter-in-law Kim Kyong Hui in a pattern of deceptive financial practices which could contribute to the DPRK’s nuclear-related, ballistic missile-related or other weapons of mass destruction-related programmes. She was the owner of several bank accounts in the European Union which were opened by her son Kim Su Gwang in her name. She was also involved in several bank transfers from accounts from her daughter-in-law KIM Kyong Hui to bank accounts outside the European Union.</UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressCountry>China</AddressCountry>
+        <AddressCountry>North Korea</AddressCountry>
       </Address>
       <Address>
-        <AddressCountry>North Korea</AddressCountry>
+        <AddressCountry>China</AddressCountry>
       </Address>
     </Addresses>
     <IndividualDetails>
@@ -82516,17 +82521,17 @@ Research centre which has taken part in the production of the military-grade plu
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine2>Suite 401</AddressLine2>
-        <AddressLine3>Potonggang Hotel</AddressLine3>
-        <AddressLine4>Ansan-Dong</AddressLine4>
-        <AddressLine5>Pyongchon District</AddressLine5>
+        <AddressLine3>Ansan-dong</AddressLine3>
+        <AddressLine4>Botonggang Hotel</AddressLine4>
+        <AddressLine5>Pongchon</AddressLine5>
         <AddressLine6>Pyongyang</AddressLine6>
         <AddressCountry>North Korea</AddressCountry>
       </Address>
       <Address>
-        <AddressLine3>Ansan-dong</AddressLine3>
-        <AddressLine4>Botonggang Hotel</AddressLine4>
-        <AddressLine5>Pongchon</AddressLine5>
+        <AddressLine2>Suite 401</AddressLine2>
+        <AddressLine3>Potonggang Hotel</AddressLine3>
+        <AddressLine4>Ansan-Dong</AddressLine4>
+        <AddressLine5>Pyongchon District</AddressLine5>
         <AddressLine6>Pyongyang</AddressLine6>
         <AddressCountry>North Korea</AddressCountry>
       </Address>
@@ -82824,16 +82829,16 @@ Research centre which has taken part in the production of the military-grade plu
         <AddressCountry>North Korea</AddressCountry>
       </Address>
       <Address>
-        <AddressLine1>Reconnaissance General Bureau Headquarters</AddressLine1>
-        <AddressLine5>Hyongjesan-Guyok</AddressLine5>
-        <AddressLine6>Pyongyang</AddressLine6>
-        <AddressCountry>North Korea</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>Rakrang No. 1</AddressLine1>
         <AddressLine2>Rakrang District</AddressLine2>
         <AddressLine3>Mangyongdae District</AddressLine3>
         <AddressLine5>Chilgol-1 dong</AddressLine5>
+        <AddressLine6>Pyongyang</AddressLine6>
+        <AddressCountry>North Korea</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine1>Reconnaissance General Bureau Headquarters</AddressLine1>
+        <AddressLine5>Hyongjesan-Guyok</AddressLine5>
         <AddressLine6>Pyongyang</AddressLine6>
         <AddressCountry>North Korea</AddressCountry>
       </Address>
@@ -84143,27 +84148,27 @@ Research centre which has taken part in the production of the military-grade plu
         <AddressCountry>North Korea</AddressCountry>
       </Address>
       <Address>
+        <AddressLine5>Mangyongdae District</AddressLine5>
+        <AddressLine6>Pyongyang</AddressLine6>
+        <AddressCountry>North Korea</AddressCountry>
+      </Address>
+      <Address>
         <AddressLine4>Tongan-dong</AddressLine4>
         <AddressLine5>Central District</AddressLine5>
         <AddressLine6>Pyongyang</AddressLine6>
         <AddressCountry>North Korea</AddressCountry>
       </Address>
-      <Address>
-        <AddressLine5>Mangyongdae District</AddressLine5>
-        <AddressLine6>Pyongyang</AddressLine6>
-        <AddressCountry>North Korea</AddressCountry>
-      </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>850 2 18111-3818642</PhoneNumber>
       <PhoneNumber>850-2-381-4410</PhoneNumber>
-      <PhoneNumber>850-2-18111</PhoneNumber>
+      <PhoneNumber>850 2 18111-3818642</PhoneNumber>
       <PhoneNumber>850-2-18111-8642</PhoneNumber>
+      <PhoneNumber>850-2-18111</PhoneNumber>
     </PhoneNumbers>
     <EmailAddresses>
       <EmailAddress>and millim@silibank.com</EmailAddress>
-      <EmailAddress>ryonha@silibank.com</EmailAddress>
       <EmailAddress>sjc-117@hotmail.com</EmailAddress>
+      <EmailAddress>ryonha@silibank.com</EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -85600,12 +85605,12 @@ Research centre which has taken part in the production of the military-grade plu
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine5>Hyongjesan-Guyok</AddressLine5>
+        <AddressLine5>Nungrado</AddressLine5>
         <AddressLine6>Pyongyang</AddressLine6>
         <AddressCountry>North Korea</AddressCountry>
       </Address>
       <Address>
-        <AddressLine5>Nungrado</AddressLine5>
+        <AddressLine5>Hyongjesan-Guyok</AddressLine5>
         <AddressLine6>Pyongyang</AddressLine6>
         <AddressCountry>North Korea</AddressCountry>
       </Address>
@@ -87077,8 +87082,8 @@ Research centre which has taken part in the production of the military-grade plu
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>22/02/1958</DOB>
           <DOB>15/04/1957</DOB>
+          <DOB>22/02/1958</DOB>
         </DOBs>
         <PassportDetails>
           <Passport>
@@ -87938,16 +87943,16 @@ Research centre which has taken part in the production of the military-grade plu
         </DOBs>
         <PassportDetails>
           <Passport>
-            <PassportNumber>563210184</PassportNumber>
-            <PassportAdditionalInformation>Expires 18 Jun. 2018</PassportAdditionalInformation>
-          </Passport>
-          <Passport>
             <PassportNumber>199421147</PassportNumber>
             <PassportAdditionalInformation>Expired 29 Dec. 2014</PassportAdditionalInformation>
           </Passport>
           <Passport>
             <PassportNumber>381110042</PassportNumber>
             <PassportAdditionalInformation>Expired 25 Jan. 2016</PassportAdditionalInformation>
+          </Passport>
+          <Passport>
+            <PassportNumber>563210184</PassportNumber>
+            <PassportAdditionalInformation>Expires 18 Jun. 2018</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -91882,9 +91887,9 @@ In his capacity as Vice Prime Minister and Minister of Interior and Security fro
           <Nationality>Congo (Democratic Republic)</Nationality>
         </Nationalities>
         <Positions>
+          <Position>Minister of Interior and Security (individual) [DRCONGO]</Position>
           <Position>Deputy Prime Minister, a senator in Kasai</Position>
           <Position>Vice Prime Minister</Position>
-          <Position>Minister of Interior and Security (individual) [DRCONGO]</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -91981,8 +91986,8 @@ As Vice Prime Minister and Minister of the Interior and Security between Decembe
           <Nationality>Congo (Democratic Republic)</Nationality>
         </Nationalities>
         <Positions>
-          <Position>Former Vice Prime Minister</Position>
           <Position>Minister of Interior and Security</Position>
+          <Position>Former Vice Prime Minister</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -93550,8 +93555,8 @@ As former Deputy Commander of the 21st Military region, Eric RUHORIMBERE is resp
         </Nationalities>
         <Positions>
           <Position>FDLR Interim President</Position>
-          <Position>Major General of the FDLR-FOCA</Position>
           <Position>1st Vice-President</Position>
+          <Position>Major General of the FDLR-FOCA</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -94045,11 +94050,11 @@ As former Deputy Commander of the 21st Military region, Eric RUHORIMBERE is resp
         </Genders>
         <BirthDetails>
           <Location>
-            <TownOfBirth>Uvira</TownOfBirth>
+            <TownOfBirth>Bashali, Masisi</TownOfBirth>
             <CountryOfBirth>Congo (Democratic Republic)</CountryOfBirth>
           </Location>
           <Location>
-            <TownOfBirth>Bashali, Masisi</TownOfBirth>
+            <TownOfBirth>Uvira</TownOfBirth>
             <CountryOfBirth>Congo (Democratic Republic)</CountryOfBirth>
           </Location>
           <Location>
@@ -95243,8 +95248,8 @@ As former Deputy Commander of the 21st Military region, Eric RUHORIMBERE is resp
         </Nationalities>
         <Positions>
           <Position>FDLR-FOCA “SONOKI” Sector Commander</Position>
-          <Position>FDLR-FOCA Brigadier General</Position>
           <Position>former commander of the First Division of FOCA</Position>
+          <Position>FDLR-FOCA Brigadier General</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -95329,8 +95334,8 @@ As former Deputy Commander of the 21st Military region, Eric RUHORIMBERE is resp
       <Individual>
         <DOBs>
           <DOB>01/01/1966</DOB>
-          <DOB>dd/mm/1967</DOB>
           <DOB>28/08/1966</DOB>
+          <DOB>dd/mm/1967</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Rwanda</Nationality>
@@ -95987,8 +95992,8 @@ Listed pursuant to paragraphs 7 (b), 7 (e), and 7 (h) of resolution 2293 (2016) 
       <Individual>
         <DOBs>
           <DOB>dd/mm/1968</DOB>
-          <DOB>dd/mm/1969</DOB>
           <DOB>dd/mm/1970</DOB>
+          <DOB>dd/mm/1969</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Rwanda</Nationality>
@@ -97123,16 +97128,16 @@ Paragraph 7(h): CHARLES SEMATAMA, by his involvement with the Twirwaneho and the
         </DOBs>
         <PassportDetails>
           <Passport>
-            <PassportNumber>OB0072391</PassportNumber>
+            <PassportNumber>OP0204168</PassportNumber>
           </Passport>
           <Passport>
-            <PassportNumber>OP0204168</PassportNumber>
+            <PassportNumber>OB0072391</PassportNumber>
           </Passport>
         </PassportDetails>
         <Nationalities>
           <Nationality>Congo (Democratic Republic)</Nationality>
-          <Nationality>Rwanda</Nationality>
           <Nationality>Congo (Democratic Republic)</Nationality>
+          <Nationality>Rwanda</Nationality>
         </Nationalities>
         <NationalIdentifierDetails>
           <NationalIdentifier>
@@ -98796,12 +98801,12 @@ Rajesh “Tony” GUPTA, in association with Ajay Gupta, Atul Gupta and Salim Es
             <PassportAdditionalInformation>Expiry: 26 Jul 2016</PassportAdditionalInformation>
           </Passport>
           <Passport>
-            <PassportNumber>M00138156</PassportNumber>
-            <PassportAdditionalInformation>Expiry: 04 Feb 2025</PassportAdditionalInformation>
-          </Passport>
-          <Passport>
             <PassportNumber>M00006520</PassportNumber>
             <PassportAdditionalInformation>Expiry: 26 Jul 2019</PassportAdditionalInformation>
+          </Passport>
+          <Passport>
+            <PassportNumber>M00138156</PassportNumber>
+            <PassportAdditionalInformation>Expiry: 04 Feb 2025</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -106552,8 +106557,8 @@ Yankuba Badjie was the Deputy Director General and then Director General of the 
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>25/02/1973</DOB>
           <DOB>24/02/1973</DOB>
+          <DOB>25/02/1973</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>The Gambia</Nationality>
@@ -110271,11 +110276,11 @@ SU is an involved person under the Global Human Rights Sanctions Regulations 202
         </DOBs>
         <PassportDetails>
           <Passport>
-            <PassportNumber>G42695702 </PassportNumber>
+            <PassportNumber>G55408772</PassportNumber>
             <PassportAdditionalInformation>China</PassportAdditionalInformation>
           </Passport>
           <Passport>
-            <PassportNumber>G55408772</PassportNumber>
+            <PassportNumber>G42695702 </PassportNumber>
             <PassportAdditionalInformation>China</PassportAdditionalInformation>
           </Passport>
           <Passport>
@@ -115184,8 +115189,8 @@ compulsory labour.
           <Nationality>China</Nationality>
           <Nationality>Cambodia</Nationality>
           <Nationality>Cyprus</Nationality>
-          <Nationality>St Kitts and Nevis</Nationality>
           <Nationality>St Lucia</Nationality>
+          <Nationality>St Kitts and Nevis</Nationality>
         </Nationalities>
         <Genders>
           <Gender>Male</Gender>
@@ -119463,9 +119468,9 @@ of individuals in countries like Bangladesh, Iraq, India and Yemen to Ukraine vi
           <DOB>28/05/1974</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>Iraq</Nationality>
           <Nationality>Russia</Nationality>
           <Nationality>Syria</Nationality>
+          <Nationality>Iraq</Nationality>
         </Nationalities>
         <NationalIdentifierDetails>
           <NationalIdentifier>
@@ -124315,8 +124320,8 @@ A subsidiary of the Defence Industries Organisation (DIO) and Ministry of Defenc
           <TypeOfEntity>Enterprise</TypeOfEntity>
         </TypeOfEntities>
         <ParentCompanies>
-          <ParentCompany>Defense Industries Organisation (DIO)</ParentCompany>
           <ParentCompany>Ministry of Defence and Armed Force Logistics (MODAFL)</ParentCompany>
+          <ParentCompany>Defense Industries Organisation (DIO)</ParentCompany>
         </ParentCompanies>
       </Entity>
     </EntityDetails>
@@ -126484,13 +126489,13 @@ A subsidiary of IAIO within MODAFL. Manufactures, repairs and conducts overhauls
         <AddressCountry>Iran</AddressCountry>
       </Address>
       <Address>
-        <AddressLine1>Sepabhod Gharani 36</AddressLine1>
+        <AddressLine1>Special Karaj Road</AddressLine1>
+        <AddressLine2>Mehrabad Airport</AddressLine2>
         <AddressLine6>Tehran</AddressLine6>
         <AddressCountry>Iran</AddressCountry>
       </Address>
       <Address>
-        <AddressLine1>Special Karaj Road</AddressLine1>
-        <AddressLine2>Mehrabad Airport</AddressLine2>
+        <AddressLine1>Sepabhod Gharani 36</AddressLine1>
         <AddressLine6>Tehran</AddressLine6>
         <AddressCountry>Iran</AddressCountry>
       </Address>
@@ -126499,8 +126504,8 @@ A subsidiary of IAIO within MODAFL. Manufactures, repairs and conducts overhauls
       <PhoneNumber>98 21 6008168 (Fax)</PhoneNumber>
       <PhoneNumber>98 21 600816 (Fax)</PhoneNumber>
       <PhoneNumber>98 21 6000075 (Fax)</PhoneNumber>
-      <PhoneNumber>98 21 913319</PhoneNumber>
       <PhoneNumber>98 21 6035606</PhoneNumber>
+      <PhoneNumber>98 21 913319</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>www.iaci.ir</Website>
@@ -126598,13 +126603,6 @@ Owned or controlled by MODAFL as a subsidiary of Iranian Aviation Industries Org
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>No. 27 Shahamat Ave.</AddressLine1>
-        <AddressLine2>Vallie asr Square.</AddressLine2>
-        <AddressLine6>Tehran (HESA Tehran Office)</AddressLine6>
-        <AddressPostalCode>15946</AddressPostalCode>
-        <AddressCountry>Iran</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>P.O. Box 14155 5568</AddressLine1>
         <AddressLine2>No. 27 Ahahamat Ave.</AddressLine2>
         <AddressLine3>Vallie Asr Square</AddressLine3>
@@ -126635,6 +126633,13 @@ Owned or controlled by MODAFL as a subsidiary of Iranian Aviation Industries Org
         <AddressLine6>Isfahan</AddressLine6>
         <AddressCountry>Iran</AddressCountry>
       </Address>
+      <Address>
+        <AddressLine1>No. 27 Shahamat Ave.</AddressLine1>
+        <AddressLine2>Vallie asr Square.</AddressLine2>
+        <AddressLine6>Tehran (HESA Tehran Office)</AddressLine6>
+        <AddressPostalCode>15946</AddressPostalCode>
+        <AddressCountry>Iran</AddressCountry>
+      </Address>
     </Addresses>
     <PhoneNumbers>
       <PhoneNumber>(98329)324903 (Fax)</PhoneNumber>
@@ -126643,15 +126648,15 @@ Owned or controlled by MODAFL as a subsidiary of Iranian Aviation Industries Org
       <PhoneNumber>98(21)8892488</PhoneNumber>
       <PhoneNumber>98(21)8904388</PhoneNumber>
       <PhoneNumber>98(311)22214219 (Fax)</PhoneNumber>
-      <PhoneNumber>98(311)2222204</PhoneNumber>
-      <PhoneNumber>98218807565</PhoneNumber>
-      <PhoneNumber>98218828355</PhoneNumber>
-      <PhoneNumber>98(311)2220101</PhoneNumber>
       <PhoneNumber>(312)5224910 20</PhoneNumber>
       <PhoneNumber>0312 5227368</PhoneNumber>
       <PhoneNumber>98(311)2222028</PhoneNumber>
       <PhoneNumber>(9831)229737</PhoneNumber>
       <PhoneNumber>(9831)229738</PhoneNumber>
+      <PhoneNumber>98(311)2222204</PhoneNumber>
+      <PhoneNumber>98218807565</PhoneNumber>
+      <PhoneNumber>98218828355</PhoneNumber>
+      <PhoneNumber>98(311)2220101</PhoneNumber>
     </PhoneNumbers>
     <EmailAddresses>
       <EmailAddress>info@hesaco.com</EmailAddress>
@@ -126833,12 +126838,12 @@ ectro-optics devices, micro-electronics, information technology, test and measur
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>Apadana Ave.</AddressLine1>
+        <AddressLine1>34 Khorramshar Street</AddressLine1>
         <AddressLine6>Tehran</AddressLine6>
         <AddressCountry>Iran</AddressCountry>
       </Address>
       <Address>
-        <AddressLine1>34 Khorramshar Street</AddressLine1>
+        <AddressLine1>Apadana Ave.</AddressLine1>
         <AddressLine6>Tehran</AddressLine6>
         <AddressCountry>Iran</AddressCountry>
       </Address>
@@ -127024,13 +127029,13 @@ Iran Composites Institute has provided centrifuge components to Iran Centrifuge 
 Wholly owned subsidiary of MODAFL (and therefore a sister organisation to AIO, AvIO and DIO). Its role is to manufacture electronic components for Iranian weapons systems.</UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>Hossein Abad/Ardakan Road</AddressLine1>
-        <AddressLine6>Shiraz</AddressLine6>
+        <AddressLine1>P.O. Box 18575-365</AddressLine1>
+        <AddressLine6>Tehran</AddressLine6>
         <AddressCountry>Iran</AddressCountry>
       </Address>
       <Address>
-        <AddressLine1>P.O. Box 18575-365</AddressLine1>
-        <AddressLine6>Tehran</AddressLine6>
+        <AddressLine1>Hossein Abad/Ardakan Road</AddressLine1>
+        <AddressLine6>Shiraz</AddressLine6>
         <AddressCountry>Iran</AddressCountry>
       </Address>
       <Address>
@@ -127169,6 +127174,14 @@ Wholly owned subsidiary of MODAFL (and therefore a sister organisation to AIO, A
 Owned or controlled by Khatam al Anbiya Construction Headquarters</UKStatementofReasons>
     <Addresses>
       <Address>
+        <AddressLine1>Office E 43</AddressLine1>
+        <AddressLine2>Torre E Piso4</AddressLine2>
+        <AddressLine3>Centro Commercial Lido Av</AddressLine3>
+        <AddressLine4>Francisco de Miranda</AddressLine4>
+        <AddressLine6>Caracas</AddressLine6>
+        <AddressCountry>Venezuela</AddressCountry>
+      </Address>
+      <Address>
         <AddressLine1>Exclusive Road</AddressLine1>
         <AddressLine2>Bushehr Grazjan Road</AddressLine2>
         <AddressLine3>5km</AddressLine3>
@@ -127184,12 +127197,11 @@ Owned or controlled by Khatam al Anbiya Construction Headquarters</UKStatementof
         <AddressCountry>Iran</AddressCountry>
       </Address>
       <Address>
-        <AddressLine1>Office E 43</AddressLine1>
-        <AddressLine2>Torre E Piso4</AddressLine2>
-        <AddressLine3>Centro Commercial Lido Av</AddressLine3>
-        <AddressLine4>Francisco de Miranda</AddressLine4>
-        <AddressLine6>Caracas</AddressLine6>
-        <AddressCountry>Venezuela</AddressCountry>
+        <AddressLine1>Zanzabil Mountain Side</AddressLine1>
+        <AddressLine2>Shahid Kalantari Road 24 km</AddressLine2>
+        <AddressLine6>Urmia</AddressLine6>
+        <AddressPostalCode>4851758674</AddressPostalCode>
+        <AddressCountry>Iran</AddressCountry>
       </Address>
       <Address>
         <AddressLine1>Sadra Building No 3</AddressLine1>
@@ -127198,13 +127210,6 @@ Owned or controlled by Khatam al Anbiya Construction Headquarters</UKStatementof
         <AddressLine4>Shahrak Ghods</AddressLine4>
         <AddressLine5>PO Box 14669 56491</AddressLine5>
         <AddressLine6>Tehran</AddressLine6>
-        <AddressCountry>Iran</AddressCountry>
-      </Address>
-      <Address>
-        <AddressLine1>Zanzabil Mountain Side</AddressLine1>
-        <AddressLine2>Shahid Kalantari Road 24 km</AddressLine2>
-        <AddressLine6>Urmia</AddressLine6>
-        <AddressPostalCode>4851758674</AddressPostalCode>
         <AddressCountry>Iran</AddressCountry>
       </Address>
     </Addresses>
@@ -128310,15 +128315,15 @@ Involved in the procurement of specialist materials that have direct application
 An Iranian company which has been contracted by UN designated Kalaye Electric Company to provide design and engineering services across the nuclear fuel cycle, including at Natanz Fuel Enrichment Plant.</UKStatementofReasons>
     <Addresses>
       <Address>
+        <AddressLine1>27 Alvand Avenue</AddressLine1>
+        <AddressLine2>37th Street</AddressLine2>
+        <AddressLine6>Tehran</AddressLine6>
+      </Address>
+      <Address>
         <AddressLine1>90</AddressLine1>
         <AddressLine2>Fathi Shaghaghi Street</AddressLine2>
         <AddressLine6>Tehran</AddressLine6>
         <AddressCountry>Iran</AddressCountry>
-      </Address>
-      <Address>
-        <AddressLine1>27 Alvand Avenue</AddressLine1>
-        <AddressLine2>37th Street</AddressLine2>
-        <AddressLine6>Tehran</AddressLine6>
       </Address>
     </Addresses>
     <EntityDetails>
@@ -128530,17 +128535,17 @@ A company run by Milad Jafari who has supplied goods, mostly metals, to UN desig
         <AddressCountry>Turkey</AddressCountry>
       </Address>
       <Address>
-        <AddressLine1>Feneryolu Bagdat Cad. Burc Apt. No. 117</AddressLine1>
-        <AddressLine6>Istanbul</AddressLine6>
-        <AddressCountry>Turkey</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>Number 39</AddressLine1>
         <AddressLine2>Alvand St.</AddressLine2>
         <AddressLine3>1st Floor</AddressLine3>
         <AddressLine4>Argentine Square</AddressLine4>
         <AddressLine6>Tehran</AddressLine6>
         <AddressCountry>Iran</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine1>Feneryolu Bagdat Cad. Burc Apt. No. 117</AddressLine1>
+        <AddressLine6>Istanbul</AddressLine6>
+        <AddressCountry>Turkey</AddressCountry>
       </Address>
     </Addresses>
     <PhoneNumbers>
@@ -128601,15 +128606,15 @@ An Islamic Revolutionary Guard Corps (IRGC) front company which has produced wea
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>P.O. Box 155671311</AddressLine1>
-        <AddressCountry>Iran</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>4th floor</AddressLine1>
         <AddressLine2>No 65</AddressLine2>
         <AddressLine3>Dr Ghandi St.</AddressLine3>
         <AddressLine4>Sohravardi Ave.</AddressLine4>
         <AddressLine6>Tehran</AddressLine6>
+        <AddressCountry>Iran</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine1>P.O. Box 155671311</AddressLine1>
         <AddressCountry>Iran</AddressCountry>
       </Address>
     </Addresses>
@@ -128619,9 +128624,9 @@ An Islamic Revolutionary Guard Corps (IRGC) front company which has produced wea
     <EmailAddresses>
       <EmailAddress>info@nvco.com</EmailAddress>
       <EmailAddress>Marketing@nvco.com</EmailAddress>
-      <EmailAddress>H.Sharifi@nvco.com</EmailAddress>
       <EmailAddress>Mostafavi@nvco.com</EmailAddress>
       <EmailAddress>H.S@nvco.com</EmailAddress>
+      <EmailAddress>H.Sharifi@nvco.com</EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -129805,17 +129810,6 @@ A company run by Milad Jafari, who has supplied goods, mostly metals, to UN desi
         <AddressCountry>Turkey</AddressCountry>
       </Address>
       <Address>
-        <AddressLine1>No. 44 K6</AddressLine1>
-        <AddressLine2>Bahariye Cad.</AddressLine2>
-        <AddressLine6>Istanbul</AddressLine6>
-        <AddressCountry>Turkey</AddressCountry>
-      </Address>
-      <Address>
-        <AddressLine1>Umraniye</AddressLine1>
-        <AddressLine6>Istanbul</AddressLine6>
-        <AddressCountry>Turkey</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>Argentine Square</AddressLine1>
         <AddressLine2>Alvand Street, No.39</AddressLine2>
         <AddressLine3>Yukari Dudullu</AddressLine3>
@@ -129837,25 +129831,36 @@ A company run by Milad Jafari, who has supplied goods, mostly metals, to UN desi
         <AddressCountry>Turkey</AddressCountry>
       </Address>
       <Address>
+        <AddressLine1>Umraniye</AddressLine1>
+        <AddressLine6>Istanbul</AddressLine6>
+        <AddressCountry>Turkey</AddressCountry>
+      </Address>
+      <Address>
         <AddressLine1>DES Industrial Complex</AddressLine1>
         <AddressLine2>A13 Block 4</AddressLine2>
         <AddressLine3>Yukari Dudullu</AddressLine3>
         <AddressLine6>Istanbul</AddressLine6>
         <AddressCountry>Turkey</AddressCountry>
       </Address>
+      <Address>
+        <AddressLine1>No. 44 K6</AddressLine1>
+        <AddressLine2>Bahariye Cad.</AddressLine2>
+        <AddressLine6>Istanbul</AddressLine6>
+        <AddressCountry>Turkey</AddressCountry>
+      </Address>
     </Addresses>
     <PhoneNumbers>
       <PhoneNumber>+90 216 3646944</PhoneNumber>
-      <PhoneNumber>+90 216 3646946</PhoneNumber>
       <PhoneNumber>+98 21 8795103</PhoneNumber>
       <PhoneNumber>+90 216 3646945</PhoneNumber>
       <PhoneNumber>+98 21 8798978</PhoneNumber>
+      <PhoneNumber>+90 216 3646946</PhoneNumber>
     </PhoneNumbers>
     <EmailAddresses>
       <EmailAddress>sales@stepfasteners.com</EmailAddress>
-      <EmailAddress>purchase@stepfasteners.com</EmailAddress>
       <EmailAddress>miladjafari@ekolay.net</EmailAddress>
       <EmailAddress>info@stepfasteners.com</EmailAddress>
+      <EmailAddress>purchase@stepfasteners.com</EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -130089,11 +130094,6 @@ Engineering firm that has procured equipment for Iran's heavy water research rea
         <AddressCountry>Iran</AddressCountry>
       </Address>
       <Address>
-        <AddressLine1>P.O. Box 87135/1987</AddressLine1>
-        <AddressLine6>Kashan</AddressLine6>
-        <AddressCountry>Iran</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>Unit 2</AddressLine1>
         <AddressLine2>No. 3</AddressLine2>
         <AddressLine3>2nd Alley</AddressLine3>
@@ -130103,6 +130103,11 @@ Engineering firm that has procured equipment for Iran's heavy water research rea
         <AddressPostalCode>14316</AddressPostalCode>
         <AddressCountry>Iran</AddressCountry>
       </Address>
+      <Address>
+        <AddressLine1>P.O. Box 87135/1987</AddressLine1>
+        <AddressLine6>Kashan</AddressLine6>
+        <AddressCountry>Iran</AddressCountry>
+      </Address>
     </Addresses>
     <PhoneNumbers>
       <PhoneNumber>+98 21 88965964</PhoneNumber>
@@ -130110,8 +130115,8 @@ Engineering firm that has procured equipment for Iran's heavy water research rea
       <PhoneNumber>+98 21 8965964</PhoneNumber>
       <PhoneNumber>+98 866 4362185</PhoneNumber>
       <PhoneNumber>+98 21 8968587</PhoneNumber>
-      <PhoneNumber>+98 3623362186</PhoneNumber>
       <PhoneNumber>+98 21 8957487</PhoneNumber>
+      <PhoneNumber>+98 3623362186</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>www.farhang gostar.net/gtb</Website>
@@ -130441,12 +130446,6 @@ Procurement company involved in purchasing equipment with an application in the 
         <AddressCountry>Iran</AddressCountry>
       </Address>
       <Address>
-        <AddressLine1>No.101</AddressLine1>
-        <AddressLine2>West Zartoshy St.</AddressLine2>
-        <AddressLine6>Tehran</AddressLine6>
-        <AddressPostalCode>14157</AddressPostalCode>
-      </Address>
-      <Address>
         <AddressLine1>Zardosht St</AddressLine1>
         <AddressLine2>Opposite Mehr Hospital</AddressLine2>
         <AddressLine3>Bldg No. 101</AddressLine3>
@@ -130454,6 +130453,12 @@ Procurement company involved in purchasing equipment with an application in the 
         <AddressLine6>Tehran</AddressLine6>
         <AddressPostalCode>14157</AddressPostalCode>
         <AddressCountry>Iran</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine1>No.101</AddressLine1>
+        <AddressLine2>West Zartoshy St.</AddressLine2>
+        <AddressLine6>Tehran</AddressLine6>
+        <AddressPostalCode>14157</AddressPostalCode>
       </Address>
     </Addresses>
     <PhoneNumbers>
@@ -136080,12 +136085,12 @@ Tosee
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+(9821) 66419974</PhoneNumber>
       <PhoneNumber>+(9821) 66418184 </PhoneNumber>
+      <PhoneNumber>+(9821) 66419974</PhoneNumber>
     </PhoneNumbers>
     <Websites>
-      <Website>www.ttbank.ir</Website>
       <Website>www.en.ttbank.ir</Website>
+      <Website>www.ttbank.ir</Website>
     </Websites>
     <EntityDetails>
       <Entity>
@@ -137482,15 +137487,15 @@ Aghajari Oil &amp; Gas Production Company is an involved person under the Iran (
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>Khuzestan</AddressLine1>
-        <AddressLine2>Omidieh</AddressLine2>
-        <AddressLine3>Oil Boulevard</AddressLine3>
-        <AddressCountry>Iran</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>Naft Blvd</AddressLine1>
         <AddressLine2>Omideh</AddressLine2>
         <AddressLine3>Khouzestan</AddressLine3>
+        <AddressCountry>Iran</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine1>Khuzestan</AddressLine1>
+        <AddressLine2>Omidieh</AddressLine2>
+        <AddressLine3>Oil Boulevard</AddressLine3>
         <AddressCountry>Iran</AddressCountry>
       </Address>
     </Addresses>
@@ -138292,10 +138297,10 @@ Machine Sazi Arak is an involved person within the meaning of the Iran (Sanction
     </Addresses>
     <PhoneNumbers>
       <PhoneNumber>+98-21-44279775-6</PhoneNumber>
-      <PhoneNumber>+98-86-33130031-9</PhoneNumber>
       <PhoneNumber>+98-86- 32172908</PhoneNumber>
       <PhoneNumber>+98-86-32172916-32172920</PhoneNumber>
       <PhoneNumber>+98-86-32172920-32172916</PhoneNumber>
+      <PhoneNumber>+98-86-33130031-9</PhoneNumber>
       <PhoneNumber>+98-86-32172960-32172955</PhoneNumber>
     </PhoneNumbers>
     <Websites>
@@ -138303,9 +138308,9 @@ Machine Sazi Arak is an involved person within the meaning of the Iran (Sanction
     </Websites>
     <EmailAddresses>
       <EmailAddress>boiler@msa.ir</EmailAddress>
-      <EmailAddress>Info@msa.ir</EmailAddress>
       <EmailAddress>equipment@msa.ir</EmailAddress>
       <EmailAddress>bridge@msa.ir</EmailAddress>
+      <EmailAddress>Info@msa.ir</EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -138638,9 +138643,9 @@ n, or for use in, Iran; or the development of a nuclear weapon delivery system i
     <EntityDetails>
       <Entity>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>Iran Registration No. - 126785 </BusinessRegistrationNumber>
           <BusinessRegistrationNumber>SWIFT/BIC - PBIRIRTH </BusinessRegistrationNumber>
           <BusinessRegistrationNumber>Iran National ID Number – 10101702747 </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>Iran Registration No. - 126785 </BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -141917,8 +141922,8 @@ The IRAN ALUMINIUM COMPANY is an involved person under the Iran (Sanctions) (Nuc
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+98 2188309275</PhoneNumber>
       <PhoneNumber>+98 2188832642</PhoneNumber>
+      <PhoneNumber>+98 2188309275</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://en.iranalumina.ir/  </Website>
@@ -143874,9 +143879,9 @@ Former Minister of Justice. Former Director of the special investigations office
         <Positions>
           <Position>Deputy Interior Minister (2015-2016)</Position>
           <Position>Supreme Court Judge (2014-2015)</Position>
-          <Position>President of the Tehran Judiciary (2005-2014) </Position>
           <Position>Minister of Justice</Position>
           <Position>Director of the Presidential Inspection Office (appointed July 2016)</Position>
+          <Position>President of the Tehran Judiciary (2005-2014) </Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -144356,8 +144361,8 @@ Former Senior Advisor for Security Affairs to the Chief of the Armed Forces Gene
           <Position>Adviser to the Chief of Staff of the Armed Forces</Position>
           <Position>Head of Iran's Headquarters in support of the Yemeni People</Position>
           <Position>Former Senior Advisor for Security Affairs to the Chief of the Armed Forces General Staff.</Position>
-          <Position>Director of the University and the Higher National Defence Research Institute </Position>
           <Position>Former Chief of Iran's National Police from early 2005 until early 2015 </Position>
+          <Position>Director of the University and the Higher National Defence Research Institute </Position>
           <Position>Former Head of the Iranian Cyber Police (listed) from January 2011 until early 2015 </Position>
         </Positions>
         <Genders>
@@ -146070,8 +146075,8 @@ Former member of the Supreme Council of Cyber Space. Former President of the Isl
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>07/04/1964</DOB>
           <DOB>dd/mm/1963</DOB>
+          <DOB>07/04/1964</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Iran</Nationality>
@@ -147153,12 +147158,12 @@ Minister of the Interior until August 2009. As Interior Minister, Mahsouli had a
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>dd/mm/1959</DOB>
           <DOB>dd/mm/1960</DOB>
+          <DOB>dd/mm/1959</DOB>
         </DOBs>
         <Positions>
-          <Position>Advisor to Former President Mahmoud Ahmadinejad and current member of the Expediency Council and Secretary General of the Perseverance Front</Position>
           <Position>Deputy Chief of the Perseverance Front</Position>
+          <Position>Advisor to Former President Mahmoud Ahmadinejad and current member of the Expediency Council and Secretary General of the Perseverance Front</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -147221,8 +147226,8 @@ Former Prosecutor General of Tehran until August 2009. As Tehran Prosecutor Gene
         <Positions>
           <Position>Former Prosecutor General of Tehran until August 2009</Position>
           <Position>Former Head of Anti-Smuggling Taskforce </Position>
-          <Position>Former Prosecutor General of Tehran 2003-2009</Position>
           <Position>Former Head of Social Security Organisation </Position>
+          <Position>Former Prosecutor General of Tehran 2003-2009</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -157588,8 +157593,8 @@ Hossein SHAMKHANI is an involved person under the Iran (Sanctions) Regulations 2
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>dd/mm/1985</DOB>
           <DOB>dd/mm/1984</DOB>
+          <DOB>dd/mm/1985</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Iran</Nationality>
@@ -157828,20 +157833,20 @@ ANSARI has facilitated and provided support to hostile activity by the Governmen
         </DOBs>
         <PassportDetails>
           <Passport>
-            <PassportNumber>B65348454</PassportNumber>
-            <PassportAdditionalInformation>Iran</PassportAdditionalInformation>
-          </Passport>
-          <Passport>
-            <PassportNumber>RE003666</PassportNumber>
-            <PassportAdditionalInformation>St Kitts &amp; Nevis</PassportAdditionalInformation>
-          </Passport>
-          <Passport>
             <PassportNumber>P41219058</PassportNumber>
             <PassportAdditionalInformation>Iran</PassportAdditionalInformation>
           </Passport>
           <Passport>
             <PassportNumber>L00017629 </PassportNumber>
             <PassportAdditionalInformation>Cyprus</PassportAdditionalInformation>
+          </Passport>
+          <Passport>
+            <PassportNumber>B65348454</PassportNumber>
+            <PassportAdditionalInformation>Iran</PassportAdditionalInformation>
+          </Passport>
+          <Passport>
+            <PassportNumber>RE003666</PassportNumber>
+            <PassportAdditionalInformation>St Kitts &amp; Nevis</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -158810,8 +158815,8 @@ FARHAD ZARRINGHALAM is associated with persons who have been involved in activit
           <DOB>13/08/1981</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>United Kingdom</Nationality>
           <Nationality>Iran</Nationality>
+          <Nationality>United Kingdom</Nationality>
         </Nationalities>
         <Genders>
           <Gender>Male</Gender>
@@ -159080,8 +159085,8 @@ Nasser ZARRINGHALAM is or has been involved in conduct which facilitates hostile
           <DOB>28/09/1960</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>St Kitts and Nevis</Nationality>
           <Nationality>Iran</Nationality>
+          <Nationality>St Kitts and Nevis</Nationality>
         </Nationalities>
         <Genders>
           <Gender>Male</Gender>
@@ -159153,9 +159158,9 @@ Pouria ZARRINGHALAM is associated with persons who have been involved in activit
           <DOB>28/08/1996</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>United Kingdom</Nationality>
           <Nationality>Iran</Nationality>
           <Nationality>St Kitts and Nevis</Nationality>
+          <Nationality>United Kingdom</Nationality>
         </Nationalities>
         <Genders>
           <Gender>Male</Gender>
@@ -162640,8 +162645,8 @@ N/A</UKStatementofReasons>
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>dd/mm/1980</DOB>
           <DOB>dd/mm/1983</DOB>
+          <DOB>dd/mm/1980</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Iraq</Nationality>
@@ -164149,14 +164154,14 @@ N/A</UKStatementofReasons>
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine6>Beirut</AddressLine6>
-        <AddressCountry>Lebanon</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>Fuad Dawod Farm</AddressLine1>
         <AddressLine5>Az Zabadani</AddressLine5>
         <AddressLine6>Damascus</AddressLine6>
         <AddressCountry>Syria</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine6>Beirut</AddressLine6>
+        <AddressCountry>Lebanon</AddressCountry>
       </Address>
     </Addresses>
     <IndividualDetails>
@@ -164233,13 +164238,13 @@ N/A</UKStatementofReasons>
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressCountry>Yemen</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>Al-Shahid Street</AddressLine1>
         <AddressLine5>Al-Mahata Neighbourhood</AddressLine5>
         <AddressLine6>Az Zabadani</AddressLine6>
         <AddressCountry>Syria</AddressCountry>
+      </Address>
+      <Address>
+        <AddressCountry>Yemen</AddressCountry>
       </Address>
     </Addresses>
     <IndividualDetails>
@@ -164479,16 +164484,16 @@ Associated with Muammar Qadhafi, involved in activities carried out on behalf of
 Libyan subsidiary of the Central Bank of Libya. Owned or controlled directly or indirectly (within the meaning regulation 7) by a person who is or has been so involved.</UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>Al Jumhouria Street</AddressLine1>
-        <AddressLine2>East Junzour</AddressLine2>
-        <AddressLine3>Al Gheran</AddressLine3>
+        <AddressLine1>El Ghayran Area</AddressLine1>
+        <AddressLine2>Ganzor El Sharqya</AddressLine2>
+        <AddressLine3>PO Box 1100</AddressLine3>
         <AddressLine6>Tripoli</AddressLine6>
         <AddressCountry>Libya</AddressCountry>
       </Address>
       <Address>
-        <AddressLine1>El Ghayran Area</AddressLine1>
-        <AddressLine2>Ganzor El Sharqya</AddressLine2>
-        <AddressLine3>PO Box 1100</AddressLine3>
+        <AddressLine1>Al Jumhouria Street</AddressLine1>
+        <AddressLine2>East Junzour</AddressLine2>
+        <AddressLine3>Al Gheran</AddressLine3>
         <AddressLine6>Tripoli</AddressLine6>
         <AddressCountry>Libya</AddressCountry>
       </Address>
@@ -164505,9 +164510,9 @@ Libyan subsidiary of the Central Bank of Libya. Owned or controlled directly or 
       <PhoneNumber>218 214870745</PhoneNumber>
       <PhoneNumber>218 214870747</PhoneNumber>
       <PhoneNumber>218 214870767</PhoneNumber>
+      <PhoneNumber>218 214870714</PhoneNumber>
       <PhoneNumber>218 214870777</PhoneNumber>
       <PhoneNumber>218 214870586</PhoneNumber>
-      <PhoneNumber>218 214870714</PhoneNumber>
     </PhoneNumbers>
     <EmailAddresses>
       <EmailAddress>agbank@agribankly.org</EmailAddress>
@@ -165602,12 +165607,12 @@ In his capacity as the so-called 'Prime Minister and Defence Minister' off the i
         </DOBs>
         <PassportDetails>
           <Passport>
-            <PassportNumber>A005465</PassportNumber>
-            <PassportAdditionalInformation>issued 12/04/2015 expired 11/04/2017</PassportAdditionalInformation>
-          </Passport>
-          <Passport>
             <PassportNumber>J690P666</PassportNumber>
             <PassportAdditionalInformation>(Libya) issued 12 June 2016, expires 11 June 2024</PassportAdditionalInformation>
+          </Passport>
+          <Passport>
+            <PassportNumber>A005465</PassportNumber>
+            <PassportAdditionalInformation>issued 12/04/2015 expired 11/04/2017</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -166339,19 +166344,19 @@ As the former Director of Internal Security Office, General Khaled carried out a
         </DOBs>
         <PassportDetails>
           <Passport>
-            <PassportNumber>03824970</PassportNumber>
-            <PassportAdditionalInformation>Oman number, issued on 4 May 2014, issued in Muscat, Oman (Date of expiration: 3 May 2024)</PassportAdditionalInformation>
-          </Passport>
-          <Passport>
             <PassportNumber>215215</PassportNumber>
             <PassportAdditionalInformation>Libya Passport number</PassportAdditionalInformation>
+          </Passport>
+          <Passport>
+            <PassportNumber>428720</PassportNumber>
+            <PassportAdditionalInformation>Libya</PassportAdditionalInformation>
           </Passport>
           <Passport>
             <PassportNumber>B/011641</PassportNumber>
           </Passport>
           <Passport>
-            <PassportNumber>428720</PassportNumber>
-            <PassportAdditionalInformation>Libya</PassportAdditionalInformation>
+            <PassportNumber>03824970</PassportNumber>
+            <PassportAdditionalInformation>Oman number, issued on 4 May 2014, issued in Muscat, Oman (Date of expiration: 3 May 2024)</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <NationalIdentifierDetails>
@@ -175851,8 +175856,8 @@ Former Head of the Federal Migration Service office for Sevastopol. Responsible 
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>19/12/1962</DOB>
           <DOB>30/12/1965</DOB>
+          <DOB>19/12/1962</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Ukraine</Nationality>
@@ -175865,11 +175870,11 @@ Former Head of the Federal Migration Service office for Sevastopol. Responsible 
         </Genders>
         <BirthDetails>
           <Location>
-            <TownOfBirth>Simferopol, The Autonomous Republic of Crimea and the city of Sevastopol</TownOfBirth>
+            <TownOfBirth>Zaporozhye</TownOfBirth>
             <CountryOfBirth>Ukraine</CountryOfBirth>
           </Location>
           <Location>
-            <TownOfBirth>Zaporozhye</TownOfBirth>
+            <TownOfBirth>Simferopol, The Autonomous Republic of Crimea and the city of Sevastopol</TownOfBirth>
             <CountryOfBirth>Ukraine</CountryOfBirth>
           </Location>
         </BirthDetails>
@@ -180591,12 +180596,12 @@ Berezovskiy was appointed commander of the Ukrainian Navy on 1 March 2014 and sw
           <DOB>15/07/1974</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>Russia</Nationality>
           <Nationality>Ukraine</Nationality>
+          <Nationality>Russia</Nationality>
         </Nationalities>
         <Positions>
-          <Position>Deputy Commander of the Black Sea Fleet of the Russian Federation</Position>
           <Position>Former Commander of the Ukrainian Navy</Position>
+          <Position>Deputy Commander of the Black Sea Fleet of the Russian Federation</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -181351,8 +181356,8 @@ Chaliy became “People’s Mayor of Sevastopol” by popular acclamation 23 Feb
         </Nationalities>
         <Positions>
           <Position>Elected "People's Mayor of Sevastopol" on 23 February 2014.</Position>
-          <Position>Acting "Governor" of Sevastopol. (1 to 14 April 2014).</Position>
           <Position>Chair of the Legislative Assembly of Sevastopol</Position>
+          <Position>Acting "Governor" of Sevastopol. (1 to 14 April 2014).</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -186506,12 +186511,12 @@ Senior aid to Igor Strelkov / Girkin who is responsible for actions which underm
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>23/07/1972</DOB>
           <DOB>23/06/1972</DOB>
+          <DOB>23/07/1972</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>Russia</Nationality>
           <Nationality>Ukraine</Nationality>
+          <Nationality>Russia</Nationality>
         </Nationalities>
         <Genders>
           <Gender>Male</Gender>
@@ -189505,8 +189510,8 @@ Commanding officer of the border patrol boat “Don” (side markings 353) of th
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>04/12/1975</DOB>
           <DOB>22/08/1978</DOB>
+          <DOB>04/12/1975</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Russia</Nationality>
@@ -192195,8 +192200,8 @@ Gennadiy TIMCHENKO is an involved person under the Russia (EU Exit) (Sanctions) 
         </DOBs>
         <Nationalities>
           <Nationality>Russia</Nationality>
-          <Nationality>Armenia</Nationality>
           <Nationality>Finland</Nationality>
+          <Nationality>Armenia</Nationality>
         </Nationalities>
         <Positions>
           <Position>Shareholder in Bank Russia</Position>
@@ -192505,8 +192510,8 @@ PJSC United Aircraft Corporation (UAC) is a Russian state owned enterprise. It c
     <EntityDetails>
       <Entity>
         <TypeOfEntities>
-          <TypeOfEntity>Holding Company</TypeOfEntity>
           <TypeOfEntity>Public Joint Stock Company</TypeOfEntity>
+          <TypeOfEntity>Holding Company</TypeOfEntity>
         </TypeOfEntities>
       </Entity>
     </EntityDetails>
@@ -222575,10 +222580,10 @@ The Secretary of State has reasonable grounds to suspect that Mikhail Maratovich
           <Nationality>Israel</Nationality>
         </Nationalities>
         <Positions>
-          <Position>Former Member of the Board of Directors of Alfa-Bank Russia</Position>
-          <Position>Shareholder of ABH Holdings S.A</Position>
           <Position>Former Chairman of the Supervisory Board of Alfa Group Consortium</Position>
           <Position>Former Member of the Board of Directors of ABH Holdings S.A</Position>
+          <Position>Former Member of the Board of Directors of Alfa-Bank Russia</Position>
+          <Position>Shareholder of ABH Holdings S.A</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -222657,9 +222662,9 @@ Petr Olegovich Aven (hereinafter AVEN) is an involved person under the Russia (S
         </Nationalities>
         <Positions>
           <Position>Former President of Alfa-Bank (Russia)</Position>
+          <Position>Former Chairman of the Board AHB Holdings</Position>
           <Position>Former Chairman of the Board Alfa-Bank Russia</Position>
           <Position>Chairman of the Board Alfastrakhovanie</Position>
-          <Position>Former Chairman of the Board AHB Holdings</Position>
           <Position>Member of the supervisory board Alfa Bank Consortium</Position>
         </Positions>
         <Genders>
@@ -266741,9 +266746,9 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           </Passport>
         </PassportDetails>
         <Nationalities>
-          <Nationality>Israel</Nationality>
           <Nationality>Cyprus</Nationality>
           <Nationality>Russia</Nationality>
+          <Nationality>Israel</Nationality>
         </Nationalities>
         <Positions>
           <Position>Associate of Oleg Deripaska</Position>
@@ -270895,8 +270900,8 @@ The Secretary of State considers that there are reasonable grounds to suspect Se
     </Addresses>
     <PhoneNumbers>
       <PhoneNumber>+7(495) 9565415</PhoneNumber>
-      <PhoneNumber>+7(495) 9565414</PhoneNumber>
       <PhoneNumber>+7(499) 6500150</PhoneNumber>
+      <PhoneNumber>+7(495) 9565414</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>t-platforms.ru</Website>
@@ -272832,16 +272837,16 @@ OGRN - 1061831040688
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+8 (423) 2-220-210</PhoneNumber>
       <PhoneNumber>+8 (423) 2-224-010</PhoneNumber>
+      <PhoneNumber>+8 (423) 2-220-210</PhoneNumber>
     </PhoneNumbers>
     <Websites>
-      <Website>https://dalzavod.vl.ru</Website>
       <Website>https://csdalzavod.ru</Website>
+      <Website>https://dalzavod.vl.ru</Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>ok@csdalzavod.ru</EmailAddress>
       <EmailAddress>dalzavod@dcss.ru</EmailAddress>
+      <EmailAddress>ok@csdalzavod.ru</EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -273063,17 +273068,17 @@ OGRN - 1061831040688
  The trust services sanctions were imposed on 21/03/2023.</UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>29 Entuziastov Highway</AddressLine1>
-        <AddressLine2>Balashikha</AddressLine2>
-        <AddressLine6>Moskovskaya Oblast</AddressLine6>
-        <AddressPostalCode>143907</AddressPostalCode>
-        <AddressCountry>Russia</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>4A Plekhanova Street</AddressLine1>
         <AddressLine2>Unit XII, Floor 2</AddressLine2>
         <AddressLine6>Moscow</AddressLine6>
         <AddressPostalCode>111123</AddressPostalCode>
+        <AddressCountry>Russia</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine1>29 Entuziastov Highway</AddressLine1>
+        <AddressLine2>Balashikha</AddressLine2>
+        <AddressLine6>Moskovskaya Oblast</AddressLine6>
+        <AddressPostalCode>143907</AddressPostalCode>
         <AddressCountry>Russia</AddressCountry>
       </Address>
     </Addresses>
@@ -275365,8 +275370,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
     <IndividualDetails>
       <Individual>
         <Nationalities>
-          <Nationality>United States</Nationality>
           <Nationality>Croatia</Nationality>
+          <Nationality>United States</Nationality>
         </Nationalities>
         <Positions>
           <Position>Former President of Velesstroy</Position>
@@ -295982,8 +295987,8 @@ Demetris Ioannides is Managing Director of Cyprus-based corporate services provi
           <DOB>28/09/1943</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>United Kingdom</Nationality>
           <Nationality>Cyprus</Nationality>
+          <Nationality>United Kingdom</Nationality>
         </Nationalities>
         <Positions>
           <Position>Managing Director  Meritservus HC Limited</Position>
@@ -296589,10 +296594,10 @@ Natalia Nikolayevna EVTUSHENKOVA is an involved person under the Russia (Sanctio
             <PassportNumber>513000376</PassportNumber>
           </Passport>
           <Passport>
-            <PassportNumber>531297140</PassportNumber>
+            <PassportNumber>530328862</PassportNumber>
           </Passport>
           <Passport>
-            <PassportNumber>530328862</PassportNumber>
+            <PassportNumber>531297140</PassportNumber>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -296600,8 +296605,8 @@ Natalia Nikolayevna EVTUSHENKOVA is an involved person under the Russia (Sanctio
         </Nationalities>
         <Positions>
           <Position>Member of the Board of Directors of MTS Bank</Position>
-          <Position>Member of the Board of Directors of Instacom International S.A. SPF</Position>
           <Position>Member of the Board of Directors at East-West United Bank</Position>
+          <Position>Member of the Board of Directors of Instacom International S.A. SPF</Position>
         </Positions>
         <Genders>
           <Gender>Female</Gender>
@@ -306982,8 +306987,8 @@ Vadym Oleksandrovich TREGUB is an involved person under the Russia (Sanctions) (
           <DOB>10/10/1985</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>Cyprus</Nationality>
           <Nationality>Russia</Nationality>
+          <Nationality>Cyprus</Nationality>
         </Nationalities>
         <Positions>
           <Position>Director of Redensy Management Ltd, Director of VALENTHA HOLDINGS LIMITED</Position>
@@ -313720,8 +313725,8 @@ Central Counterparty National Clearing Centre is an involved person under the Ru
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+74953633232 </PhoneNumber>
       <PhoneNumber>+7 495 782 9794 </PhoneNumber>
+      <PhoneNumber>+74953633232 </PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://www.nationalclearingcentre.com/ </Website>
@@ -321114,8 +321119,8 @@ Limited Liability Company Open Systems Development Technology is an involved per
           <TypeOfEntity>Limited Liability Company</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN: 5147746464256 </BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN: 7706818288</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 5147746464256 </BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -328811,19 +328816,19 @@ SUZHOU PARSUN POWER MACHINE CO., LTD. is or has been involved in destabilising U
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+86 512 6621 2797</PhoneNumber>
       <PhoneNumber>+86 0512-66936931</PhoneNumber>
+      <PhoneNumber>+86 512 6621 2797</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>www.parsun.tmall.com</Website>
       <Website>www.parsun-endumax.com</Website>
-      <Website>www.parsunpower.com</Website>
       <Website>www.parsun.com.cn </Website>
+      <Website>www.parsunpower.com</Website>
     </Websites>
     <EmailAddresses>
       <EmailAddress>ps_bod@parsun.com.cn</EmailAddress>
-      <EmailAddress>sales@parsun.com.cn</EmailAddress>
       <EmailAddress>liuying@parsun.com.cn</EmailAddress>
+      <EmailAddress>sales@parsun.com.cn</EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -329636,8 +329641,8 @@ LLC KRAFTTEK is an involved person under the Russia (Sanctions) (EU Exit) Regula
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+7 (812) 622-89-89 </PhoneNumber>
       <PhoneNumber>+7 9681 941805</PhoneNumber>
+      <PhoneNumber>+7 (812) 622-89-89 </PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>www.crafttech.ru</Website>
@@ -330792,9 +330797,9 @@ NEWAY CNC EQUIPMENT (SUZHOU) CO LTD, is an involved person under the Russia (San
       </Address>
     </Addresses>
     <PhoneNumbers>
+      <PhoneNumber>+86 512 6239 2186</PhoneNumber>
       <PhoneNumber>+86 512 6239 9980</PhoneNumber>
       <PhoneNumber>+86 512-6607 1116</PhoneNumber>
-      <PhoneNumber>+86 512 6239 2186</PhoneNumber>
       <PhoneNumber>+86 512-6607 6668</PhoneNumber>
     </PhoneNumbers>
     <Websites>
@@ -331678,13 +331683,13 @@ Federalnoe Kazennoe Predpriiatie Gosudarstvennyi Nauchno Issledovatelskii Instit
           <Subsidiary>NEKOMMERCHESKAYA ORGANIZATSIYA SOYUZ ROSSIISKIKH ORUZHEINIKOV IMENI M.T. KALASHNIKOVA </Subsidiary>
         </Subsidiaries>
         <ParentCompanies>
-          <ParentCompany>Federal Agency FOR State Property Management </ParentCompany>
           <ParentCompany>Rostec </ParentCompany>
+          <ParentCompany>Federal Agency FOR State Property Management </ParentCompany>
         </ParentCompanies>
         <BusinessRegistrationNumbers>
           <BusinessRegistrationNumber>KPP: 165601001 </BusinessRegistrationNumber>
-          <BusinessRegistrationNumber>INN: 1656003409 </BusinessRegistrationNumber>
           <BusinessRegistrationNumber>OGRN: 1021603067683 </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>INN: 1656003409 </BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -332089,12 +332094,12 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+49 931 666878-0 </PhoneNumber>
       <PhoneNumber>+49 931 666878-29 </PhoneNumber>
+      <PhoneNumber>+49 931 666878-0 </PhoneNumber>
     </PhoneNumbers>
     <Websites>
-      <Website>www.ekc.ag</Website>
       <Website>www.ek-company.com </Website>
+      <Website>www.ekc.ag</Website>
     </Websites>
     <EmailAddresses>
       <EmailAddress>info@ekc.ag </EmailAddress>
@@ -332378,8 +332383,8 @@ LLC GRANT-TRADE is or has been involved in destabilising Ukraine or undermining 
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
           <BusinessRegistrationNumber>INN – 7722779734</BusinessRegistrationNumber>
-          <BusinessRegistrationNumber>OGRN – 1127746497328</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>KPP - 772201001</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN – 1127746497328</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -333715,8 +333720,8 @@ ACE ELECTRONIC (HK) CO., LTD is or has been involved in destabilising Ukraine or
     <EntityDetails>
       <Entity>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>CR: 2756979</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>BR: 69987857</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>CR: 2756979</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -334499,15 +334504,15 @@ The Secretary of State considers that there are reasonable grounds to suspect th
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>80/1, Moskovskaya Street</AddressLine1>
-        <AddressLine6>Bishkek</AddressLine6>
-        <AddressPostalCode>720021</AddressPostalCode>
-        <AddressCountry>Kyrgyzstan</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine1>40/4, Togolok Moldo</AddressLine1>
         <AddressLine6>Bishkek</AddressLine6>
         <AddressPostalCode>720001</AddressPostalCode>
+        <AddressCountry>Kyrgyzstan</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine1>80/1, Moskovskaya Street</AddressLine1>
+        <AddressLine6>Bishkek</AddressLine6>
+        <AddressPostalCode>720021</AddressPostalCode>
         <AddressCountry>Kyrgyzstan</AddressCountry>
       </Address>
     </Addresses>
@@ -342183,8 +342188,8 @@ CONSUL GROUP LTD is an “ involved person" under the Russia (Sanctions) (EU Exi
     </Addresses>
     <PhoneNumbers>
       <PhoneNumber>+7 4852 681630</PhoneNumber>
-      <PhoneNumber>+7 4852 682817</PhoneNumber>
       <PhoneNumber>+7 4852 302543</PhoneNumber>
+      <PhoneNumber>+7 4852 682817</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>http://www.consul-group.ru/</Website>
@@ -342846,9 +342851,9 @@ PIONEER TRADE LLC is or has been involved in obtaining a benefit from or support
     </Addresses>
     <PhoneNumbers>
       <PhoneNumber>+7 (3852) 506-555</PhoneNumber>
+      <PhoneNumber>+7 (3852) 55-02-20 </PhoneNumber>
       <PhoneNumber>+7 (3852) 55-02-00</PhoneNumber>
       <PhoneNumber>+7 (3852) 63-11-51</PhoneNumber>
-      <PhoneNumber>+7 (3852) 55-02-20 </PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>trade-pioneer.ru </Website>
@@ -343686,8 +343691,8 @@ JOINT STOCK COMPANY VOLGOGRAD METALLURGICAL PLANT "RED OCTOBER" is involved in o
     <EntityDetails>
       <Entity>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN: 1113459005175</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN: 3442117699 </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 1113459005175</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -347032,9 +347037,9 @@ Non-bank Credit Organization Joint-Stock Company “Petersburg Settlement Center
       </Address>
     </Addresses>
     <PhoneNumbers>
+      <PhoneNumber>+7 (812) 655-74-31</PhoneNumber>
       <PhoneNumber>+7 (812) 324-3806</PhoneNumber>
       <PhoneNumber>+7 (812) 655-74-30</PhoneNumber>
-      <PhoneNumber>+7 (812) 655-74-31</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>www.spsc.ru</Website>
@@ -364273,10 +364278,6 @@ IZZITION E-TECHNOLOGY CO LTD is an "involved person" under the Russia (Sanctions
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>RM 29, 22/F, Yan's Tower, 25-27 Wong Chuk Hang Road, Aberdeen</AddressLine1>
-        <AddressLine6>Hong Kong</AddressLine6>
-      </Address>
-      <Address>
         <AddressLine1>Room 1001</AddressLine1>
         <AddressLine2>Jiahe Building A,</AddressLine2>
         <AddressLine3>Zhong Hang Road</AddressLine3>
@@ -364292,6 +364293,10 @@ IZZITION E-TECHNOLOGY CO LTD is an "involved person" under the Russia (Sanctions
         <AddressLine4>Wan Chai Road</AddressLine4>
         <AddressLine6>Hong Kong</AddressLine6>
         <AddressCountry>China</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine1>RM 29, 22/F, Yan's Tower, 25-27 Wong Chuk Hang Road, Aberdeen</AddressLine1>
+        <AddressLine6>Hong Kong</AddressLine6>
       </Address>
     </Addresses>
     <EntityDetails>
@@ -364317,11 +364322,11 @@ IZZITION E-TECHNOLOGY CO LTD is an "involved person" under the Russia (Sanctions
         <NameType>Primary Name Variation</NameType>
       </Name>
       <Name>
-        <Name6>Hartis DV LLC</Name6>
+        <Name6>Hartis Dv LLC  </Name6>
         <NameType>Primary Name Variation</NameType>
       </Name>
       <Name>
-        <Name6>Hartis Dv LLC  </Name6>
+        <Name6>Hartis DV LLC</Name6>
         <NameType>Primary Name Variation</NameType>
       </Name>
       <Name>
@@ -365533,15 +365538,15 @@ HORSWAY TECH (HK) CO., LIMITED is an "involved person" under the Russia (Sanctio
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>Rm 1318, Sunbeam Centre</AddressLine1>
-        <AddressLine2>27 Shing Yip Street</AddressLine2>
-        <AddressLine5>Kwun Tong</AddressLine5>
+        <AddressLine1>Flat/Rm 2003 20/F Hong Kong Plaza</AddressLine1>
+        <AddressLine2>188 Connaught Road West</AddressLine2>
         <AddressLine6>Hong Kong</AddressLine6>
         <AddressCountry>China</AddressCountry>
       </Address>
       <Address>
-        <AddressLine1>Flat/Rm 2003 20/F Hong Kong Plaza</AddressLine1>
-        <AddressLine2>188 Connaught Road West</AddressLine2>
+        <AddressLine1>Rm 1318, Sunbeam Centre</AddressLine1>
+        <AddressLine2>27 Shing Yip Street</AddressLine2>
+        <AddressLine5>Kwun Tong</AddressLine5>
         <AddressLine6>Hong Kong</AddressLine6>
         <AddressCountry>China</AddressCountry>
       </Address>
@@ -370620,10 +370625,10 @@ The Secretary of State has reasonable grounds to suspect that FARGONA KIMYO ZAVO
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+998 90 533 64 84</PhoneNumber>
-      <PhoneNumber>+998 91 681 82 14</PhoneNumber>
       <PhoneNumber>+998 93 501 03 32</PhoneNumber>
+      <PhoneNumber>+998 91 681 82 14</PhoneNumber>
       <PhoneNumber>+998 90 231 31 49</PhoneNumber>
+      <PhoneNumber>+998 90 533 64 84</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://fergchem.com/</Website>
@@ -378842,8 +378847,8 @@ involved person" under the Russia (Sanctions) (EU Exit) Regulations 2019 because
       <Website>www.top-alloy.ru </Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>office@top-alloy.ru </EmailAddress>
       <EmailAddress>zapros@top-alloy.ru</EmailAddress>
+      <EmailAddress>office@top-alloy.ru </EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -379701,8 +379706,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <TypeOfEntity>Limited Liability Company</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN: 1173668048113</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN: 3664230952</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 1173668048113</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -382168,10 +382173,10 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>8 (495) 787-89-55</PhoneNumber>
       <PhoneNumber>7 (495) 258 33 50</PhoneNumber>
       <PhoneNumber>8 (800) 200 00 24</PhoneNumber>
       <PhoneNumber>8 (800) 600 46 57</PhoneNumber>
+      <PhoneNumber>8 (495) 787-89-55</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://tochka.com</Website>
@@ -382410,9 +382415,9 @@ JOINT-STOCK COMPANY COMMERCIAL BANK “LANTA-BANK”
       <PhoneNumber>+7 (495) 957-00-00</PhoneNumber>
     </PhoneNumbers>
     <Websites>
-      <Website>www.lanta.ru</Website>
       <Website>https://www.lanta.ru</Website>
       <Website>https://lanta.ru</Website>
+      <Website>www.lanta.ru</Website>
     </Websites>
     <EmailAddresses>
       <EmailAddress>mail@lanta.ru</EmailAddress>
@@ -382513,9 +382518,9 @@ The Secretary of State considers that there are reasonable grounds to suspect th
     </Addresses>
     <PhoneNumbers>
       <PhoneNumber>8(800)1000 600</PhoneNumber>
+      <PhoneNumber>8(495)771 70 95</PhoneNumber>
       <PhoneNumber>+7 343 355 75 75</PhoneNumber>
       <PhoneNumber>8(343)355 75 75</PhoneNumber>
-      <PhoneNumber>8(495)771 70 95</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>http://sinara.ru</Website>
@@ -382523,9 +382528,9 @@ The Secretary of State considers that there are reasonable grounds to suspect th
     </Websites>
     <EmailAddresses>
       <EmailAddress>clients@skbbank.ru</EmailAddress>
+      <EmailAddress>orders@sinara.ru</EmailAddress>
       <EmailAddress>orders@delo.ru</EmailAddress>
       <EmailAddress>digital@sinara.ru</EmailAddress>
-      <EmailAddress>orders@sinara.ru</EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -382615,11 +382620,11 @@ The Secretary of State considers that there are reasonable grounds to suspect th
         </NationalIdentifierDetails>
         <Positions>
           <Position>Supervisor of DALIAN UNIMATIC TRADING CO., LTD.</Position>
+          <Position>Minority shareholder of LLC UNIMATIC-MSK</Position>
+          <Position>Minority shareholder of DALIAN UNITECH TRADING CO., LTD.</Position>
           <Position>Owner of LLC NATSPROMKOMPLEKT</Position>
           <Position>Co-owner of LLC NATSPROMRESURS</Position>
           <Position>President of LLC UNIMATIC</Position>
-          <Position>Minority shareholder of LLC UNIMATIC-MSK</Position>
-          <Position>Minority shareholder of DALIAN UNITECH TRADING CO., LTD.</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -382707,11 +382712,11 @@ The Secretary of State considers that there are reasonable grounds to suspect th
         </NationalIdentifierDetails>
         <Positions>
           <Position>Owner of LLC GRAVITAL</Position>
-          <Position>Owner of LLC HUSTLE SHIFT</Position>
-          <Position>Owner of LLC 2D6</Position>
           <Position>Owner of LLC UNIMATIC</Position>
           <Position>Owner of DALIAN UNIMATIC TRADING CO., LTD.</Position>
           <Position>Owner of DALIAN UNITECH TRADING CO., LTD.</Position>
+          <Position>Owner of LLC HUSTLE SHIFT</Position>
+          <Position>Owner of LLC 2D6</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -382921,10 +382926,10 @@ The Secretary of State considers that there are reasonable grounds to suspect th
     </Addresses>
     <PhoneNumbers>
       <PhoneNumber>+86 0755-29874500</PhoneNumber>
-      <PhoneNumber>+86 755- 27175156</PhoneNumber>
-      <PhoneNumber>+86 755-29874501</PhoneNumber>
       <PhoneNumber>+86 512-36825901</PhoneNumber>
       <PhoneNumber>+86 755- 23405269</PhoneNumber>
+      <PhoneNumber>+86 755- 27175156</PhoneNumber>
+      <PhoneNumber>+86 755-29874501</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://www.sowincnc.com/</Website>
@@ -382932,8 +382937,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
     </Websites>
     <EmailAddresses>
       <EmailAddress>market@sowincnc.com</EmailAddress>
-      <EmailAddress>overseas@sowincnc.com</EmailAddress>
       <EmailAddress>hr@sowincnc.com</EmailAddress>
+      <EmailAddress>overseas@sowincnc.com</EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -383069,8 +383074,8 @@ The Secretary of State considers there are reasonable grounds to suspect that NI
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+86 574 6276 6276</PhoneNumber>
       <PhoneNumber>+86 62766789</PhoneNumber>
+      <PhoneNumber>+86 574 6276 6276</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>www.skymaster.com.cn</Website>
@@ -385615,8 +385620,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       <Website>www.absolutbank.ru </Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>anti.corr@absolutbank.ru </EmailAddress>
       <EmailAddress>info@absolutbank.ru</EmailAddress>
+      <EmailAddress>anti.corr@absolutbank.ru </EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -385874,9 +385879,9 @@ The Secretary of State considers that there are reasonable grounds to suspect th
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
           <BusinessRegistrationNumber>INN: 7704113772 </BusinessRegistrationNumber>
-          <BusinessRegistrationNumber>BIK (RU): 044525341</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>OGRN: 1027739553764 </BusinessRegistrationNumber>
           <BusinessRegistrationNumber>Russia Licence No. – 1885 </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>BIK (RU): 044525341</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -386996,8 +387001,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <TypeOfEntity>Limited Liability Company</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN: 1193850025467</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN: 3810081395</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 1193850025467</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -387253,8 +387258,8 @@ involved person" under the Russia (Sanctions) (EU Exit) Regulations 2019 because
           <TypeOfEntity>Joint Stock Company</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>INN - 7826059466</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>OGRN: 1027810256473 </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>INN - 7826059466</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -387349,8 +387354,8 @@ involved person" under the Russia (Sanctions) (EU Exit) Regulations 2019 because
           <TypeOfEntity>Joint Stock Company</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN: 1022201770084</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN – 2225008370 </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 1022201770084</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -387432,8 +387437,8 @@ involved person" under the Russia (Sanctions) (EU Exit) Regulations 2019 because
           <TypeOfEntity>Joint Stock Company</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN: 1022601947521</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN - 2635001120 </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 1022601947521</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -387689,12 +387694,12 @@ involved in destabilising Ukraine or undermining or threatening the territorial 
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+852 6745 7255</PhoneNumber>
       <PhoneNumber>+852 6131 1855</PhoneNumber>
+      <PhoneNumber>+852 6745 7255</PhoneNumber>
     </PhoneNumbers>
     <Websites>
-      <Website>m9logistics.com</Website>
       <Website>m9logisitcs.cn</Website>
+      <Website>m9logistics.com</Website>
     </Websites>
     <EmailAddresses>
       <EmailAddress>sales.hk@m9logistics.com</EmailAddress>
@@ -387708,8 +387713,8 @@ involved in destabilising Ukraine or undermining or threatening the territorial 
           <Subsidiary>M9 LOGISTICS CO., LTD.</Subsidiary>
         </Subsidiaries>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>CR number: 2469563 </BusinessRegistrationNumber>
           <BusinessRegistrationNumber>Business Registration Number - 67092371</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>CR number: 2469563 </BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -387789,10 +387794,10 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+ 7 812 6355088</PhoneNumber>
-      <PhoneNumber>+7 812 6355070</PhoneNumber>
       <PhoneNumber>+8 800 5050040</PhoneNumber>
+      <PhoneNumber>+ 7 812 6355088</PhoneNumber>
       <PhoneNumber>+7 812 3279090</PhoneNumber>
+      <PhoneNumber>+7 812 6355070</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://www.eltech.spb.ru/</Website>
@@ -388544,8 +388549,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           </NationalIdentifier>
         </NationalIdentifierDetails>
         <Positions>
-          <Position>Owner of LLC Zavod Santeks</Position>
           <Position>Owner of LLC Shefmontazh</Position>
+          <Position>Owner of LLC Zavod Santeks</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -388626,9 +388631,9 @@ The Secretary of State considers that there are reasonable grounds to suspect
       <Website>m9logistics.com</Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>de@cn.m9logistics.com</EmailAddress>
       <EmailAddress>accountant@cn.m9logistics.com</EmailAddress>
       <EmailAddress>niceluohuan@163.com</EmailAddress>
+      <EmailAddress>de@cn.m9logistics.com</EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -396120,10 +396125,10 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>8-800-2008-600</PhoneNumber>
       <PhoneNumber>+7 (495) 967-8182</PhoneNumber>
       <PhoneNumber>+7 (499) 300-9832</PhoneNumber>
       <PhoneNumber>Fax +7 (495) 967-8133</PhoneNumber>
+      <PhoneNumber>8-800-2008-600</PhoneNumber>
     </PhoneNumbers>
     <EmailAddresses>
       <EmailAddress>info@evrofinance.ru</EmailAddress>
@@ -396135,10 +396140,10 @@ The Secretary of State considers that there are reasonable grounds to suspect th
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
           <BusinessRegistrationNumber>OGRN 1027700565970</BusinessRegistrationNumber>
-          <BusinessRegistrationNumber>KPP 997950001 / 770401001</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>Correspondent account: 30101810900000000204 in OCC No 1 of the Main Directorate of the Bank of Russia for the Central Federal District,</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>BIC 044525204</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>TIN 7703115760</BusinessRegistrationNumber>
-          <BusinessRegistrationNumber>Correspondent account: 30101810900000000204 in OCC No 1 of the Main Directorate of the Bank of Russia for the Central Federal District,</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>KPP 997950001 / 770401001</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -396225,9 +396230,9 @@ The Secretary of State considers that there are reasonable grounds to suspect JO
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+7 495 787-37-96</PhoneNumber>
       <PhoneNumber>+7 (495) 221-60-35</PhoneNumber>
       <PhoneNumber>+7 499 253-31-33</PhoneNumber>
+      <PhoneNumber>+7 495 787-37-96</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://bank.yandex.ru</Website>
@@ -396327,8 +396332,8 @@ LIMITED LIABILITY COMPANY "WILDBERRIES BANK" is or has been obtaining a benefit 
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>8 800 600-60-06</PhoneNumber>
       <PhoneNumber>8 800 770-77-70</PhoneNumber>
+      <PhoneNumber>8 800 600-60-06</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://wb-bank.ru/</Website>
@@ -396514,8 +396519,8 @@ involved person" under the Russia (Sanctions) (EU Exit) Regulations 2019 because
           <TypeOfEntity>Limited Liability Company</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN - 1147748155213</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN – 7715145536 </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN - 1147748155213</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -396583,8 +396588,8 @@ involved person" under the Russia (Sanctions) (EU Exit) Regulations 2019 because
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+7 47248 30441 </PhoneNumber>
       <PhoneNumber>+ 7 47248 30217</PhoneNumber>
+      <PhoneNumber>+7 47248 30441 </PhoneNumber>
     </PhoneNumbers>
     <EmailAddresses>
       <EmailAddress>rushol@ngs.ru   </EmailAddress>
@@ -396595,8 +396600,8 @@ involved person" under the Russia (Sanctions) (EU Exit) Regulations 2019 because
           <TypeOfEntity>Closed Joint Stock Company </TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN: 1023100009569</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN:3129002923 </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 1023100009569</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -396765,8 +396770,8 @@ LLC NEPTUNE CO LTD is or has been involved in obtaining a benefit from or suppor
       <Website>neptun-co.com</Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>neptun-co@inbox.ru</EmailAddress>
       <EmailAddress>office@neptun-co.com</EmailAddress>
+      <EmailAddress>neptun-co@inbox.ru</EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -397211,8 +397216,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <TypeOfEntity>Limited Liability Company</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN: 1165275076031 </BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN: 1658159962</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 1165275076031 </BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -397273,15 +397278,15 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+86 0755 86018996 </PhoneNumber>
       <PhoneNumber>+86 755 8666 5669 </PhoneNumber>
+      <PhoneNumber>+86 0755 86018996 </PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>www.harxon.com</Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>wanyanni@harxon.com</EmailAddress>
       <EmailAddress>sales@harxon.com </EmailAddress>
+      <EmailAddress>wanyanni@harxon.com</EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -397601,8 +397606,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <TypeOfEntity>Limited Liability Company </TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>INN: 5010027226 </BusinessRegistrationNumber>
           <BusinessRegistrationNumber>OGRN: 1025001414283 </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>INN: 5010027226 </BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -398897,9 +398902,9 @@ Stanislav Sergeyevich POPOV is, or has been, obtaining a benefit from or support
         </NationalIdentifierDetails>
         <Positions>
           <Position>Director of LLC MAGNUS LINK</Position>
+          <Position>GRU officer</Position>
           <Position>Director of LLC NEPTUNE CO LTD</Position>
           <Position>Owner of LLC MAGNUS LINK</Position>
-          <Position>GRU officer</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -401934,8 +401939,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       <Website>https://www.metcomplect.ru/   </Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>info@metcomplect.ru </EmailAddress>
       <EmailAddress>metcomplect@yandex.ru</EmailAddress>
+      <EmailAddress>info@metcomplect.ru </EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -402014,8 +402019,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       <Website>https://ncmetal.ru/en/</Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>info@ncmetal.ru </EmailAddress>
       <EmailAddress>lab@ncmetal.ru</EmailAddress>
+      <EmailAddress>info@ncmetal.ru </EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -402161,16 +402166,16 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       </Address>
     </Addresses>
     <PhoneNumbers>
+      <PhoneNumber>+7 (495) 380-00-01 </PhoneNumber>
       <PhoneNumber>+7 925 152 18 12 </PhoneNumber>
       <PhoneNumber>+7 9199 039650 </PhoneNumber>
-      <PhoneNumber>+7 (495) 380-00-01 </PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>www.tehnolux.ru</Website>
     </Websites>
     <EmailAddresses>
-      <EmailAddress>Feropont777@gmail.com </EmailAddress>
       <EmailAddress>Tehnoluks1@mail.ru </EmailAddress>
+      <EmailAddress>Feropont777@gmail.com </EmailAddress>
     </EmailAddresses>
     <EntityDetails>
       <Entity>
@@ -402335,8 +402340,8 @@ The Secretary of State considers that there are reasonable grounds to suspect LI
     </Addresses>
     <PhoneNumbers>
       <PhoneNumber>+7 (800) 555-89-21</PhoneNumber>
-      <PhoneNumber>+7 (800) 555-89-82</PhoneNumber>
       <PhoneNumber>+7 (495) 215-24-08</PhoneNumber>
+      <PhoneNumber>+7 (800) 555-89-82</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://t.me/ozon_bank_official</Website>
@@ -402440,8 +402445,8 @@ The Secretary of State considers that there are reasonable grounds to suspect ST
       <PhoneNumber>+7 (495) 967-07-67</PhoneNumber>
     </PhoneNumbers>
     <Websites>
-      <Website>http://www.eximbank.ru</Website>
       <Website>www.eximbank.ru</Website>
+      <Website>http://www.eximbank.ru</Website>
     </Websites>
     <EmailAddresses>
       <EmailAddress>mailbox@eximbank.ru</EmailAddress>
@@ -402453,9 +402458,9 @@ The Secretary of State considers that there are reasonable grounds to suspect ST
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
           <BusinessRegistrationNumber>Central Bank of Russia licence: 2790</BusinessRegistrationNumber>
-          <BusinessRegistrationNumber>OGRN 1027739109133</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>TIN 7704001959
 </BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN 1027739109133</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -402544,9 +402549,9 @@ PJSC CENTER-INVEST is or has been involved in obtaining a benefit from or suppor
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
           <BusinessRegistrationNumber>Russian INN - 6163011391</BusinessRegistrationNumber>
-          <BusinessRegistrationNumber>Russian KPP - 616301001
-</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>Russian OGRN - 1026100001949
+</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>Russian KPP - 616301001
 </BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
@@ -402635,10 +402640,10 @@ JSC REALIST BANK is or has been obtaining a benefit from or supporting the Gover
         </ParentCompanies>
         <BusinessRegistrationNumbers>
           <BusinessRegistrationNumber>SWIFT/BIC - BIJORU66</BusinessRegistrationNumber>
-          <BusinessRegistrationNumber>Russia OGRN - 1023800000124
-</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>Russia INN - 3801002781</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>Legal Entity Identifier - 2534007T2QFUSCHQPU36</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>Russia OGRN - 1023800000124
+</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -402804,8 +402809,8 @@ JSC TELEPORT BANK is or has been obtaining a benefit from or supporting the Gove
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+7 (495) 401-14-44</PhoneNumber>
       <PhoneNumber>+7 (495) 739-88-00</PhoneNumber>
+      <PhoneNumber>+7 (495) 401-14-44</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://teleportbank.ru</Website>
@@ -402817,13 +402822,13 @@ JSC TELEPORT BANK is or has been obtaining a benefit from or supporting the Gove
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
           <BusinessRegistrationNumber>OGRN: 1077711000080</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>TIN 7750004175
+</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>KPP 770601001</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>KPP 997950001</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>OKPO 09141558</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>OKVED 64.19</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>BIK 044525273</BusinessRegistrationNumber>
-          <BusinessRegistrationNumber>TIN 7750004175
-</BusinessRegistrationNumber>
-          <BusinessRegistrationNumber>KPP 770601001</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -405339,12 +405344,12 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       <PhoneNumber>+7 (495) 229-00-50</PhoneNumber>
     </PhoneNumbers>
     <Websites>
-      <Website>http://bankck.ru</Website>
-      <Website>http://www.capitalkredit.ru</Website>
       <Website>https://open.capitalkredit.ru</Website>
+      <Website>http://bankck.ru</Website>
       <Website>http:// bankstolichnykredit.rf</Website>
       <Website>http:// kbstolichnycredit.rf</Website>
       <Website>http://www.bankintegral.ru</Website>
+      <Website>http://www.capitalkredit.ru</Website>
     </Websites>
     <EntityDetails>
       <Entity>
@@ -405808,8 +405813,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       </Address>
     </Addresses>
     <PhoneNumbers>
-      <PhoneNumber>+7 (4742) 75-50-01</PhoneNumber>
       <PhoneNumber>+7 (495) 646 28 24 </PhoneNumber>
+      <PhoneNumber>+7 (4742) 75-50-01</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>https://prime-top.ru/</Website>
@@ -405824,8 +405829,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <TypeOfEntity>Limited Liability Company</TypeOfEntity>
         </TypeOfEntities>
         <BusinessRegistrationNumbers>
-          <BusinessRegistrationNumber>OGRN: 1124802000905</BusinessRegistrationNumber>
           <BusinessRegistrationNumber>INN: 4802024282</BusinessRegistrationNumber>
+          <BusinessRegistrationNumber>OGRN: 1124802000905</BusinessRegistrationNumber>
         </BusinessRegistrationNumbers>
       </Entity>
     </EntityDetails>
@@ -410663,13 +410668,13 @@ The Secretary of State has reasonable grounds to suspect that IMO 9299135 is, ha
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine6>Mogadishu</AddressLine6>
-        <AddressCountry>Somalia</AddressCountry>
-      </Address>
-      <Address>
         <AddressLine5>Rinkeby</AddressLine5>
         <AddressLine6>Stockholm</AddressLine6>
         <AddressCountry>Sweden</AddressCountry>
+      </Address>
+      <Address>
+        <AddressLine6>Mogadishu</AddressLine6>
+        <AddressCountry>Somalia</AddressCountry>
       </Address>
     </Addresses>
     <IndividualDetails>
@@ -411655,9 +411660,9 @@ The Secretary of State has reasonable grounds to suspect that IMO 9299135 is, ha
     <IndividualDetails>
       <Individual>
         <DOBs>
+          <DOB>11/11/1969</DOB>
           <DOB>11/11/1960</DOB>
           <DOB>11/11/1967</DOB>
-          <DOB>11/11/1969</DOB>
           <DOB>01/01/1969</DOB>
         </DOBs>
         <BirthDetails>
@@ -411747,8 +411752,8 @@ The Secretary of State has reasonable grounds to suspect that IMO 9299135 is, ha
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>dd/mm/1967</DOB>
           <DOB>dd/mm/1962</DOB>
+          <DOB>dd/mm/1967</DOB>
         </DOBs>
         <BirthDetails>
           <Location>
@@ -413318,16 +413323,16 @@ Michael Makuei Leuth has held the position of Minister for Information and Broad
             <PassportAdditionalInformation>Sudan number</PassportAdditionalInformation>
           </Passport>
           <Passport>
-            <PassportNumber>DA025963</PassportNumber>
-            <PassportAdditionalInformation>Uganda.</PassportAdditionalInformation>
-          </Passport>
-          <Passport>
             <PassportNumber>00606</PassportNumber>
             <PassportAdditionalInformation>Sudan number</PassportAdditionalInformation>
           </Passport>
           <Passport>
             <PassportNumber>B002606</PassportNumber>
             <PassportAdditionalInformation>Sudan number</PassportAdditionalInformation>
+          </Passport>
+          <Passport>
+            <PassportNumber>DA025963</PassportNumber>
+            <PassportAdditionalInformation>Uganda.</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -413429,8 +413434,8 @@ Michael Makuei Leuth has held the position of Minister for Information and Broad
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>dd/mm/1959</DOB>
           <DOB>dd/mm/1957</DOB>
+          <DOB>dd/mm/1959</DOB>
           <DOB>dd/mm/1958</DOB>
         </DOBs>
         <Positions>
@@ -413438,11 +413443,11 @@ Michael Makuei Leuth has held the position of Minister for Information and Broad
         </Positions>
         <BirthDetails>
           <Location>
-            <TownOfBirth>Mayan, Unity State </TownOfBirth>
+            <TownOfBirth>Mayom County, Unity State</TownOfBirth>
             <CountryOfBirth>South Sudan</CountryOfBirth>
           </Location>
           <Location>
-            <TownOfBirth>Mayom County, Unity State</TownOfBirth>
+            <TownOfBirth>Mayan, Unity State </TownOfBirth>
             <CountryOfBirth>South Sudan</CountryOfBirth>
           </Location>
         </BirthDetails>
@@ -413633,11 +413638,11 @@ Michael Makuei Leuth has held the position of Minister for Information and Broad
         </Positions>
         <BirthDetails>
           <Location>
-            <TownOfBirth>Akobo, Jonglei State</TownOfBirth>
+            <TownOfBirth>Uror County, Jonglei State</TownOfBirth>
             <CountryOfBirth>South Sudan</CountryOfBirth>
           </Location>
           <Location>
-            <TownOfBirth>Uror County, Jonglei State</TownOfBirth>
+            <TownOfBirth>Akobo, Jonglei State</TownOfBirth>
             <CountryOfBirth>South Sudan</CountryOfBirth>
           </Location>
         </BirthDetails>
@@ -413917,9 +413922,9 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <Nationality>South Sudan</Nationality>
         </Nationalities>
         <Positions>
-          <Position>SSPDF Assistant Chief of Defence Forces for Mobilisation and Disarmament</Position>
           <Position>Deputy Army Chief for Disarmament and Mobilisation </Position>
           <Position>SSPDF Deputy Chief of Defence Forces</Position>
+          <Position>SSPDF Assistant Chief of Defence Forces for Mobilisation and Disarmament</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -413991,8 +413996,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <Nationality>South Sudan</Nationality>
         </Nationalities>
         <Positions>
-          <Position>Former Chief of South Sudan People's Defence Forces</Position>
           <Position>Under-Secretary General to the Minister of Defence</Position>
+          <Position>Former Chief of South Sudan People's Defence Forces</Position>
           <Position>General of SSPDF</Position>
         </Positions>
         <Genders>
@@ -416075,16 +416080,16 @@ The Secretary of State considers that there are reasonable grounds to suspect th
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>dd/mm/1971</DOB>
           <DOB>dd/mm/1972</DOB>
+          <DOB>dd/mm/1971</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Sudan</Nationality>
         </Nationalities>
         <Positions>
+          <Position>Head of the Sudan Shield Forces</Position>
           <Position>Senior SAF Commander</Position>
           <Position>Former Senior RSF Commander</Position>
-          <Position>Head of the Sudan Shield Forces</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -416478,11 +416483,11 @@ Al-Goney has controlled the RSF front company Tradive General Trading, which imp
             <PassportNumber>AK1586127</PassportNumber>
           </Passport>
           <Passport>
-            <PassportNumber>B00017334</PassportNumber>
-          </Passport>
-          <Passport>
             <PassportNumber>B00024943</PassportNumber>
             <PassportAdditionalInformation>Expires 27 Sep 2031</PassportAdditionalInformation>
+          </Passport>
+          <Passport>
+            <PassportNumber>B00017334</PassportNumber>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -417187,22 +417192,22 @@ The Secretary of State considers that there are reasonable grounds to suspect th
       <Individual>
         <PassportDetails>
           <Passport>
-            <PassportNumber> PU669310</PassportNumber>
-          </Passport>
-          <Passport>
-            <PassportNumber>PU683987</PassportNumber>
-          </Passport>
-          <Passport>
             <PassportNumber>FB793884</PassportNumber>
           </Passport>
           <Passport>
             <PassportNumber> FM684476</PassportNumber>
           </Passport>
+          <Passport>
+            <PassportNumber> PU669310</PassportNumber>
+          </Passport>
+          <Passport>
+            <PassportNumber>PU683987</PassportNumber>
+          </Passport>
         </PassportDetails>
         <Nationalities>
-          <Nationality>Ukraine</Nationality>
-          <Nationality>Ukraine</Nationality>
           <Nationality>Sudan</Nationality>
+          <Nationality>Ukraine</Nationality>
+          <Nationality>Ukraine</Nationality>
           <Nationality>Ukraine</Nationality>
           <Nationality>Ukraine</Nationality>
         </Nationalities>
@@ -421284,8 +421289,8 @@ There are reasonable grounds to suspect that they are an involved person under t
           <DOB>dd/mm/1946</DOB>
           <DOB>dd/mm/1947</DOB>
           <DOB>dd/mm/1948</DOB>
-          <DOB>dd/mm/1949</DOB>
           <DOB>dd/mm/1950</DOB>
+          <DOB>dd/mm/1949</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Syria</Nationality>
@@ -421436,8 +421441,8 @@ There are reasonable grounds to suspect that they are an involved person under t
     <IndividualDetails>
       <Individual>
         <DOBs>
-          <DOB>17/01/1950</DOB>
           <DOB>01/01/1950</DOB>
+          <DOB>17/01/1950</DOB>
         </DOBs>
         <Nationalities>
           <Nationality>Syria</Nationality>
@@ -421531,8 +421536,8 @@ There are reasonable grounds to suspect that they are an involved person under t
         </Nationalities>
         <Positions>
           <Position>President of Aleppo Chamber of Industry</Position>
-          <Position>Chairman of the Federation of Chambers of Industry. Appointed in 16 December 2018</Position>
           <Position>Vice-chairman of Cham Holding</Position>
+          <Position>Chairman of the Federation of Chambers of Industry. Appointed in 16 December 2018</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -431094,8 +431099,8 @@ There are reasonable grounds to suspect that they are an involved person under t
           <Nationality>Syria</Nationality>
         </Nationalities>
         <Positions>
-          <Position>Major General</Position>
           <Position>Minister for the Interior</Position>
+          <Position>Major General</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -432465,10 +432470,10 @@ There are reasonable grounds to suspect that they are an involved person under t
         </DOBs>
         <PassportDetails>
           <Passport>
-            <PassportNumber>86449</PassportNumber>
+            <PassportNumber>842781</PassportNumber>
           </Passport>
           <Passport>
-            <PassportNumber>842781</PassportNumber>
+            <PassportNumber>86449</PassportNumber>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -436348,9 +436353,9 @@ There are reasonable grounds to suspect that they are an involved person under t
     <IndividualDetails>
       <Individual>
         <DOBs>
+          <DOB>dd/mm/1956</DOB>
           <DOB>dd/mm/1941</DOB>
           <DOB>dd/mm/1951</DOB>
-          <DOB>dd/mm/1956</DOB>
         </DOBs>
         <Positions>
           <Position>Former Head of Presidential Security</Position>
@@ -439062,14 +439067,14 @@ There are reasonable grounds to suspect that they are an involved person under t
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine1>PO Box 5966</AddressLine1>
-        <AddressLine2>Abou Bakr Al Seddeq St.</AddressLine2>
+        <AddressLine1>PO Box 21120</AddressLine1>
+        <AddressLine5>Baramkeh</AddressLine5>
         <AddressLine6>Damascus</AddressLine6>
         <AddressCountry>Syria</AddressCountry>
       </Address>
       <Address>
-        <AddressLine1>PO Box 21120</AddressLine1>
-        <AddressLine5>Baramkeh</AddressLine5>
+        <AddressLine1>PO Box 5966</AddressLine1>
+        <AddressLine2>Abou Bakr Al Seddeq St.</AddressLine2>
         <AddressLine6>Damascus</AddressLine6>
         <AddressCountry>Syria</AddressCountry>
       </Address>
@@ -439082,9 +439087,9 @@ There are reasonable grounds to suspect that they are an involved person under t
     </Addresses>
     <PhoneNumbers>
       <PhoneNumber>+963112212743</PhoneNumber>
-      <PhoneNumber>+963112214650</PhoneNumber>
       <PhoneNumber>+963115110117</PhoneNumber>
       <PhoneNumber>+963112121816</PhoneNumber>
+      <PhoneNumber>+963112214650</PhoneNumber>
       <PhoneNumber>+963112121834</PhoneNumber>
     </PhoneNumbers>
   </Designation>
@@ -439574,11 +439579,11 @@ There are reasonable grounds to suspect that they are an involved person under t
 </UKStatementofReasons>
     <Addresses>
       <Address>
-        <AddressLine5>PO Box 4470</AddressLine5>
-        <AddressCountry>Syria</AddressCountry>
+        <AddressLine6>Damascus</AddressLine6>
       </Address>
       <Address>
-        <AddressLine6>Damascus</AddressLine6>
+        <AddressLine5>PO Box 4470</AddressLine5>
+        <AddressCountry>Syria</AddressCountry>
       </Address>
     </Addresses>
     <EntityDetails>
@@ -439780,8 +439785,8 @@ There are reasonable grounds to suspect that they are an involved person under t
     <PhoneNumbers>
       <PhoneNumber>+963-11-5316396</PhoneNumber>
       <PhoneNumber>+963-932-878282</PhoneNumber>
-      <PhoneNumber>+963-933-526812</PhoneNumber>
       <PhoneNumber>+963-11-5327266</PhoneNumber>
+      <PhoneNumber>+963-933-526812</PhoneNumber>
     </PhoneNumbers>
     <Websites>
       <Website>http://sites.google.com/site/sorohco</Website>
@@ -440853,8 +440858,8 @@ There are reasonable grounds to suspect that they are an involved person under t
           <Nationality>Syria</Nationality>
         </Nationalities>
         <Positions>
-          <Position>Chairman of Damascus Cham Holding Company</Position>
           <Position>Governor of Damascus</Position>
+          <Position>Chairman of Damascus Cham Holding Company</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -446416,8 +446421,8 @@ The Secretary of State considers that there are reasonable grounds to suspect th
           <DOB>03/10/1964</DOB>
         </DOBs>
         <Nationalities>
-          <Nationality>Russia</Nationality>
           <Nationality>Syria</Nationality>
+          <Nationality>Russia</Nationality>
         </Nationalities>
         <Genders>
           <Gender>Male</Gender>
@@ -448125,8 +448130,8 @@ Finally, there is reliable evidence that In May 2019 members of the Venezuelan N
           <Position>hief of Staff of the Commander in Chief of the Venezuelan Armed Forces</Position>
           <Position>Deputy Minister of Monitoring and Inspection of Government Administration</Position>
           <Position>Secretary General of the National Defence Council (SECODENA)</Position>
-          <Position>Former Chief of Staff of CEOFANB</Position>
           <Position>Former Second-in-Command of CEOFANB</Position>
+          <Position>Former Chief of Staff of CEOFANB</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -448358,8 +448363,8 @@ Amoroso has repeatedly undermined democracy in Venezuela, undermined the rule of
         </NationalIdentifierDetails>
         <Positions>
           <Position>Comptroller General</Position>
-          <Position>Former Vice President of the National Constituent Assembly</Position>
           <Position>President of Venezuela’s Moral Council</Position>
+          <Position>Former Vice President of the National Constituent Assembly</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
@@ -450610,12 +450615,12 @@ Juan Carlos Hidalgo Pandares is a member of the Supreme Tribunal of Justice, an 
       <Individual>
         <PassportDetails>
           <Passport>
-            <PassportNumber>05274639</PassportNumber>
-            <PassportAdditionalInformation>Yemen number, issued on 7 Oct. 2013 (Expiration date: 7 Oct 2019)</PassportAdditionalInformation>
-          </Passport>
-          <Passport>
             <PassportNumber>00481779</PassportNumber>
             <PassportAdditionalInformation>Yemen number , issued on 9 Dec. 2000 (Expiration date: 9 Dec 2006)</PassportAdditionalInformation>
+          </Passport>
+          <Passport>
+            <PassportNumber>05274639</PassportNumber>
+            <PassportAdditionalInformation>Yemen number, issued on 7 Oct. 2013 (Expiration date: 7 Oct 2019)</PassportAdditionalInformation>
           </Passport>
         </PassportDetails>
         <Nationalities>
@@ -450623,17 +450628,17 @@ Juan Carlos Hidalgo Pandares is a member of the Supreme Tribunal of Justice, an 
         </Nationalities>
         <NationalIdentifierDetails>
           <NationalIdentifier>
-            <NationalIdentifierNumber>1388114</NationalIdentifierNumber>
+            <NationalIdentifierNumber>10010057512</NationalIdentifierNumber>
             <NationalIdentifierAdditionalInformation>Yemen</NationalIdentifierAdditionalInformation>
           </NationalIdentifier>
           <NationalIdentifier>
-            <NationalIdentifierNumber>10010057512</NationalIdentifierNumber>
+            <NationalIdentifierNumber>1388114</NationalIdentifierNumber>
             <NationalIdentifierAdditionalInformation>Yemen</NationalIdentifierAdditionalInformation>
           </NationalIdentifier>
         </NationalIdentifierDetails>
         <Positions>
-          <Position>Major General</Position>
           <Position>Judicial Custodian of properties and funds owned by Houthis’ opponents</Position>
+          <Position>Major General</Position>
         </Positions>
         <Genders>
           <Gender>Male</Gender>
